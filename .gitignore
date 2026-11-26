@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.pytest_cache/
+data/extracted_images/
+data/pdfs/*
+!data/pdfs/attention_is_all_you_need.pdf
+.ipynb_checkpoints/
+.DS_Store

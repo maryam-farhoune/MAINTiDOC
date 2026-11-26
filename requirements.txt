@@ -1,0 +1,24 @@
+# --- Indexation ---
+llama-index-core>=0.14,<0.15
+llama-index-readers-file>=0.5
+llama-index-vector-stores-postgres>=0.10
+llama-index-embeddings-huggingface>=0.9
+llama-index-embeddings-ollama>=0.8
+pymupdf>=1.26
+psycopg2-binary>=2.9
+sqlalchemy>=2.0
+# --- Images (CLIP) ---
+torch>=2.3
+transformers>=4.45
+pillow>=10.0
+# --- LLM / agent ---
+ollama>=0.4
+langchain>=1.0
+langchain-core>=1.0
+langchain-ollama>=1.0
+# --- Interface / utilitaires ---
+streamlit>=1.40
+python-dotenv>=1.0
+pyyaml>=6.0
+# --- Tests ---
+pytest>=8.0
