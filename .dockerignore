@@ -1,0 +1,10 @@
+.git
+.venv
+venv
+**/__pycache__
+.pytest_cache
+.env
+frontend/node_modules
+frontend/dist
+data/extracted_images
+data/maintenance.db
