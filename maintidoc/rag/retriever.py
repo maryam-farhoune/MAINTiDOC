@@ -68,6 +68,15 @@ class MultimodalRetriever:
                                                        filters=_filters(doc_id, None)))
         return [_hit_from(n, s, "clip") for n, s in zip(res.nodes or [], res.similarities or [])]
 
+    # --- recherche image -> image avec CLIP (photo d'équipement) ---
+    def search_by_image(self, image_path, k: int = 3, doc_id: str | None = None) -> list[Hit]:
+        from ..ingestion.image_processing import get_clip_encoder
+
+        vec = get_clip_encoder().embed_images([image_path])[0]
+        res = get_image_store().query(VectorStoreQuery(query_embedding=vec, similarity_top_k=k,
+                                                       filters=_filters(doc_id, None)))
+        return [_hit_from(n, s, "clip") for n, s in zip(res.nodes or [], res.similarities or [])]
+
     # --- recherche hybride multimodale ---
     def search(self, query: str, k: int | None = None, doc_id: str | None = None,
                use_images: bool = True, rrf_k: int = 60, rerank: bool | None = None) -> list[Hit]:
