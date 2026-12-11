@@ -213,17 +213,29 @@ def delete_document(doc_id: str, user: User = Depends(current_user)):
 
 @app.get("/api/documents/{doc_id}/pages/{page}", tags=["documents"],
          responses={200: {"content": {"image/png": {}}}})
-def page_image(doc_id: str, page: int, zoom: float = 1.6, _: User = Depends(current_user)):
-    """Rendu PNG d'une page : l'interface affiche la page citée à côté de la réponse."""
+def page_image(doc_id: str, page: int, zoom: float = 1.6, highlight: str | None = None,
+               _: User = Depends(current_user)):
+    """Rendu PNG d'une page : l'interface affiche la page citée à côté de la réponse.
+    `highlight=<element_id>` surligne l'élément cité (tableau, figure ou passage)."""
     import pymupdf
+
+    from ..indexing.store import get_element, get_element_text
+    from ..ingestion.pdf_extractor import locate_element
     path = _pdf_paths().get(doc_id)
     if path is None:
         raise HTTPException(404, "Document introuvable.")
     with pymupdf.open(path) as pdf:
         if not 1 <= page <= pdf.page_count:
             raise HTTPException(404, "Page hors limites.")
+        pg = pdf[page - 1]
+        meta = get_element(doc_id, highlight) if highlight else None
+        if meta and int(meta.get("page", 0)) == page:
+            # dessin sur le document ouvert en mémoire uniquement (le PDF n'est pas modifié)
+            for r in locate_element(pg, highlight, get_element_text(doc_id, highlight) or ""):
+                pg.draw_rect(r + (-2, -1, 2, 1), color=None, fill=(0.91, 0.64, 0.09),
+                             fill_opacity=0.28, overlay=True)
         zoom = min(max(zoom, 0.5), 3.0)
-        png = pdf[page - 1].get_pixmap(matrix=pymupdf.Matrix(zoom, zoom)).tobytes("png")
+        png = pg.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom)).tobytes("png")
     return Response(png, media_type="image/png", headers={"Cache-Control": "max-age=3600"})
 
 

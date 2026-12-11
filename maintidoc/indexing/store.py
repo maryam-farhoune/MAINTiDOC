@@ -78,3 +78,14 @@ def get_element(doc_id: str, element_id: str) -> dict | None:
     except Exception:
         return None
     return dict(row[0]) if row else None
+
+
+def get_element_text(doc_id: str, element_id: str) -> str | None:
+    sql = text(f"""SELECT text FROM data_{settings.text_table}
+                   WHERE metadata_->>'doc_id' = :d AND metadata_->>'element_id' = :e LIMIT 1""")
+    try:
+        with _engine().connect() as conn:
+            row = conn.execute(sql, {"d": doc_id, "e": element_id}).fetchone()
+    except Exception:
+        return None
+    return row[0] if row else None
