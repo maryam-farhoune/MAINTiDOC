@@ -133,3 +133,33 @@ def extract_pdf(pdf_path: str | Path, images_dir: Path, min_image_size: int = 80
         res.table_docs = extract_tables(pdf, doc_id, doc_name)
         res.images = extract_images(pdf, doc_id, doc_name, images_dir, min_image_size)
     return res
+
+
+def locate_element(page: pymupdf.Page, element_id: str, content: str = "") -> list[pymupdf.Rect]:
+    """Zones d'un élément indexé sur sa page (pour surligner la source citée).
+
+    - tableau `table_p{p}_{i}`  -> bbox du i-ème tableau détecté ;
+    - image   `image_p{p}_{i}`  -> emplacement(s) de la i-ème image ;
+    - passage                   -> recherche des lignes du passage dans la page.
+    """
+    m = re.match(r"table_p\d+_(\d+)$", element_id)
+    if m:
+        try:
+            tables = page.find_tables().tables
+            return [pymupdf.Rect(tables[int(m.group(1)) - 1].bbox)]
+        except Exception:
+            return []
+    m = re.match(r"image_p\d+_(\d+)$", element_id)
+    if m:
+        imgs = page.get_images(full=True)
+        idx = int(m.group(1)) - 1
+        return list(page.get_image_rects(imgs[idx][0])) if 0 <= idx < len(imgs) else []
+    rects: list[pymupdf.Rect] = []
+    for line in content.splitlines():
+        line = line.strip()
+        if len(line) < 12:
+            continue
+        rects += page.search_for(line[:60])
+        if len(rects) > 80:
+            break
+    return rects

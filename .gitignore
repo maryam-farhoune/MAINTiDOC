@@ -9,3 +9,5 @@ data/pdfs/*
 !data/pdfs/attention_is_all_you_need.pdf
 .ipynb_checkpoints/
 .DS_Store
+data/maintenance.db
+data/uploads/
