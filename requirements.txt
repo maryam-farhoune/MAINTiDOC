@@ -20,5 +20,6 @@ langchain-ollama>=1.0
 streamlit>=1.40
 python-dotenv>=1.0
 pyyaml>=6.0
+sentence-transformers>=3.0   # reranker cross-encoder (étape 2)
 # --- Tests ---
 pytest>=8.0
