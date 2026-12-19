@@ -41,6 +41,17 @@ class Settings:
     vlm_model: str = _env("VLM_MODEL", "qwen2.5vl:3b")
     llm_temperature: float = float(_env("LLM_TEMPERATURE", "0.1"))
 
+    # --- Reranking (étape 2) ---
+    use_reranker: bool = _env("USE_RERANKER", "false").lower() in ("1", "true", "yes")
+    # petit reranker multilingue (118 M) ; version adaptée : models/rerankers/maintidoc-reranker-v1
+    reranker_model: str = _env("RERANKER_MODEL", "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1")
+    rerank_candidates: int = int(_env("RERANK_CANDIDATES", "15"))
+
+    # --- Service de maintenance de démonstration / MCP (étape 3) ---
+    maintenance_db: str = _env("MAINTENANCE_DB", str(ROOT_DIR / "data" / "maintenance.db"))
+    approval_secret: str = _env("APPROVAL_SECRET", "change-me-en-production")
+    mcp_user: str = _env("MCP_USER", "tech.amine")   # identité côté serveur MCP
+
     # --- Découpage / recherche ---
     chunk_size: int = int(_env("CHUNK_SIZE", "512"))
     chunk_overlap: int = int(_env("CHUNK_OVERLAP", "64"))

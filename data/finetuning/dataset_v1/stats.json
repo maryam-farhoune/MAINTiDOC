@@ -1,0 +1,50 @@
+{
+  "version": "maintidoc-rerank-v1",
+  "seed": 13,
+  "documents": 32,
+  "passages": 108,
+  "facts": 428,
+  "examples": {
+    "train": 573,
+    "val": 306,
+    "test": 196
+  },
+  "total": 1075,
+  "by_kind": {
+    "spec": 187,
+    "alarm_threshold": 220,
+    "alarm_cause": 210,
+    "alarm_action": 182,
+    "lamp": 88,
+    "interval": 132,
+    "procedure": 56
+  },
+  "negative_kind": {
+    "autre_equipement": 1075
+  },
+  "split_models": {
+    "train": [
+      "PCN-40",
+      "PCN-100",
+      "CVS-15",
+      "CVS-55"
+    ],
+    "val": [
+      "PCN-80",
+      "CVS-37"
+    ],
+    "test": [
+      "PCN-65",
+      "CVS-22"
+    ]
+  },
+  "rejected": {
+    "fait introuvable dans les passages": 18,
+    "aucun négatif": 54
+  },
+  "sha256": {
+    "train": "d11bdeb73c29f3fa3209940e3db973881df9740c8f3f21b27ba251ea82f561ec",
+    "val": "a98dce5ea5f700a8d4fd2db201ec1b4fbe16260def3f10d89f5f8c7d847ecacd",
+    "test": "390ee06fdfbf83390d5083cec20a523b1310c40e9e29e9313a943653a159140e"
+  }
+}

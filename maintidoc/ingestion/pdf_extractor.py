@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+import unicodedata
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -52,6 +53,12 @@ def compute_doc_id(pdf_path: Path) -> str:
     return hashlib.sha1(Path(pdf_path).read_bytes()).hexdigest()[:12]
 
 
+def clean_text(text: str) -> str:
+    """NFKC : décompose les ligatures typographiques (« ﬁ » -> « fi ») qui cassent la
+    recherche lexicale et les embeddings, et normalise les espaces insécables."""
+    return unicodedata.normalize("NFKC", text).strip()
+
+
 def _base_meta(doc_id: str, doc_name: str, page: int, etype: str, eid: str) -> dict:
     return {"doc_id": doc_id, "doc_name": doc_name, "page": page,
             "element_type": etype, "element_id": eid}
@@ -62,7 +69,7 @@ def extract_text(pdf_path: Path, doc_id: str, doc_name: str) -> list[Document]:
     out = []
     for d in docs:
         page = int(d.metadata.get("source", 0))
-        text = d.text.strip()
+        text = clean_text(d.text)
         if not text:
             continue
         out.append(Document(text=text, metadata=_base_meta(doc_id, doc_name, page, "text", f"page_{page}")))
@@ -78,7 +85,7 @@ def extract_tables(pdf: pymupdf.Document, doc_id: str, doc_name: str) -> list[Do
         except Exception:  # certaines pages mal formées font échouer la détection
             continue
         for i, tab in enumerate(tables, start=1):
-            md = (tab.to_markdown() or "").strip()
+            md = clean_text(tab.to_markdown() or "")
             if len(md) < 20:
                 continue
             title = _nearest_table_title(page.get_text())
@@ -90,7 +97,7 @@ def extract_tables(pdf: pymupdf.Document, doc_id: str, doc_name: str) -> list[Do
 
 
 def _nearest_table_title(page_text: str) -> str:
-    m = re.search(r"(Table\s+\d+\s*:.{0,200}?)(?:\n|$)", page_text, re.I)
+    m = re.search(r"(Table(?:au)?\s+\d+\s*:.{0,200}?)(?:\n|$)", page_text, re.I)
     return m.group(1).strip() if m else ""
 
 
@@ -133,3 +140,33 @@ def extract_pdf(pdf_path: str | Path, images_dir: Path, min_image_size: int = 80
         res.table_docs = extract_tables(pdf, doc_id, doc_name)
         res.images = extract_images(pdf, doc_id, doc_name, images_dir, min_image_size)
     return res
+
+
+def locate_element(page: pymupdf.Page, element_id: str, content: str = "") -> list[pymupdf.Rect]:
+    """Zones d'un élément indexé sur sa page (pour surligner la source citée).
+
+    - tableau `table_p{p}_{i}`  -> bbox du i-ème tableau détecté ;
+    - image   `image_p{p}_{i}`  -> emplacement(s) de la i-ème image ;
+    - passage                   -> recherche des lignes du passage dans la page.
+    """
+    m = re.match(r"table_p\d+_(\d+)$", element_id)
+    if m:
+        try:
+            tables = page.find_tables().tables
+            return [pymupdf.Rect(tables[int(m.group(1)) - 1].bbox)]
+        except Exception:
+            return []
+    m = re.match(r"image_p\d+_(\d+)$", element_id)
+    if m:
+        imgs = page.get_images(full=True)
+        idx = int(m.group(1)) - 1
+        return list(page.get_image_rects(imgs[idx][0])) if 0 <= idx < len(imgs) else []
+    rects: list[pymupdf.Rect] = []
+    for line in content.splitlines():
+        line = line.strip()
+        if len(line) < 12:
+            continue
+        rects += page.search_for(line[:60])
+        if len(rects) > 80:
+            break
+    return rects

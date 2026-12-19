@@ -16,6 +16,32 @@ services:
       interval: 5s
       retries: 10
 
+  # API FastAPI + interface web sur http://localhost:8000
+  # `docker compose --profile app up -d --build`
+  api:
+    build: .
+    container_name: maintidoc-api
+    profiles: ["app"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      PG_HOST: postgres
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL_DOCKER:-http://host.docker.internal:11434}
+      MAINTENANCE_DB: /app/state/maintenance.db
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # Ollama lancé sur la machine hôte
+    ports:
+      - "8000:8000"
+    volumes:
+      - hf-cache:/home/maintidoc/.cache/huggingface
+      - images:/app/data/extracted_images
+      - pdfs:/app/data/pdfs
+      - state:/app/state
+    depends_on:
+      postgres:
+        condition: service_healthy
+
   ollama:
     image: ollama/ollama:latest
     container_name: maintidoc-ollama
@@ -28,3 +54,7 @@ services:
 volumes:
   pgdata:
   ollama:
+  hf-cache:
+  images:
+  pdfs:
+  state:

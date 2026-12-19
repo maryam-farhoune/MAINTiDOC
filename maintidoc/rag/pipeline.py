@@ -42,8 +42,9 @@ class RAGPipeline:
         self.prompt = load_prompt(prompt_name)
 
     def answer(self, question: str, doc_id: str | None = None, k: int | None = None,
-               use_images: bool = True) -> RAGAnswer:
-        hits = self.retriever.search(question, k=k, doc_id=doc_id, use_images=use_images)
+               use_images: bool = True, rerank: bool | None = None) -> RAGAnswer:
+        hits = self.retriever.search(question, k=k, doc_id=doc_id, use_images=use_images,
+                                     rerank=rerank)
         if not hits:
             return RAGAnswer("Je ne trouve pas cette information dans les documents indexés.",
                              prompt_version=self.prompt["version"])

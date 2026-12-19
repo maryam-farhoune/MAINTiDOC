@@ -47,8 +47,9 @@ def _filters(doc_id: str | None, element_types: list[str] | None) -> MetadataFil
 
 
 class MultimodalRetriever:
-    def __init__(self, top_k: int = settings.top_k):
+    def __init__(self, top_k: int = settings.top_k, reranker=None):
         self.top_k = top_k
+        self.reranker = reranker   # None -> cross-encoder chargé à la demande
         self._index = VectorStoreIndex.from_vector_store(get_text_store(), embed_model=get_embed_model())
 
     # --- recherche dans l'index texte (passages, tableaux, descriptions d'images) ---
@@ -67,11 +68,32 @@ class MultimodalRetriever:
                                                        filters=_filters(doc_id, None)))
         return [_hit_from(n, s, "clip") for n, s in zip(res.nodes or [], res.similarities or [])]
 
+    # --- recherche image -> image avec CLIP (photo d'équipement) ---
+    def search_by_image(self, image_path, k: int = 3, doc_id: str | None = None) -> list[Hit]:
+        from ..ingestion.image_processing import get_clip_encoder
+
+        vec = get_clip_encoder().embed_images([image_path])[0]
+        res = get_image_store().query(VectorStoreQuery(query_embedding=vec, similarity_top_k=k,
+                                                       filters=_filters(doc_id, None)))
+        return [_hit_from(n, s, "clip") for n, s in zip(res.nodes or [], res.similarities or [])]
+
     # --- recherche hybride multimodale ---
     def search(self, query: str, k: int | None = None, doc_id: str | None = None,
-               use_images: bool = True, rrf_k: int = 60) -> list[Hit]:
-        """Fusionne les listes texte et CLIP par RRF : score = Σ 1/(rrf_k + rang)."""
+               use_images: bool = True, rrf_k: int = 60, rerank: bool | None = None) -> list[Hit]:
+        """Fusionne les listes texte et CLIP par RRF : score = Σ 1/(rrf_k + rang),
+        puis reclasse éventuellement les candidats avec le cross-encoder."""
         k = k or self.top_k
+        rerank = settings.use_reranker if rerank is None else rerank
+        n_cand = max(k, settings.rerank_candidates) if rerank else k
+        fused = self._fuse(query, n_cand, doc_id, use_images, rrf_k)
+        if rerank:
+            from .reranker import rerank as _rerank
+
+            return _rerank(query, fused, k, self.reranker)
+        return fused[:k]
+
+    def _fuse(self, query: str, k: int, doc_id: str | None, use_images: bool,
+              rrf_k: int) -> list[Hit]:
         lists = [self.search_text(query, k=k, doc_id=doc_id)]
         if use_images:
             try:
@@ -89,7 +111,7 @@ class MultimodalRetriever:
                 else:
                     h.score = rrf
                     fused[key] = h
-        return sorted(fused.values(), key=lambda h: h.score, reverse=True)[:k]
+        return sorted(fused.values(), key=lambda h: h.score, reverse=True)
 
 
 def format_context(hits: list[Hit]) -> str:
