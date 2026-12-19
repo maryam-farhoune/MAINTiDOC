@@ -11,3 +11,8 @@ data/pdfs/*
 .DS_Store
 data/maintenance.db
 data/uploads/
+
+# Rerankers entraînés (versionnés par model_card.json, poids hors Git)
+models/rerankers/*/
+!models/rerankers/README.md
+data/finetuning/cache/

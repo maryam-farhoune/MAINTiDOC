@@ -43,7 +43,8 @@ class Settings:
 
     # --- Reranking (étape 2) ---
     use_reranker: bool = _env("USE_RERANKER", "false").lower() in ("1", "true", "yes")
-    reranker_model: str = _env("RERANKER_MODEL", "BAAI/bge-reranker-v2-m3")
+    # petit reranker multilingue (118 M) ; version adaptée : models/rerankers/maintidoc-reranker-v1
+    reranker_model: str = _env("RERANKER_MODEL", "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1")
     rerank_candidates: int = int(_env("RERANK_CANDIDATES", "15"))
 
     # --- Service de maintenance de démonstration / MCP (étape 3) ---

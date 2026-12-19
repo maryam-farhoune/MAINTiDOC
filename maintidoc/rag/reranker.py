@@ -2,8 +2,9 @@
 
 Le retriever renvoie d'abord une liste large de candidats (texte + CLIP, fusion RRF) ;
 le cross-encoder lit chaque couple (question, passage) et les reclasse. Le modèle
-par défaut (`BAAI/bge-reranker-v2-m3`) est le reranker « initial » ; un reranker
-adapté (fine-tuné sur des exemples de maintenance) se branche via RERANKER_MODEL.
+par défaut (`cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`, 118 M paramètres) est le
+reranker « initial » ; le reranker adapté (maintidoc.finetuning, étape 2) se branche via
+RERANKER_MODEL=models/rerankers/maintidoc-reranker-v1.
 """
 from __future__ import annotations
 
