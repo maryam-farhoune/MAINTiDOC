@@ -15,9 +15,12 @@ d'équipement**, montre la **page citée surlignée**, consulte l'historique d'u
 | 1 — RAG documentaire | Extraction PDF (texte, tableaux, images), BGE-M3 + CLIP → PGVector, RAG + agent LangChain, Streamlit | ✅ |
 | 1 — API (L1.4) | API FastAPI : documents, questions, rendu des pages citées | ✅ |
 | 2 — Multimodalité | Analyse photo (Qwen2.5-VL) + recherche CLIP image→image, clarification si photo illisible | ✅ |
-| 2 — Reranking | Cross-encoder `bge-reranker-v2-m3` après fusion RRF (activable) | ✅ |
+| 2 — Reranking | Cross-encoder multilingue après fusion RRF (activable, initial ou adapté) | ✅ |
 | 2 — Sorties structurées | Pydantic : statut, citations vérifiées, incertitudes, question de clarification | ✅ |
-| 2 — Fine-tuning | Jeu de 800–1 500 exemples, reranker adapté, nDCG@5 / MRR@10 | ⏳ |
+| 2 — Corpus | 32 manuels synthétiques, 2 familles (pompes centrifuges, compresseurs à vis) | ✅ |
+| 2 — Jeu d'adaptation (L2.3) | 1 075 exemples vérifiés (question, positif, négatif difficile), répartis par document | ✅ |
+| 2 — Reranker adapté (L2.4) | Entraînement listwise + fiche `model_card.json` ; notebook Colab GPU | ✅ code / ⏳ entraînement |
+| 2 — Rapport (L2.5) | Sans reranker / initial / adapté : nDCG@5, MRR@10, IC 95 % | ✅ code / ⏳ chiffres |
 | 3 — MCP | Serveur MCP (`get_equipment_history`, `get_open_tickets`, `create_ticket`), client stdio | ✅ |
 | 3 — Approbation | Jeton HMAC lié à l'utilisateur **et** au contenu exact, expiration, idempotence, journal d'audit | ✅ |
 | 3 — LangGraph | Graphe d'états avec interruption pour validation humaine | ⏳ |
@@ -70,6 +73,7 @@ maintidoc/
 ├── rag/                     # retriever hybride, reranker, pipeline RAG
 ├── agent/                   # agent LangChain + outils
 ├── vision/photo_analyzer.py # analyse de photo d'équipement
+├── finetuning/              # corpus synthétique, jeu d'adaptation, entraînement, évaluation
 └── maintenance/             # service de démo, serveur et client MCP
 frontend/                    # React + Vite + TypeScript
 prompts/                     # answer_v1, agent_v1, visual_analysis_v1 (versionnés)
@@ -115,6 +119,32 @@ streamlit run app.py
 Machine modeste : `LLM_MODEL=qwen2.5:3b`, ou `EMBED_BACKEND=ollama` + `EMBED_MODEL=nomic-embed-text`
 + `EMBED_DIM=768` (vider alors la table `data_text_chunks`). Reranker : `USE_RERANKER=true`.
 
+## Étape 2 — Fine-tuning du reranker
+
+Le composant adapté est un **petit reranker multilingue** (`cross-encoder/mmarco-mMiniLMv2-L12-H384-v1`,
+118 M paramètres) ; le VLM reste inchangé.
+
+```bash
+python scripts/generate_corpus.py      # 32 PDF synthétiques + jeu de 1 075 exemples (déterministe)
+python scripts/train_reranker.py       # -> models/rerankers/maintidoc-reranker-v1/ (+ model_card.json)
+python scripts/evaluate_reranking.py   # -> reports/etape2_reranking.md / .json
+python scripts/review_dataset.py       # échantillon CSV pour une relecture humaine
+```
+
+Sans GPU : `notebooks/etape2_reranker_colab.ipynb` exécute entraînement et évaluation sur Colab (~15 min).
+
+| Choix | Pourquoi |
+|---|---|
+| Corpus synthétique | Le sujet autorise des documents synthétiques ; les valeurs connues servent de vérité terrain |
+| Négatifs « autre équipement » | Même alarme, même voyant, autre modèle et autres valeurs : l'erreur la plus dangereuse sur le terrain |
+| Répartition par document | Les manuels de test (PCN-65, CVS-22) ne sont jamais vus à l'entraînement |
+| Gabarits de test distincts | On mesure la généralisation à de nouvelles formulations, pas la mémorisation |
+| Perte listwise | Le positif doit sortir premier parmi [positif, négatif difficile, 2 aléatoires] |
+| IC bootstrap + test apparié | Avec ~200 requêtes, un écart de 0,02 peut être du bruit ; le rapport le dit |
+
+Détails : [`data/finetuning/dataset_v1/DATASET_CARD.md`](data/finetuning/dataset_v1/DATASET_CARD.md).
+Indexer le corpus dans l'application : `python scripts/ingest.py data/corpus/*.pdf`.
+
 ## API
 
 | Méthode | Route | Rôle |
@@ -135,5 +165,6 @@ Machine modeste : `LLM_MODEL=qwen2.5:3b`, ou `EMBED_BACKEND=ollama` + `EMBED_MOD
 pytest -q
 ```
 Couvre : extraction et localisation des éléments, PGVector (ignoré si PostgreSQL absent),
-RRF et reranker, sorties structurées, analyse photo et clarification, approbation des tickets
+RRF et reranker, corpus et jeu d'adaptation (répartition, absence de fuite), métriques,
+chaîne entraînement → sauvegarde → évaluation avec un mini-modèle hors ligne, sorties structurées, analyse photo et clarification, approbation des tickets
 (contenu modifié, autre utilisateur, jeton expiré, doublon), serveur MCP en stdio, API.
