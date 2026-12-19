@@ -1,14 +1,14 @@
-import { AlertOctagon, Camera, FileQuestion, Gauge, Network, SendHorizontal, Table2, X } from "lucide-react";
+import { AlertOctagon, Camera, FileQuestion, Gauge, SendHorizontal, Table2, X } from "lucide-react";
 import { type DragEvent, type FormEvent, type KeyboardEvent, useEffect, useRef, useState } from "react";
 import { api } from "../api";
 import type { DocInfo, StructuredAnswer, TicketSeed, Turn } from "../types";
 import { Answer } from "./Answer";
 
 const SUGGESTIONS = [
-  { icon: Table2, text: "Quel score BLEU obtient le Transformer big en anglais-allemand ?" },
-  { icon: Network, text: "Décris l'architecture encodeur-décodeur de la figure 1." },
-  { icon: Gauge, text: "Combien de têtes d'attention utilise le modèle de base ?" },
-  { icon: FileQuestion, text: "Quelle est la pression de service de la pompe P-101 ?" },
+  { icon: AlertOctagon, text: "À quel seuil se déclenche l'alarme A01 du PCN-65 ?" },
+  { icon: Gauge, text: "Que signifie le voyant orange clignotant sur le CVS-22 ?" },
+  { icon: Table2, text: "Tous les combien faut-il vidanger l'huile du CVS-37 ?" },
+  { icon: FileQuestion, text: "Quel couple de serrage pour les boulons d'accouplement de la PCN-80 ?" },
 ];
 
 interface Props {
