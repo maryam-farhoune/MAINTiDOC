@@ -19,6 +19,7 @@ langchain-ollama>=1.0
 # --- MCP (étape 3) ---
 mcp>=1.9,<2
 langgraph>=0.4   # workflow avec interruption pour approbation (étape 3)
+python-telegram-bot>=21   # bot Telegram (étape 4)
 # --- Interface / utilitaires ---
 streamlit>=1.40
 fastapi>=0.115

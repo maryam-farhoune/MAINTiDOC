@@ -417,6 +417,15 @@ def workflow_graph(wf=Depends(get_workflow)):
     return {"mermaid": wf.mermaid()}
 
 
+# ------------------------------------------------------------------ messagerie (étape 4)
+@app.post("/api/messaging/link-code", tags=["messagerie"])
+def messaging_link_code(user: User = Depends(current_user)):
+    """Code à usage court (10 min) à envoyer au bot : `/start <code>`."""
+    from ..bot.linking import CODE_TTL, make_link_code
+    return {"code": make_link_code(user.id), "expires_in": CODE_TTL,
+            "command": f"/start {make_link_code(user.id)}"}
+
+
 # ------------------------------------------------------------------ interface web
 _DIST = ROOT_DIR / "frontend" / "dist"
 if _DIST.exists():

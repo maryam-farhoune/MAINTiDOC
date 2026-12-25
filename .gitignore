@@ -16,3 +16,4 @@ data/uploads/
 models/rerankers/*/
 !models/rerankers/README.md
 data/finetuning/cache/
+data/bot_accounts.json
