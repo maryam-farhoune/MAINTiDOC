@@ -368,6 +368,55 @@ def audit(user: User = Depends(current_user), svc: MaintenanceService = Depends(
     return svc.audit_log()
 
 
+# ------------------------------------------------------------------ workflow LangGraph (étape 3)
+@lru_cache(maxsize=1)
+def get_workflow():
+    from ..workflow.gateway import ServiceGateway
+    from ..workflow.graph import MaintenanceWorkflow
+
+    def answer_fn(question: str) -> dict:
+        return to_structured(get_engines().rag.answer(question), _versions({"mode": "workflow"})).model_dump()
+
+    return MaintenanceWorkflow(gateway=ServiceGateway(get_maintenance()), answer_fn=answer_fn)
+
+
+class WorkflowRequest(BaseModel):
+    message: str = Field(min_length=1, max_length=2000)
+
+
+class WorkflowDecision(BaseModel):
+    decision: Literal["approve", "edit", "cancel"]
+    title: str | None = Field(default=None, max_length=200)
+    description: str | None = Field(default=None, max_length=4000)
+    priority: Literal[PRIORITIES] | None = None  # type: ignore[valid-type]
+
+
+@app.post("/api/workflow", tags=["workflow"])
+def workflow_start(body: WorkflowRequest, user: User = Depends(current_user), wf=Depends(get_workflow)):
+    """Question, historique ou ticket : le graphe s'arrête avant toute création (status
+    `awaiting_approval`) et attend `POST /api/workflow/{thread_id}/resume`."""
+    try:
+        return wf.start(user.id, body.message)
+    except Exception as exc:  # noqa: BLE001
+        raise _map_errors(exc) from exc
+
+
+@app.post("/api/workflow/{thread_id}/resume", tags=["workflow"])
+def workflow_resume(thread_id: str, body: WorkflowDecision, user: User = Depends(current_user),
+                    wf=Depends(get_workflow)):
+    if wf.owner(thread_id) != user.id:   # un fil ne peut être repris que par son auteur
+        raise HTTPException(404, "Fil de discussion introuvable.")
+    try:
+        return wf.resume(thread_id, body.model_dump(exclude_none=True))
+    except Exception as exc:  # noqa: BLE001
+        raise _map_errors(exc) from exc
+
+
+@app.get("/api/workflow/graph", tags=["workflow"])
+def workflow_graph(wf=Depends(get_workflow)):
+    return {"mermaid": wf.mermaid()}
+
+
 # ------------------------------------------------------------------ interface web
 _DIST = ROOT_DIR / "frontend" / "dist"
 if _DIST.exists():

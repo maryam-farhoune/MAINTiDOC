@@ -73,3 +73,22 @@ def test_upload_validation(client):
     assert r.status_code == 403
     r = client.post("/api/analyze", headers=TECH, files={"photo": ("p.gif", b"GIF", "image/gif")})
     assert r.status_code == 422
+
+
+def test_workflow_endpoints_require_owner_and_approval(client, tmp_path):
+    from maintidoc.workflow.gateway import ServiceGateway
+    from maintidoc.workflow.graph import MaintenanceWorkflow
+
+    svc = main.app.dependency_overrides[main.get_maintenance]()
+    wf = MaintenanceWorkflow(gateway=ServiceGateway(svc),
+                             answer_fn=lambda q: {"status": "not_found", "answer": "", "citations": []})
+    main.app.dependency_overrides[main.get_workflow] = lambda: wf
+    r = client.post("/api/workflow", headers=TECH, json={"message": "Créer un ticket pour la C-201 : bruit"})
+    body = r.json()
+    assert body["status"] == "awaiting_approval" and body["draft"]["equipment_id"] == "C-201"
+    tid = body["thread_id"]
+    other = {"X-User-Id": "resp.salma"}
+    assert client.post(f"/api/workflow/{tid}/resume", headers=other, json={"decision": "approve"}).status_code == 404
+    ok = client.post(f"/api/workflow/{tid}/resume", headers=TECH, json={"decision": "approve"}).json()
+    assert ok["status"] == "done" and ok["ticket"]["equipment_id"] == "C-201"
+    assert "mermaid" in client.get("/api/workflow/graph").json()
