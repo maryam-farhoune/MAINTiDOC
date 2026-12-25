@@ -23,9 +23,10 @@ d'équipement**, montre la **page citée surlignée**, consulte l'historique d'u
 | 2 — Rapport (L2.5) | Sans reranker / initial / adapté : nDCG@5, MRR@10, IC 95 % | ✅ code / ⏳ chiffres |
 | 3 — MCP | Serveur MCP (`get_equipment_history`, `get_open_tickets`, `create_ticket`), client stdio | ✅ |
 | 3 — Approbation | Jeton HMAC lié à l'utilisateur **et** au contenu exact, expiration, idempotence, journal d'audit | ✅ |
-| 3 — LangGraph | Graphe d'états avec interruption pour validation humaine | ⏳ |
+| 3 — LangGraph | Graphe d'états avec interruption pour validation humaine ([doc](docs/workflow_langgraph.md)) | ✅ |
 | 4 — Client web | Interface React (chat sourcé, photo, équipements, tickets, documents) | ✅ |
-| 4 — Bot / déploiement | Telegram/Discord, tests de sécurité, ~150 scénarios d'évaluation | ⏳ (Docker Compose prêt) |
+| 4 — Bot Telegram | Commandes, photo, liaison de compte signée, approbation par boutons ([guide](docs/guide_bot_telegram.md)) | ✅ |
+| 4 — Évaluation | ~150 scénarios, latence, qualité des citations | ⏳ |
 
 ## Interface web
 
@@ -74,7 +75,9 @@ maintidoc/
 ├── agent/                   # agent LangChain + outils
 ├── vision/photo_analyzer.py # analyse de photo d'équipement
 ├── finetuning/              # corpus synthétique, jeu d'adaptation, entraînement, évaluation
-└── maintenance/             # service de démo, serveur et client MCP
+├── maintenance/             # service de démo, serveur et client MCP
+├── workflow/                # graphe LangGraph (approbation humaine)
+└── bot/                     # bot Telegram + liaison des comptes
 frontend/                    # React + Vite + TypeScript
 prompts/                     # answer_v1, agent_v1, visual_analysis_v1 (versionnés)
 tests/                       # pytest (faux modèles, PGVector réel si disponible)
@@ -157,6 +160,8 @@ Indexer le corpus dans l'application : `python scripts/ingest.py data/corpus/*.p
 | GET | `/api/equipment`, `/{id}/history`, `/{id}/tickets` | Données de maintenance |
 | POST | `/api/tickets/draft` | Brouillon + jeton d'approbation |
 | POST | `/api/tickets` | Création (409 si le contenu diffère de l'approbation) |
+| POST | `/api/workflow`, `/api/workflow/{id}/resume` | Workflow LangGraph (s'arrête avant la création) |
+| POST | `/api/messaging/link-code` | Code de liaison du bot Telegram |
 | GET | `/api/audit` | Journal (métadonnées uniquement, responsable) |
 
 ## Tests

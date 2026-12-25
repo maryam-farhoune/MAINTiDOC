@@ -42,6 +42,22 @@ services:
       postgres:
         condition: service_healthy
 
+  # Bot Telegram : `docker compose --profile app --profile bot up -d`
+  bot:
+    build: .
+    container_name: maintidoc-bot
+    profiles: ["bot"]
+    command: ["python", "-m", "maintidoc.bot.telegram_bot"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MAINTIDOC_API_URL: http://api:8000
+    volumes:
+      - state:/app/state
+    depends_on:
+      - api
+
   ollama:
     image: ollama/ollama:latest
     container_name: maintidoc-ollama
@@ -53,6 +69,22 @@ services:
 
 volumes:
   pgdata:
+  # Bot Telegram : `docker compose --profile app --profile bot up -d`
+  bot:
+    build: .
+    container_name: maintidoc-bot
+    profiles: ["bot"]
+    command: ["python", "-m", "maintidoc.bot.telegram_bot"]
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MAINTIDOC_API_URL: http://api:8000
+    volumes:
+      - state:/app/state
+    depends_on:
+      - api
+
   ollama:
   hf-cache:
   images:
