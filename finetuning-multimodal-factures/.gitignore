@@ -1,0 +1,7 @@
+factures/
+resultats/
+resultats_essai/
+*.safetensors
+__pycache__/
+.ipynb_checkpoints/
+.venv/

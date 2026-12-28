@@ -1,0 +1,11 @@
+torch
+torchvision
+transformers>=5.27
+trl>=1.20
+peft>=0.22
+datasets>=5.2
+accelerate>=1.16
+pillow
+pandas
+matplotlib
+tqdm
