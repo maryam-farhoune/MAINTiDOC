@@ -4,6 +4,7 @@ from __future__ import annotations
 import os
 from dataclasses import dataclass, field
 from pathlib import Path
+from urllib.parse import quote_plus
 
 from dotenv import load_dotenv
 
@@ -21,7 +22,7 @@ class Settings:
     pg_host: str = _env("PG_HOST", "localhost")
     pg_port: str = _env("PG_PORT", "5432")
     pg_user: str = _env("PG_USER", "postgres")
-    pg_password: str = _env("PG_PASSWORD", "postgres")
+    pg_password: str = field(default=_env("PG_PASSWORD", "postgres"), repr=False)
     pg_database: str = _env("PG_DATABASE", "maintidoc")
     text_table: str = _env("TEXT_TABLE", "text_chunks")    # LlamaIndex crée "data_text_chunks"
     image_table: str = _env("IMAGE_TABLE", "image_clip")   # LlamaIndex crée "data_image_clip"
@@ -53,6 +54,13 @@ class Settings:
     reranker_adapter: str = _env("RERANKER_ADAPTER", str(ROOT_DIR / "models" / "reranker-lora"))
     fetch_k: int = int(_env("FETCH_K", "20"))  # candidats transmis au reranker
 
+    # --- API, sécurité, bot (étape 4) ---
+    api_keys: str = field(default=_env("API_KEYS", ""), repr=False)      # nom:role:sha256,...
+    rate_limit: int = int(_env("RATE_LIMIT", "30"))                      # requêtes par minute et par utilisateur
+    api_url: str = _env("API_URL", "http://localhost:8000")
+    telegram_token: str = field(default=_env("TELEGRAM_TOKEN", ""), repr=False)
+    telegram_utilisateurs: str = field(default=_env("TELEGRAM_UTILISATEURS", ""), repr=False)
+
     # --- Fichiers ---
     data_dir: Path = field(default_factory=lambda: ROOT_DIR / "data")
     prompts_dir: Path = field(default_factory=lambda: ROOT_DIR / "prompts")
@@ -67,7 +75,7 @@ class Settings:
 
     @property
     def sqlalchemy_url(self) -> str:
-        return (f"postgresql+psycopg2://{self.pg_user}:{self.pg_password}"
+        return (f"postgresql+psycopg2://{quote_plus(self.pg_user)}:{quote_plus(self.pg_password)}"
                 f"@{self.pg_host}:{self.pg_port}/{self.pg_database}")
 
 
