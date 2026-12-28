@@ -1,3 +1,27 @@
+# Développement : docker compose up -d postgres     (l'application tourne sur la machine)
+# Tout en Docker : docker compose up -d --build
+# Avec le bot     : docker compose --profile bot up -d --build
+# Les ports sont ouverts sur la machine locale uniquement (127.0.0.1).
+
+x-app: &app
+  build: .
+  image: maintidoc:latest
+  env_file: .env
+  environment: &env
+    PG_HOST: postgres
+    PG_PORT: "5432"
+    OLLAMA_BASE_URL: http://ollama:11434
+    API_URL: http://api:8000
+  volumes:
+    - donnees:/app/data
+    - modeles:/modeles
+  restart: unless-stopped
+  security_opt: ["no-new-privileges:true"]
+  cap_drop: [ALL]
+  depends_on:
+    postgres: {condition: service_healthy}
+    ollama-modeles: {condition: service_completed_successfully}
+
 services:
   postgres:
     image: pgvector/pgvector:pg16
@@ -7,24 +31,59 @@ services:
       POSTGRES_PASSWORD: ${PG_PASSWORD:-postgres}
       POSTGRES_DB: ${PG_DATABASE:-maintidoc}
     ports:
-      - "5432:5432"
+      - "127.0.0.1:${PG_PORT:-5432}:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
       - ./scripts/init_db.sql:/docker-entrypoint-initdb.d/init_db.sql:ro
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U ${PG_USER:-postgres}"]
+      test: ["CMD-SHELL", "pg_isready -U ${PG_USER:-postgres} -d ${PG_DATABASE:-maintidoc}"]
       interval: 5s
       retries: 10
+    restart: unless-stopped
 
   ollama:
     image: ollama/ollama:latest
     container_name: maintidoc-ollama
-    ports:
-      - "11434:11434"
     volumes:
       - ollama:/root/.ollama
-    profiles: ["ollama"]   # optionnel : `docker compose --profile ollama up -d`
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  ollama-modeles:            # télécharge les modèles une fois, puis s'arrête
+    image: ollama/ollama:latest
+    environment:
+      OLLAMA_HOST: http://ollama:11434
+    entrypoint: ["/bin/sh", "-c"]
+    command: ["ollama pull ${LLM_MODEL:-qwen2.5:7b} && ollama pull ${VLM_MODEL:-qwen2.5vl:3b}"]
+    depends_on:
+      ollama: {condition: service_healthy}
+
+  api:
+    <<: *app
+    ports: ["127.0.0.1:8000:8000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:8000/sante', timeout=3)"]
+      interval: 10s
+      start_period: 40s
+      retries: 6
+
+  ui:
+    <<: *app
+    command: ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501", "--server.headless=true"]
+    ports: ["127.0.0.1:8501:8501"]
+
+  bot:
+    <<: *app
+    command: ["python", "-m", "maintidoc.bot.telegram_bot"]
+    profiles: ["bot"]
+    depends_on:
+      api: {condition: service_healthy}
 
 volumes:
   pgdata:
   ollama:
+  donnees:
+  modeles:
