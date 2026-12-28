@@ -1,256 +1,256 @@
-{"question": "Le pupitre de la pompe PC-140 indique E34, quelle est l'action corrective ?", "pertinents": ["PC-140#alarme_E34"], "theme": "alarme"}
-{"question": "Le pupitre du réducteur RE-440 indique E21, quelle est l'action corrective ?", "pertinents": ["RE-440#alarme_E21"], "theme": "alarme"}
-{"question": "la vanne VM-950 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["VM-950#arret"], "theme": "arret"}
-{"question": "mise en sécurité et cadenassage PC-140", "pertinents": ["PC-140#consignation"], "theme": "consignation"}
-{"question": "remise en marche RE-440", "pertinents": ["RE-440#demarrage"], "theme": "demarrage"}
-{"question": "Le pupitre de la pompe PC-140 indique E31, quelle est l'action corrective ?", "pertinents": ["PC-140#alarme_E31"], "theme": "alarme"}
-{"question": "Combien de kW consomme la pompe PC-140 ?", "pertinents": ["PC-140#specs"], "theme": "specs"}
-{"question": "remise en marche MA-620", "pertinents": ["MA-620#demarrage"], "theme": "demarrage"}
-{"question": "Tous les combien d'heures faut-il graisser la vanne VM-950 ?", "pertinents": ["VM-950#lubrification"], "theme": "lubrification"}
-{"question": "Combien de kW consomme le réducteur RE-440 ?", "pertinents": ["RE-440#specs"], "theme": "specs"}
-{"question": "mise en sécurité et cadenassage CV-190", "pertinents": ["CV-190#consignation"], "theme": "consignation"}
-{"question": "fiche technique CV-190 : masse et tension d'alimentation", "pertinents": ["CV-190#specs"], "theme": "specs"}
-{"question": "À combien de N·m régler la clé dynamométrique sur le convoyeur CB-500 ?", "pertinents": ["CB-500#couple"], "theme": "couple"}
-{"question": "mise hors service PC-140", "pertinents": ["PC-140#arret"], "theme": "arret"}
-{"question": "la presse PH-440 tremble, quelle valeur est acceptable ?", "pertinents": ["PH-440#vibration"], "theme": "vibration"}
-{"question": "fiche technique PC-140 : masse et tension d'alimentation", "pertinents": ["PC-140#specs"], "theme": "specs"}
-{"question": "Le pupitre du compresseur CV-190 indique E51, quelle est l'action corrective ?", "pertinents": ["CV-190#alarme_E51"], "theme": "alarme"}
-{"question": "mise hors service VM-950", "pertinents": ["VM-950#arret"], "theme": "arret"}
-{"question": "gamme d'entretien périodique PH-440", "pertinents": ["PH-440#preventif"], "theme": "preventif"}
-{"question": "Le pupitre de la vanne VM-950 indique E52, quelle est l'action corrective ?", "pertinents": ["VM-950#alarme_E52"], "theme": "alarme"}
-{"question": "échauffement toléré PC-140", "pertinents": ["PC-140#temperature"], "theme": "temperature"}
-{"question": "visserie du châssis VM-950, ordre et valeur", "pertinents": ["VM-950#couple"], "theme": "couple"}
-{"question": "référence de graisse PH-440", "pertinents": ["PH-440#lubrification"], "theme": "lubrification"}
-{"question": "échauffement toléré CB-500", "pertinents": ["CB-500#temperature"], "theme": "temperature"}
-{"question": "code article à commander pour CV-190", "pertinents": ["CV-190#pieces"], "theme": "pieces"}
-{"question": "gamme d'entretien périodique MA-620", "pertinents": ["MA-620#preventif"], "theme": "preventif"}
-{"question": "exigences du local pour CV-190", "pertinents": ["CV-190#environnement"], "theme": "environnement"}
-{"question": "À combien de N·m régler la clé dynamométrique sur le réducteur RE-440 ?", "pertinents": ["RE-440#couple"], "theme": "couple"}
-{"question": "Que faire pour travailler sans danger sur le moteur MA-620 ?", "pertinents": ["MA-620#consignation"], "theme": "consignation"}
-{"question": "mise en sécurité et cadenassage PH-440", "pertinents": ["PH-440#consignation"], "theme": "consignation"}
-{"question": "Le pupitre du compresseur CV-190 indique E53, quelle est l'action corrective ?", "pertinents": ["CV-190#alarme_E53"], "theme": "alarme"}
-{"question": "les joints de plaques de EP-900 HS, comment les ou la changer ?", "pertinents": ["EP-900#remplacement"], "theme": "remplacement"}
-{"question": "exigences du local pour CB-500", "pertinents": ["CB-500#environnement"], "theme": "environnement"}
-{"question": "Sur PC-140, elle tourne à vide dès le démarrage : d'où ça vient ?", "pertinents": ["PC-140#alarme_E34"], "theme": "alarme"}
-{"question": "Dans quel ordre remettre le moteur MA-620 en route après un arrêt ?", "pertinents": ["MA-620#demarrage"], "theme": "demarrage"}
-{"question": "Que faut-il garder en magasin pour le réducteur RE-440 ?", "pertinents": ["RE-440#pieces"], "theme": "pieces"}
-{"question": "Que faire pour travailler sans danger sur le compresseur CV-190 ?", "pertinents": ["CV-190#consignation"], "theme": "consignation"}
-{"question": "Sur EP-900, l'eau ressort à peine tiède : d'où ça vient ?", "pertinents": ["EP-900#alarme_E31"], "theme": "alarme"}
-{"question": "référence de graisse CV-190", "pertinents": ["CV-190#lubrification"], "theme": "lubrification"}
-{"question": "Dans quel ordre remettre le convoyeur CB-500 en route après un arrêt ?", "pertinents": ["CB-500#demarrage"], "theme": "demarrage"}
-{"question": "Le pupitre de l'échangeur EP-900 indique E32, quelle est l'action corrective ?", "pertinents": ["EP-900#alarme_E32"], "theme": "alarme"}
-{"question": "visserie du châssis CV-190, ordre et valeur", "pertinents": ["CV-190#couple"], "theme": "couple"}
-{"question": "À combien de N·m régler la clé dynamométrique sur la presse PH-440 ?", "pertinents": ["PH-440#couple"], "theme": "couple"}
-{"question": "le moteur MA-620 tremble, quelle valeur est acceptable ?", "pertinents": ["MA-620#vibration"], "theme": "vibration"}
-{"question": "la presse PH-440 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["PH-440#temperature"], "theme": "temperature"}
-{"question": "À combien de N·m régler la clé dynamométrique sur le moteur MA-620 ?", "pertinents": ["MA-620#couple"], "theme": "couple"}
-{"question": "l'échangeur EP-900 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["EP-900#temperature"], "theme": "temperature"}
-{"question": "À partir de combien de mm/s faut-il stopper le convoyeur CB-500 ?", "pertinents": ["CB-500#vibration"], "theme": "vibration"}
-{"question": "le filtre séparateur de CV-190 HS, comment les ou la changer ?", "pertinents": ["CV-190#remplacement"], "theme": "remplacement"}
-{"question": "Sur CV-190, ça tourne sans arrêt et le manomètre ne monte pas : d'où ça vient ?", "pertinents": ["CV-190#alarme_E52"], "theme": "alarme"}
-{"question": "Le pupitre du compresseur CV-190 indique E52, quelle est l'action corrective ?", "pertinents": ["CV-190#alarme_E52"], "theme": "alarme"}
-{"question": "Le pupitre du convoyeur CB-500 indique E53, quelle est l'action corrective ?", "pertinents": ["CB-500#alarme_E53"], "theme": "alarme"}
-{"question": "Dans quel ordre remettre la presse PH-440 en route après un arrêt ?", "pertinents": ["PH-440#demarrage"], "theme": "demarrage"}
-{"question": "Le pupitre du moteur MA-620 indique E12, quelle est l'action corrective ?", "pertinents": ["MA-620#alarme_E12"], "theme": "alarme"}
-{"question": "fiche technique CB-500 : masse et tension d'alimentation", "pertinents": ["CB-500#specs"], "theme": "specs"}
-{"question": "Sur MA-620, le disjoncteur saute au bout de quelques minutes : d'où ça vient ?", "pertinents": ["MA-620#alarme_E11"], "theme": "alarme"}
-{"question": "visserie du châssis PH-440, ordre et valeur", "pertinents": ["PH-440#couple"], "theme": "couple"}
-{"question": "Étapes pour mettre à neuf les racleurs sur CB-500", "pertinents": ["CB-500#remplacement"], "theme": "remplacement"}
-{"question": "le convoyeur CB-500 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["CB-500#temperature"], "theme": "temperature"}
-{"question": "À partir de combien de mm/s faut-il stopper la vanne VM-950 ?", "pertinents": ["VM-950#vibration"], "theme": "vibration"}
-{"question": "Combien de kW consomme la vanne VM-950 ?", "pertinents": ["VM-950#specs"], "theme": "specs"}
-{"question": "À partir de combien de mm/s faut-il stopper la presse PH-440 ?", "pertinents": ["PH-440#vibration"], "theme": "vibration"}
-{"question": "Le pupitre du réducteur RE-440 indique E24, quelle est l'action corrective ?", "pertinents": ["RE-440#alarme_E24"], "theme": "alarme"}
-{"question": "Dans quel ordre remettre la pompe PC-140 en route après un arrêt ?", "pertinents": ["PC-140#demarrage"], "theme": "demarrage"}
-{"question": "Combien de kW consomme le moteur MA-620 ?", "pertinents": ["MA-620#specs"], "theme": "specs"}
-{"question": "Sur EP-900, une flaque se forme sous le bâti : d'où ça vient ?", "pertinents": ["EP-900#alarme_E33"], "theme": "alarme"}
-{"question": "le réducteur RE-440 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["RE-440#temperature"], "theme": "temperature"}
-{"question": "mise en sécurité et cadenassage EP-900", "pertinents": ["EP-900#consignation"], "theme": "consignation"}
-{"question": "référence de graisse CB-500", "pertinents": ["CB-500#lubrification"], "theme": "lubrification"}
-{"question": "gamme d'entretien périodique EP-900", "pertinents": ["EP-900#preventif"], "theme": "preventif"}
-{"question": "Sur PC-140, de l'eau coule le long de l'arbre : d'où ça vient ?", "pertinents": ["PC-140#alarme_E33"], "theme": "alarme"}
-{"question": "Sur PC-140, un bruit de graviers à l'intérieur : d'où ça vient ?", "pertinents": ["PC-140#alarme_E31"], "theme": "alarme"}
-{"question": "gamme d'entretien périodique VM-950", "pertinents": ["VM-950#preventif"], "theme": "preventif"}
-{"question": "Sur CB-500, la ligne refuse de repartir après qu'on a tiré la corde : d'où ça vient ?", "pertinents": ["CB-500#alarme_E53"], "theme": "alarme"}
-{"question": "la vanne VM-950 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["VM-950#temperature"], "theme": "temperature"}
-{"question": "le presse-étoupe de VM-950 HS, comment les ou la changer ?", "pertinents": ["VM-950#remplacement"], "theme": "remplacement"}
-{"question": "Combien de kW consomme le convoyeur CB-500 ?", "pertinents": ["CB-500#specs"], "theme": "specs"}
-{"question": "l'échangeur EP-900 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["EP-900#arret"], "theme": "arret"}
-{"question": "Que faire pour travailler sans danger sur la pompe PC-140 ?", "pertinents": ["PC-140#consignation"], "theme": "consignation"}
-{"question": "À combien de N·m régler la clé dynamométrique sur le compresseur CV-190 ?", "pertinents": ["CV-190#couple"], "theme": "couple"}
-{"question": "le réducteur RE-440 tremble, quelle valeur est acceptable ?", "pertinents": ["RE-440#vibration"], "theme": "vibration"}
-{"question": "Peut-on placer le compresseur CV-190 dehors ou dans un local poussiéreux ?", "pertinents": ["CV-190#environnement"], "theme": "environnement"}
-{"question": "la pompe PC-140 tremble, quelle valeur est acceptable ?", "pertinents": ["PC-140#vibration"], "theme": "vibration"}
-{"question": "mise en sécurité et cadenassage MA-620", "pertinents": ["MA-620#consignation"], "theme": "consignation"}
-{"question": "exigences du local pour RE-440", "pertinents": ["RE-440#environnement"], "theme": "environnement"}
-{"question": "Tous les combien d'heures faut-il graisser le convoyeur CB-500 ?", "pertinents": ["CB-500#lubrification"], "theme": "lubrification"}
-{"question": "Le pupitre de la presse PH-440 indique E11, quelle est l'action corrective ?", "pertinents": ["PH-440#alarme_E11"], "theme": "alarme"}
-{"question": "code article à commander pour PH-440", "pertinents": ["PH-440#pieces"], "theme": "pieces"}
-{"question": "visserie du châssis EP-900, ordre et valeur", "pertinents": ["EP-900#couple"], "theme": "couple"}
-{"question": "Tous les combien d'heures faut-il graisser le réducteur RE-440 ?", "pertinents": ["RE-440#lubrification"], "theme": "lubrification"}
-{"question": "Sur VM-950, la supervision n'affiche plus sa position : d'où ça vient ?", "pertinents": ["VM-950#alarme_E53"], "theme": "alarme"}
-{"question": "référence de graisse EP-900", "pertinents": ["EP-900#lubrification"], "theme": "lubrification"}
-{"question": "Sur CB-500, le tambour tourne mais le tapis n'avance pas : d'où ça vient ?", "pertinents": ["CB-500#alarme_E52"], "theme": "alarme"}
-{"question": "Quels contrôles réguliers planifier pour la pompe PC-140 ?", "pertinents": ["PC-140#preventif"], "theme": "preventif"}
-{"question": "À partir de combien de mm/s faut-il stopper le réducteur RE-440 ?", "pertinents": ["RE-440#vibration"], "theme": "vibration"}
-{"question": "Peut-on placer la vanne VM-950 dehors ou dans un local poussiéreux ?", "pertinents": ["VM-950#environnement"], "theme": "environnement"}
-{"question": "code article à commander pour RE-440", "pertinents": ["RE-440#pieces"], "theme": "pieces"}
-{"question": "Le pupitre de la vanne VM-950 indique E51, quelle est l'action corrective ?", "pertinents": ["VM-950#alarme_E51"], "theme": "alarme"}
-{"question": "Dans quel ordre remettre la vanne VM-950 en route après un arrêt ?", "pertinents": ["VM-950#demarrage"], "theme": "demarrage"}
-{"question": "Tous les combien d'heures faut-il graisser la presse PH-440 ?", "pertinents": ["PH-440#lubrification"], "theme": "lubrification"}
-{"question": "Dans quel ordre remettre le réducteur RE-440 en route après un arrêt ?", "pertinents": ["RE-440#demarrage"], "theme": "demarrage"}
-{"question": "le convoyeur CB-500 tremble, quelle valeur est acceptable ?", "pertinents": ["CB-500#vibration"], "theme": "vibration"}
-{"question": "Sur VM-950, un jet de vapeur sort autour de la tige : d'où ça vient ?", "pertinents": ["VM-950#alarme_E54"], "theme": "alarme"}
-{"question": "échauffement toléré VM-950", "pertinents": ["VM-950#temperature"], "theme": "temperature"}
-{"question": "l'échangeur EP-900 tremble, quelle valeur est acceptable ?", "pertinents": ["EP-900#vibration"], "theme": "vibration"}
-{"question": "exigences du local pour EP-900", "pertinents": ["EP-900#environnement"], "theme": "environnement"}
-{"question": "échauffement toléré EP-900", "pertinents": ["EP-900#temperature"], "theme": "temperature"}
-{"question": "Étapes pour mettre à neuf les roulements sur MA-620", "pertinents": ["MA-620#remplacement"], "theme": "remplacement"}
-{"question": "Quels contrôles réguliers planifier pour la vanne VM-950 ?", "pertinents": ["VM-950#preventif"], "theme": "preventif"}
-{"question": "Combien de kW consomme le compresseur CV-190 ?", "pertinents": ["CV-190#specs"], "theme": "specs"}
-{"question": "Dans quel ordre remettre le compresseur CV-190 en route après un arrêt ?", "pertinents": ["CV-190#demarrage"], "theme": "demarrage"}
-{"question": "Peut-on placer le réducteur RE-440 dehors ou dans un local poussiéreux ?", "pertinents": ["RE-440#environnement"], "theme": "environnement"}
-{"question": "Le pupitre du convoyeur CB-500 indique E52, quelle est l'action corrective ?", "pertinents": ["CB-500#alarme_E52"], "theme": "alarme"}
-{"question": "mise hors service MA-620", "pertinents": ["MA-620#arret"], "theme": "arret"}
-{"question": "la pompe PC-140 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["PC-140#temperature"], "theme": "temperature"}
-{"question": "Étapes pour mettre à neuf le presse-étoupe sur VM-950", "pertinents": ["VM-950#remplacement"], "theme": "remplacement"}
-{"question": "Tous les combien d'heures faut-il graisser la pompe PC-140 ?", "pertinents": ["PC-140#lubrification"], "theme": "lubrification"}
-{"question": "À partir de combien de mm/s faut-il stopper le compresseur CV-190 ?", "pertinents": ["CV-190#vibration"], "theme": "vibration"}
-{"question": "Sur PH-440, le voyant du filtre est passé au rouge : d'où ça vient ?", "pertinents": ["PH-440#alarme_E13"], "theme": "alarme"}
-{"question": "Étapes pour mettre à neuf les joints de plaques sur EP-900", "pertinents": ["EP-900#remplacement"], "theme": "remplacement"}
-{"question": "remise en marche VM-950", "pertinents": ["VM-950#demarrage"], "theme": "demarrage"}
-{"question": "la pompe PC-140 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["PC-140#arret"], "theme": "arret"}
-{"question": "le moteur MA-620 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["MA-620#temperature"], "theme": "temperature"}
-{"question": "fiche technique VM-950 : masse et tension d'alimentation", "pertinents": ["VM-950#specs"], "theme": "specs"}
-{"question": "Le pupitre du réducteur RE-440 indique E23, quelle est l'action corrective ?", "pertinents": ["RE-440#alarme_E23"], "theme": "alarme"}
-{"question": "Le pupitre du convoyeur CB-500 indique E54, quelle est l'action corrective ?", "pertinents": ["CB-500#alarme_E54"], "theme": "alarme"}
-{"question": "Étapes pour mettre à neuf le filtre séparateur sur CV-190", "pertinents": ["CV-190#remplacement"], "theme": "remplacement"}
-{"question": "mise en sécurité et cadenassage CB-500", "pertinents": ["CB-500#consignation"], "theme": "consignation"}
-{"question": "Tous les combien d'heures faut-il graisser le moteur MA-620 ?", "pertinents": ["MA-620#lubrification"], "theme": "lubrification"}
-{"question": "Le pupitre du moteur MA-620 indique E14, quelle est l'action corrective ?", "pertinents": ["MA-620#alarme_E14"], "theme": "alarme"}
-{"question": "Le pupitre du moteur MA-620 indique E13, quelle est l'action corrective ?", "pertinents": ["MA-620#alarme_E13"], "theme": "alarme"}
-{"question": "Tous les combien d'heures faut-il graisser le compresseur CV-190 ?", "pertinents": ["CV-190#lubrification"], "theme": "lubrification"}
-{"question": "remise en marche PH-440", "pertinents": ["PH-440#demarrage"], "theme": "demarrage"}
-{"question": "Que faut-il garder en magasin pour l'échangeur EP-900 ?", "pertinents": ["EP-900#pieces"], "theme": "pieces"}
-{"question": "Le pupitre du compresseur CV-190 indique E54, quelle est l'action corrective ?", "pertinents": ["CV-190#alarme_E54"], "theme": "alarme"}
-{"question": "référence de graisse VM-950", "pertinents": ["VM-950#lubrification"], "theme": "lubrification"}
-{"question": "référence de graisse RE-440", "pertinents": ["RE-440#lubrification"], "theme": "lubrification"}
-{"question": "Le pupitre de la presse PH-440 indique E12, quelle est l'action corrective ?", "pertinents": ["PH-440#alarme_E12"], "theme": "alarme"}
-{"question": "la garniture de PC-140 HS, comment les ou la changer ?", "pertinents": ["PC-140#remplacement"], "theme": "remplacement"}
-{"question": "exigences du local pour MA-620", "pertinents": ["MA-620#environnement"], "theme": "environnement"}
-{"question": "Sur VM-950, l'actionneur force puis abandonne : d'où ça vient ?", "pertinents": ["VM-950#alarme_E52"], "theme": "alarme"}
-{"question": "les joints de vérin de PH-440 HS, comment les ou la changer ?", "pertinents": ["PH-440#remplacement"], "theme": "remplacement"}
-{"question": "visserie du châssis PC-140, ordre et valeur", "pertinents": ["PC-140#couple"], "theme": "couple"}
-{"question": "code article à commander pour EP-900", "pertinents": ["EP-900#pieces"], "theme": "pieces"}
-{"question": "Combien de kW consomme la presse PH-440 ?", "pertinents": ["PH-440#specs"], "theme": "specs"}
-{"question": "Le pupitre du convoyeur CB-500 indique E51, quelle est l'action corrective ?", "pertinents": ["CB-500#alarme_E51"], "theme": "alarme"}
-{"question": "Peut-on placer l'échangeur EP-900 dehors ou dans un local poussiéreux ?", "pertinents": ["EP-900#environnement"], "theme": "environnement"}
-{"question": "Quels contrôles réguliers planifier pour le compresseur CV-190 ?", "pertinents": ["CV-190#preventif"], "theme": "preventif"}
-{"question": "Que faut-il garder en magasin pour la presse PH-440 ?", "pertinents": ["PH-440#pieces"], "theme": "pieces"}
-{"question": "Le pupitre de l'échangeur EP-900 indique E31, quelle est l'action corrective ?", "pertinents": ["EP-900#alarme_E31"], "theme": "alarme"}
-{"question": "À partir de combien de mm/s faut-il stopper la pompe PC-140 ?", "pertinents": ["PC-140#vibration"], "theme": "vibration"}
-{"question": "échauffement toléré PH-440", "pertinents": ["PH-440#temperature"], "theme": "temperature"}
-{"question": "Le pupitre de l'échangeur EP-900 indique E33, quelle est l'action corrective ?", "pertinents": ["EP-900#alarme_E33"], "theme": "alarme"}
-{"question": "Quels contrôles réguliers planifier pour le réducteur RE-440 ?", "pertinents": ["RE-440#preventif"], "theme": "preventif"}
-{"question": "Que faire pour travailler sans danger sur le convoyeur CB-500 ?", "pertinents": ["CB-500#consignation"], "theme": "consignation"}
-{"question": "Tous les combien d'heures faut-il graisser l'échangeur EP-900 ?", "pertinents": ["EP-900#lubrification"], "theme": "lubrification"}
-{"question": "Sur PH-440, elle n'a plus de force : d'où ça vient ?", "pertinents": ["PH-440#alarme_E11"], "theme": "alarme"}
-{"question": "Le pupitre de la presse PH-440 indique E13, quelle est l'action corrective ?", "pertinents": ["PH-440#alarme_E13"], "theme": "alarme"}
-{"question": "exigences du local pour PC-140", "pertinents": ["PC-140#environnement"], "theme": "environnement"}
-{"question": "mise en sécurité et cadenassage RE-440", "pertinents": ["RE-440#consignation"], "theme": "consignation"}
-{"question": "référence de graisse MA-620", "pertinents": ["MA-620#lubrification"], "theme": "lubrification"}
-{"question": "Sur MA-620, ça grogne mais l'arbre ne bouge pas : d'où ça vient ?", "pertinents": ["MA-620#alarme_E14"], "theme": "alarme"}
-{"question": "À partir de combien de mm/s faut-il stopper l'échangeur EP-900 ?", "pertinents": ["EP-900#vibration"], "theme": "vibration"}
-{"question": "référence de graisse PC-140", "pertinents": ["PC-140#lubrification"], "theme": "lubrification"}
-{"question": "code article à commander pour CB-500", "pertinents": ["CB-500#pieces"], "theme": "pieces"}
-{"question": "Le pupitre de l'échangeur EP-900 indique E34, quelle est l'action corrective ?", "pertinents": ["EP-900#alarme_E34"], "theme": "alarme"}
-{"question": "mise en sécurité et cadenassage VM-950", "pertinents": ["VM-950#consignation"], "theme": "consignation"}
-{"question": "Que faut-il garder en magasin pour la pompe PC-140 ?", "pertinents": ["PC-140#pieces"], "theme": "pieces"}
-{"question": "fiche technique PH-440 : masse et tension d'alimentation", "pertinents": ["PH-440#specs"], "theme": "specs"}
-{"question": "Sur MA-620, le différentiel déclenche par temps humide : d'où ça vient ?", "pertinents": ["MA-620#alarme_E12"], "theme": "alarme"}
-{"question": "À combien de N·m régler la clé dynamométrique sur la pompe PC-140 ?", "pertinents": ["PC-140#couple"], "theme": "couple"}
-{"question": "exigences du local pour PH-440", "pertinents": ["PH-440#environnement"], "theme": "environnement"}
-{"question": "le moteur MA-620 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["MA-620#arret"], "theme": "arret"}
-{"question": "échauffement toléré MA-620", "pertinents": ["MA-620#temperature"], "theme": "temperature"}
-{"question": "fiche technique EP-900 : masse et tension d'alimentation", "pertinents": ["EP-900#specs"], "theme": "specs"}
-{"question": "gamme d'entretien périodique CB-500", "pertinents": ["CB-500#preventif"], "theme": "preventif"}
-{"question": "Sur CB-500, le tapis part toujours du même côté : d'où ça vient ?", "pertinents": ["CB-500#alarme_E51"], "theme": "alarme"}
-{"question": "gamme d'entretien périodique PC-140", "pertinents": ["PC-140#preventif"], "theme": "preventif"}
-{"question": "Quels contrôles réguliers planifier pour le convoyeur CB-500 ?", "pertinents": ["CB-500#preventif"], "theme": "preventif"}
-{"question": "le compresseur CV-190 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["CV-190#arret"], "theme": "arret"}
-{"question": "Quels contrôles réguliers planifier pour le moteur MA-620 ?", "pertinents": ["MA-620#preventif"], "theme": "preventif"}
-{"question": "fiche technique RE-440 : masse et tension d'alimentation", "pertinents": ["RE-440#specs"], "theme": "specs"}
-{"question": "Que faut-il garder en magasin pour le moteur MA-620 ?", "pertinents": ["MA-620#pieces"], "theme": "pieces"}
-{"question": "Le pupitre de la presse PH-440 indique E14, quelle est l'action corrective ?", "pertinents": ["PH-440#alarme_E14"], "theme": "alarme"}
-{"question": "Sur RE-440, des traces grasses sous le carter : d'où ça vient ?", "pertinents": ["RE-440#alarme_E22"], "theme": "alarme"}
-{"question": "Dans quel ordre remettre l'échangeur EP-900 en route après un arrêt ?", "pertinents": ["EP-900#demarrage"], "theme": "demarrage"}
-{"question": "Que faire pour travailler sans danger sur la vanne VM-950 ?", "pertinents": ["VM-950#consignation"], "theme": "consignation"}
-{"question": "À combien de N·m régler la clé dynamométrique sur l'échangeur EP-900 ?", "pertinents": ["EP-900#couple"], "theme": "couple"}
-{"question": "Que faut-il garder en magasin pour le convoyeur CB-500 ?", "pertinents": ["CB-500#pieces"], "theme": "pieces"}
-{"question": "Étapes pour mettre à neuf les joints de vérin sur PH-440", "pertinents": ["PH-440#remplacement"], "theme": "remplacement"}
-{"question": "Quels contrôles réguliers planifier pour la presse PH-440 ?", "pertinents": ["PH-440#preventif"], "theme": "preventif"}
-{"question": "Peut-on placer le convoyeur CB-500 dehors ou dans un local poussiéreux ?", "pertinents": ["CB-500#environnement"], "theme": "environnement"}
-{"question": "Sur CB-500, la matière s'entasse à la jetée : d'où ça vient ?", "pertinents": ["CB-500#alarme_E54"], "theme": "alarme"}
-{"question": "Combien de kW consomme l'échangeur EP-900 ?", "pertinents": ["EP-900#specs"], "theme": "specs"}
-{"question": "échauffement toléré CV-190", "pertinents": ["CV-190#temperature"], "theme": "temperature"}
-{"question": "Sur RE-440, la peinture du carter cloque : d'où ça vient ?", "pertinents": ["RE-440#alarme_E23"], "theme": "alarme"}
-{"question": "mise hors service EP-900", "pertinents": ["EP-900#arret"], "theme": "arret"}
-{"question": "Le pupitre de la vanne VM-950 indique E54, quelle est l'action corrective ?", "pertinents": ["VM-950#alarme_E54"], "theme": "alarme"}
-{"question": "Que faire pour travailler sans danger sur le réducteur RE-440 ?", "pertinents": ["RE-440#consignation"], "theme": "consignation"}
-{"question": "mise hors service CV-190", "pertinents": ["CV-190#arret"], "theme": "arret"}
-{"question": "Sur PH-440, l'huile fume dans le bac : d'où ça vient ?", "pertinents": ["PH-440#alarme_E12"], "theme": "alarme"}
-{"question": "le compresseur CV-190 me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "pertinents": ["CV-190#temperature"], "theme": "temperature"}
-{"question": "Que faut-il garder en magasin pour le compresseur CV-190 ?", "pertinents": ["CV-190#pieces"], "theme": "pieces"}
-{"question": "fiche technique MA-620 : masse et tension d'alimentation", "pertinents": ["MA-620#specs"], "theme": "specs"}
-{"question": "visserie du châssis RE-440, ordre et valeur", "pertinents": ["RE-440#couple"], "theme": "couple"}
-{"question": "Sur PC-140, ça ne refoule presque plus rien : d'où ça vient ?", "pertinents": ["PC-140#alarme_E32"], "theme": "alarme"}
-{"question": "Sur CV-190, on retrouve de l'huile dans les tuyaux d'air : d'où ça vient ?", "pertinents": ["CV-190#alarme_E53"], "theme": "alarme"}
-{"question": "remise en marche CV-190", "pertinents": ["CV-190#demarrage"], "theme": "demarrage"}
-{"question": "remise en marche EP-900", "pertinents": ["EP-900#demarrage"], "theme": "demarrage"}
-{"question": "gamme d'entretien périodique RE-440", "pertinents": ["RE-440#preventif"], "theme": "preventif"}
-{"question": "Sur EP-900, du glycol apparaît côté eau propre : d'où ça vient ?", "pertinents": ["EP-900#alarme_E32"], "theme": "alarme"}
-{"question": "code article à commander pour VM-950", "pertinents": ["VM-950#pieces"], "theme": "pieces"}
-{"question": "Le pupitre du moteur MA-620 indique E11, quelle est l'action corrective ?", "pertinents": ["MA-620#alarme_E11"], "theme": "alarme"}
-{"question": "le réducteur RE-440 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["RE-440#arret"], "theme": "arret"}
-{"question": "gamme d'entretien périodique CV-190", "pertinents": ["CV-190#preventif"], "theme": "preventif"}
-{"question": "Le pupitre du réducteur RE-440 indique E22, quelle est l'action corrective ?", "pertinents": ["RE-440#alarme_E22"], "theme": "alarme"}
-{"question": "mise hors service PH-440", "pertinents": ["PH-440#arret"], "theme": "arret"}
-{"question": "Le pupitre de la vanne VM-950 indique E53, quelle est l'action corrective ?", "pertinents": ["VM-950#alarme_E53"], "theme": "alarme"}
-{"question": "Que faire pour travailler sans danger sur l'échangeur EP-900 ?", "pertinents": ["EP-900#consignation"], "theme": "consignation"}
-{"question": "Que faire pour travailler sans danger sur la presse PH-440 ?", "pertinents": ["PH-440#consignation"], "theme": "consignation"}
-{"question": "code article à commander pour PC-140", "pertinents": ["PC-140#pieces"], "theme": "pieces"}
-{"question": "Sur VM-950, elle reste entrouverte : d'où ça vient ?", "pertinents": ["VM-950#alarme_E51"], "theme": "alarme"}
-{"question": "mise hors service RE-440", "pertinents": ["RE-440#arret"], "theme": "arret"}
-{"question": "les roulements de MA-620 HS, comment les ou la changer ?", "pertinents": ["MA-620#remplacement"], "theme": "remplacement"}
-{"question": "Sur CV-190, l'air qui sort est brûlant : d'où ça vient ?", "pertinents": ["CV-190#alarme_E51"], "theme": "alarme"}
-{"question": "Peut-on placer le moteur MA-620 dehors ou dans un local poussiéreux ?", "pertinents": ["MA-620#environnement"], "theme": "environnement"}
-{"question": "Sur EP-900, l'écart entre les deux manomètres augmente : d'où ça vient ?", "pertinents": ["EP-900#alarme_E34"], "theme": "alarme"}
-{"question": "visserie du châssis MA-620, ordre et valeur", "pertinents": ["MA-620#couple"], "theme": "couple"}
-{"question": "Sur RE-440, l'accouplement s'effrite : d'où ça vient ?", "pertinents": ["RE-440#alarme_E24"], "theme": "alarme"}
-{"question": "remise en marche CB-500", "pertinents": ["CB-500#demarrage"], "theme": "demarrage"}
-{"question": "Étapes pour mettre à neuf la garniture sur PC-140", "pertinents": ["PC-140#remplacement"], "theme": "remplacement"}
-{"question": "la presse PH-440 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["PH-440#arret"], "theme": "arret"}
-{"question": "le convoyeur CB-500 ne va pas servir pendant deux mois, quelles précautions ?", "pertinents": ["CB-500#arret"], "theme": "arret"}
-{"question": "Peut-on placer la presse PH-440 dehors ou dans un local poussiéreux ?", "pertinents": ["PH-440#environnement"], "theme": "environnement"}
-{"question": "À combien de N·m régler la clé dynamométrique sur la vanne VM-950 ?", "pertinents": ["VM-950#couple"], "theme": "couple"}
-{"question": "Sur CV-190, la soupape crache régulièrement : d'où ça vient ?", "pertinents": ["CV-190#alarme_E54"], "theme": "alarme"}
-{"question": "Le pupitre de la pompe PC-140 indique E32, quelle est l'action corrective ?", "pertinents": ["PC-140#alarme_E32"], "theme": "alarme"}
-{"question": "Sur RE-440, un claquement à chaque tour : d'où ça vient ?", "pertinents": ["RE-440#alarme_E21"], "theme": "alarme"}
-{"question": "visserie du châssis CB-500, ordre et valeur", "pertinents": ["CB-500#couple"], "theme": "couple"}
-{"question": "Peut-on placer la pompe PC-140 dehors ou dans un local poussiéreux ?", "pertinents": ["PC-140#environnement"], "theme": "environnement"}
-{"question": "Sur MA-620, on ne peut plus poser la main sur la carcasse : d'où ça vient ?", "pertinents": ["MA-620#alarme_E13"], "theme": "alarme"}
-{"question": "la vanne VM-950 tremble, quelle valeur est acceptable ?", "pertinents": ["VM-950#vibration"], "theme": "vibration"}
-{"question": "Quels contrôles réguliers planifier pour l'échangeur EP-900 ?", "pertinents": ["EP-900#preventif"], "theme": "preventif"}
-{"question": "Étapes pour mettre à neuf les joints à lèvres sur RE-440", "pertinents": ["RE-440#remplacement"], "theme": "remplacement"}
-{"question": "les racleurs de CB-500 HS, comment les ou la changer ?", "pertinents": ["CB-500#remplacement"], "theme": "remplacement"}
-{"question": "Sur PH-440, le coulisseau ne descend plus alors que rien ne gêne : d'où ça vient ?", "pertinents": ["PH-440#alarme_E14"], "theme": "alarme"}
-{"question": "Que faut-il garder en magasin pour la vanne VM-950 ?", "pertinents": ["VM-950#pieces"], "theme": "pieces"}
-{"question": "échauffement toléré RE-440", "pertinents": ["RE-440#temperature"], "theme": "temperature"}
-{"question": "le compresseur CV-190 tremble, quelle valeur est acceptable ?", "pertinents": ["CV-190#vibration"], "theme": "vibration"}
-{"question": "code article à commander pour MA-620", "pertinents": ["MA-620#pieces"], "theme": "pieces"}
-{"question": "exigences du local pour VM-950", "pertinents": ["VM-950#environnement"], "theme": "environnement"}
-{"question": "remise en marche PC-140", "pertinents": ["PC-140#demarrage"], "theme": "demarrage"}
-{"question": "mise hors service CB-500", "pertinents": ["CB-500#arret"], "theme": "arret"}
-{"question": "Le pupitre de la pompe PC-140 indique E33, quelle est l'action corrective ?", "pertinents": ["PC-140#alarme_E33"], "theme": "alarme"}
-{"question": "À partir de combien de mm/s faut-il stopper le moteur MA-620 ?", "pertinents": ["MA-620#vibration"], "theme": "vibration"}
-{"question": "les joints à lèvres de RE-440 HS, comment les ou la changer ?", "pertinents": ["RE-440#remplacement"], "theme": "remplacement"}
+{"question": "secousses anormales MA-620, limite", "pertinents": ["MA-620#vibration"], "theme": "vibration"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour le compresseur CV-190 ?", "pertinents": ["CV-190#lubrification"], "theme": "lubrification"}
+{"question": "conservation de PH-440 à l'arrêt", "pertinents": ["PH-440#arret"], "theme": "arret"}
+{"question": "conditions d'ambiance VM-950", "pertinents": ["VM-950#environnement"], "theme": "environnement"}
+{"question": "mode opératoire de substitution : les roulements, MA-620", "pertinents": ["MA-620#remplacement"], "theme": "remplacement"}
+{"question": "Au secours, elle se bloque à mi-chemin sur la vanne VM-950, je fais quoi ?", "pertinents": ["VM-950#alarme_E52"], "theme": "alarme"}
+{"question": "Je vais mettre les mains dans l'échangeur EP-900, par quoi je commence pour ne pas me blesser ?", "pertinents": ["EP-900#consignation"], "theme": "consignation"}
+{"question": "On veut déplacer le convoyeur CB-500 contre un mur du hangar, c'est possible ?", "pertinents": ["CB-500#environnement"], "theme": "environnement"}
+{"question": "Je vais mettre les mains dans le moteur MA-620, par quoi je commence pour ne pas me blesser ?", "pertinents": ["MA-620#consignation"], "theme": "consignation"}
+{"question": "conditions d'ambiance CB-500", "pertinents": ["CB-500#environnement"], "theme": "environnement"}
+{"question": "code E31 EP-900 signification et remède", "pertinents": ["EP-900#alarme_E31"], "theme": "alarme"}
+{"question": "nombre de tours par minute VM-950", "pertinents": ["VM-950#specs"], "theme": "specs"}
+{"question": "check-list d'inspection MA-620", "pertinents": ["MA-620#preventif"], "theme": "preventif"}
+{"question": "check-list d'inspection PC-140", "pertinents": ["PC-140#preventif"], "theme": "preventif"}
+{"question": "check-list d'inspection CV-190", "pertinents": ["CV-190#preventif"], "theme": "preventif"}
+{"question": "Je dois choisir un palan pour lever le moteur MA-620, quel est son poids ?", "pertinents": ["MA-620#specs"], "theme": "specs"}
+{"question": "Je remonte le convoyeur CB-500 sur son socle, je serre à combien ?", "pertinents": ["CB-500#couple"], "theme": "couple"}
+{"question": "dose de graisse EP-900", "pertinents": ["EP-900#lubrification"], "theme": "lubrification"}
+{"question": "Je passe une commande au fournisseur pour la pompe PC-140, quels numéros indiquer ?", "pertinents": ["PC-140#pieces"], "theme": "pieces"}
+{"question": "Je dois choisir un palan pour lever la presse PH-440, quel est son poids ?", "pertinents": ["PH-440#specs"], "theme": "specs"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur le réducteur RE-440, c'est grave ?", "pertinents": ["RE-440#temperature"], "theme": "temperature"}
+{"question": "pose du cadenas PC-140", "pertinents": ["PC-140#consignation"], "theme": "consignation"}
+{"question": "code E53 VM-950 signification et remède", "pertinents": ["VM-950#alarme_E53"], "theme": "alarme"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour le compresseur CV-190 ?", "pertinents": ["CV-190#preventif"], "theme": "preventif"}
+{"question": "consommables à approvisionner CV-190", "pertinents": ["CV-190#pieces"], "theme": "pieces"}
+{"question": "Au secours, les deux fluides se mélangent sur l'échangeur EP-900, je fais quoi ?", "pertinents": ["EP-900#alarme_E32"], "theme": "alarme"}
+{"question": "L'usine ferme en août, que prévoir pour la presse PH-440 ?", "pertinents": ["PH-440#arret"], "theme": "arret"}
+{"question": "code E34 PC-140 signification et remède", "pertinents": ["PC-140#alarme_E34"], "theme": "alarme"}
+{"question": "code E51 CB-500 signification et remède", "pertinents": ["CB-500#alarme_E51"], "theme": "alarme"}
+{"question": "contrôles au lancement VM-950", "pertinents": ["VM-950#demarrage"], "theme": "demarrage"}
+{"question": "paliers trop chauds CV-190, limite", "pertinents": ["CV-190#temperature"], "theme": "temperature"}
+{"question": "paliers trop chauds PC-140, limite", "pertinents": ["PC-140#temperature"], "theme": "temperature"}
+{"question": "code E33 EP-900 signification et remède", "pertinents": ["EP-900#alarme_E33"], "theme": "alarme"}
+{"question": "nombre de tours par minute MA-620", "pertinents": ["MA-620#specs"], "theme": "specs"}
+{"question": "secousses anormales CB-500, limite", "pertinents": ["CB-500#vibration"], "theme": "vibration"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour le réducteur RE-440 ?", "pertinents": ["RE-440#lubrification"], "theme": "lubrification"}
+{"question": "paliers trop chauds PH-440, limite", "pertinents": ["PH-440#temperature"], "theme": "temperature"}
+{"question": "code E23 RE-440 signification et remède", "pertinents": ["RE-440#alarme_E23"], "theme": "alarme"}
+{"question": "code E52 CV-190 signification et remède", "pertinents": ["CV-190#alarme_E52"], "theme": "alarme"}
+{"question": "code E34 EP-900 signification et remède", "pertinents": ["EP-900#alarme_E34"], "theme": "alarme"}
+{"question": "check-list d'inspection EP-900", "pertinents": ["EP-900#preventif"], "theme": "preventif"}
+{"question": "paliers trop chauds RE-440, limite", "pertinents": ["RE-440#temperature"], "theme": "temperature"}
+{"question": "J'ai reçu la pièce neuve (les joints à lèvres) pour le réducteur RE-440, comment je la pose ?", "pertinents": ["RE-440#remplacement"], "theme": "remplacement"}
+{"question": "Au secours, la jauge est au minimum sur le réducteur RE-440, je fais quoi ?", "pertinents": ["RE-440#alarme_E22"], "theme": "alarme"}
+{"question": "code E21 RE-440 signification et remède", "pertinents": ["RE-440#alarme_E21"], "theme": "alarme"}
+{"question": "On veut déplacer le moteur MA-620 contre un mur du hangar, c'est possible ?", "pertinents": ["MA-620#environnement"], "theme": "environnement"}
+{"question": "effort de serrage ancrages MA-620", "pertinents": ["MA-620#couple"], "theme": "couple"}
+{"question": "paliers trop chauds MA-620, limite", "pertinents": ["MA-620#temperature"], "theme": "temperature"}
+{"question": "mode opératoire de substitution : les joints de vérin, PH-440", "pertinents": ["PH-440#remplacement"], "theme": "remplacement"}
+{"question": "L'usine ferme en août, que prévoir pour le convoyeur CB-500 ?", "pertinents": ["CB-500#arret"], "theme": "arret"}
+{"question": "Au secours, la sécurité optique bloque la descente sur la presse PH-440, je fais quoi ?", "pertinents": ["PH-440#alarme_E14"], "theme": "alarme"}
+{"question": "Je remonte la pompe PC-140 sur son socle, je serre à combien ?", "pertinents": ["PC-140#couple"], "theme": "couple"}
+{"question": "La maintenance est finie, comment je relance la pompe PC-140 ?", "pertinents": ["PC-140#demarrage"], "theme": "demarrage"}
+{"question": "code E32 EP-900 signification et remède", "pertinents": ["EP-900#alarme_E32"], "theme": "alarme"}
+{"question": "effort de serrage ancrages RE-440", "pertinents": ["RE-440#couple"], "theme": "couple"}
+{"question": "consommables à approvisionner EP-900", "pertinents": ["EP-900#pieces"], "theme": "pieces"}
+{"question": "contrôles au lancement MA-620", "pertinents": ["MA-620#demarrage"], "theme": "demarrage"}
+{"question": "dose de graisse RE-440", "pertinents": ["RE-440#lubrification"], "theme": "lubrification"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur la vanne VM-950, c'est grave ?", "pertinents": ["VM-950#temperature"], "theme": "temperature"}
+{"question": "paliers trop chauds EP-900, limite", "pertinents": ["EP-900#temperature"], "theme": "temperature"}
+{"question": "Je remonte le moteur MA-620 sur son socle, je serre à combien ?", "pertinents": ["MA-620#couple"], "theme": "couple"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur le compresseur CV-190, c'est grave ?", "pertinents": ["CV-190#temperature"], "theme": "temperature"}
+{"question": "check-list d'inspection VM-950", "pertinents": ["VM-950#preventif"], "theme": "preventif"}
+{"question": "nombre de tours par minute PC-140", "pertinents": ["PC-140#specs"], "theme": "specs"}
+{"question": "code E14 MA-620 signification et remède", "pertinents": ["MA-620#alarme_E14"], "theme": "alarme"}
+{"question": "Au secours, on trouve de la limaille dans l'huile sur le réducteur RE-440, je fais quoi ?", "pertinents": ["RE-440#alarme_E21"], "theme": "alarme"}
+{"question": "J'ai relevé 4 mm/s sur l'échangeur EP-900, je laisse tourner ?", "pertinents": ["EP-900#vibration"], "theme": "vibration"}
+{"question": "dose de graisse PC-140", "pertinents": ["PC-140#lubrification"], "theme": "lubrification"}
+{"question": "code E53 CV-190 signification et remède", "pertinents": ["CV-190#alarme_E53"], "theme": "alarme"}
+{"question": "Au secours, la bande se décale vers la gauche sur le convoyeur CB-500, je fais quoi ?", "pertinents": ["CB-500#alarme_E51"], "theme": "alarme"}
+{"question": "check-list d'inspection RE-440", "pertinents": ["RE-440#preventif"], "theme": "preventif"}
+{"question": "code E22 RE-440 signification et remède", "pertinents": ["RE-440#alarme_E22"], "theme": "alarme"}
+{"question": "J'ai reçu la pièce neuve (les roulements) pour le moteur MA-620, comment je la pose ?", "pertinents": ["MA-620#remplacement"], "theme": "remplacement"}
+{"question": "Au secours, le corps du moteur est bouillant sur le moteur MA-620, je fais quoi ?", "pertinents": ["MA-620#alarme_E13"], "theme": "alarme"}
+{"question": "On veut déplacer le réducteur RE-440 contre un mur du hangar, c'est possible ?", "pertinents": ["RE-440#environnement"], "theme": "environnement"}
+{"question": "conservation de CV-190 à l'arrêt", "pertinents": ["CV-190#arret"], "theme": "arret"}
+{"question": "contrôles au lancement PH-440", "pertinents": ["PH-440#demarrage"], "theme": "demarrage"}
+{"question": "Au secours, ça fuit autour de l'axe sur la vanne VM-950, je fais quoi ?", "pertinents": ["VM-950#alarme_E54"], "theme": "alarme"}
+{"question": "Je remonte la vanne VM-950 sur son socle, je serre à combien ?", "pertinents": ["VM-950#couple"], "theme": "couple"}
+{"question": "effort de serrage ancrages CV-190", "pertinents": ["CV-190#couple"], "theme": "couple"}
+{"question": "Je remonte le réducteur RE-440 sur son socle, je serre à combien ?", "pertinents": ["RE-440#couple"], "theme": "couple"}
+{"question": "code E11 PH-440 signification et remède", "pertinents": ["PH-440#alarme_E11"], "theme": "alarme"}
+{"question": "Je remonte le compresseur CV-190 sur son socle, je serre à combien ?", "pertinents": ["CV-190#couple"], "theme": "couple"}
+{"question": "Au secours, la protection différentielle tombe après le lavage sur le moteur MA-620, je fais quoi ?", "pertinents": ["MA-620#alarme_E12"], "theme": "alarme"}
+{"question": "secousses anormales PC-140, limite", "pertinents": ["PC-140#vibration"], "theme": "vibration"}
+{"question": "Au secours, plus de retour d'information en salle de contrôle sur la vanne VM-950, je fais quoi ?", "pertinents": ["VM-950#alarme_E53"], "theme": "alarme"}
+{"question": "Je remonte la presse PH-440 sur son socle, je serre à combien ?", "pertinents": ["PH-440#couple"], "theme": "couple"}
+{"question": "L'usine ferme en août, que prévoir pour le compresseur CV-190 ?", "pertinents": ["CV-190#arret"], "theme": "arret"}
+{"question": "La maintenance est finie, comment je relance la presse PH-440 ?", "pertinents": ["PH-440#demarrage"], "theme": "demarrage"}
+{"question": "effort de serrage ancrages CB-500", "pertinents": ["CB-500#couple"], "theme": "couple"}
+{"question": "Au secours, il tire trop d'ampères sur le moteur MA-620, je fais quoi ?", "pertinents": ["MA-620#alarme_E11"], "theme": "alarme"}
+{"question": "code E31 PC-140 signification et remède", "pertinents": ["PC-140#alarme_E31"], "theme": "alarme"}
+{"question": "Au secours, ça ripe et ça sent le caoutchouc sur le convoyeur CB-500, je fais quoi ?", "pertinents": ["CB-500#alarme_E52"], "theme": "alarme"}
+{"question": "L'usine ferme en août, que prévoir pour l'échangeur EP-900 ?", "pertinents": ["EP-900#arret"], "theme": "arret"}
+{"question": "code E54 VM-950 signification et remède", "pertinents": ["VM-950#alarme_E54"], "theme": "alarme"}
+{"question": "dose de graisse VM-950", "pertinents": ["VM-950#lubrification"], "theme": "lubrification"}
+{"question": "J'ai reçu la pièce neuve (la garniture) pour la pompe PC-140, comment je la pose ?", "pertinents": ["PC-140#remplacement"], "theme": "remplacement"}
+{"question": "code E12 PH-440 signification et remède", "pertinents": ["PH-440#alarme_E12"], "theme": "alarme"}
+{"question": "Je vais mettre les mains dans la pompe PC-140, par quoi je commence pour ne pas me blesser ?", "pertinents": ["PC-140#consignation"], "theme": "consignation"}
+{"question": "Au secours, on n'atteint jamais les 7 bars sur le compresseur CV-190, je fais quoi ?", "pertinents": ["CV-190#alarme_E52"], "theme": "alarme"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour le moteur MA-620 ?", "pertinents": ["MA-620#preventif"], "theme": "preventif"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur la pompe PC-140, c'est grave ?", "pertinents": ["PC-140#temperature"], "theme": "temperature"}
+{"question": "contrôles au lancement PC-140", "pertinents": ["PC-140#demarrage"], "theme": "demarrage"}
+{"question": "L'usine ferme en août, que prévoir pour la pompe PC-140 ?", "pertinents": ["PC-140#arret"], "theme": "arret"}
+{"question": "nombre de tours par minute CB-500", "pertinents": ["CB-500#specs"], "theme": "specs"}
+{"question": "conditions d'ambiance MA-620", "pertinents": ["MA-620#environnement"], "theme": "environnement"}
+{"question": "Je passe une commande au fournisseur pour le convoyeur CB-500, quels numéros indiquer ?", "pertinents": ["CB-500#pieces"], "theme": "pieces"}
+{"question": "consommables à approvisionner PH-440", "pertinents": ["PH-440#pieces"], "theme": "pieces"}
+{"question": "Au secours, ça siffle fort par la soupape sur le compresseur CV-190, je fais quoi ?", "pertinents": ["CV-190#alarme_E54"], "theme": "alarme"}
+{"question": "Je passe une commande au fournisseur pour l'échangeur EP-900, quels numéros indiquer ?", "pertinents": ["EP-900#pieces"], "theme": "pieces"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour le moteur MA-620 ?", "pertinents": ["MA-620#lubrification"], "theme": "lubrification"}
+{"question": "code E54 CB-500 signification et remède", "pertinents": ["CB-500#alarme_E54"], "theme": "alarme"}
+{"question": "pose du cadenas VM-950", "pertinents": ["VM-950#consignation"], "theme": "consignation"}
+{"question": "Au secours, le réservoir est brûlant sur la presse PH-440, je fais quoi ?", "pertinents": ["PH-440#alarme_E12"], "theme": "alarme"}
+{"question": "contrôles au lancement EP-900", "pertinents": ["EP-900#demarrage"], "theme": "demarrage"}
+{"question": "secousses anormales EP-900, limite", "pertinents": ["EP-900#vibration"], "theme": "vibration"}
+{"question": "code E52 VM-950 signification et remède", "pertinents": ["VM-950#alarme_E52"], "theme": "alarme"}
+{"question": "dose de graisse CV-190", "pertinents": ["CV-190#lubrification"], "theme": "lubrification"}
+{"question": "conditions d'ambiance EP-900", "pertinents": ["EP-900#environnement"], "theme": "environnement"}
+{"question": "J'ai reçu la pièce neuve (les joints de vérin) pour la presse PH-440, comment je la pose ?", "pertinents": ["PH-440#remplacement"], "theme": "remplacement"}
+{"question": "code E52 CB-500 signification et remède", "pertinents": ["CB-500#alarme_E52"], "theme": "alarme"}
+{"question": "J'ai reçu la pièce neuve (les joints de plaques) pour l'échangeur EP-900, comment je la pose ?", "pertinents": ["EP-900#remplacement"], "theme": "remplacement"}
+{"question": "On veut déplacer le compresseur CV-190 contre un mur du hangar, c'est possible ?", "pertinents": ["CV-190#environnement"], "theme": "environnement"}
+{"question": "code E32 PC-140 signification et remède", "pertinents": ["PC-140#alarme_E32"], "theme": "alarme"}
+{"question": "Je passe une commande au fournisseur pour le compresseur CV-190, quels numéros indiquer ?", "pertinents": ["CV-190#pieces"], "theme": "pieces"}
+{"question": "code E24 RE-440 signification et remède", "pertinents": ["RE-440#alarme_E24"], "theme": "alarme"}
+{"question": "contrôles au lancement CB-500", "pertinents": ["CB-500#demarrage"], "theme": "demarrage"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour la pompe PC-140 ?", "pertinents": ["PC-140#preventif"], "theme": "preventif"}
+{"question": "code E12 MA-620 signification et remède", "pertinents": ["MA-620#alarme_E12"], "theme": "alarme"}
+{"question": "Je dois choisir un palan pour lever la vanne VM-950, quel est son poids ?", "pertinents": ["VM-950#specs"], "theme": "specs"}
+{"question": "J'ai relevé 4 mm/s sur le réducteur RE-440, je laisse tourner ?", "pertinents": ["RE-440#vibration"], "theme": "vibration"}
+{"question": "Je dois choisir un palan pour lever la pompe PC-140, quel est son poids ?", "pertinents": ["PC-140#specs"], "theme": "specs"}
+{"question": "consommables à approvisionner MA-620", "pertinents": ["MA-620#pieces"], "theme": "pieces"}
+{"question": "Au secours, le câble de sécurité a été tiré et rien ne redémarre sur le convoyeur CB-500, je fais quoi ?", "pertinents": ["CB-500#alarme_E53"], "theme": "alarme"}
+{"question": "J'ai reçu la pièce neuve (les racleurs) pour le convoyeur CB-500, comment je la pose ?", "pertinents": ["CB-500#remplacement"], "theme": "remplacement"}
+{"question": "Au secours, impossible de faire tourner l'arbre à la main sur le moteur MA-620, je fais quoi ?", "pertinents": ["MA-620#alarme_E14"], "theme": "alarme"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour l'échangeur EP-900 ?", "pertinents": ["EP-900#lubrification"], "theme": "lubrification"}
+{"question": "code E14 PH-440 signification et remède", "pertinents": ["PH-440#alarme_E14"], "theme": "alarme"}
+{"question": "conservation de CB-500 à l'arrêt", "pertinents": ["CB-500#arret"], "theme": "arret"}
+{"question": "conditions d'ambiance PC-140", "pertinents": ["PC-140#environnement"], "theme": "environnement"}
+{"question": "consommables à approvisionner PC-140", "pertinents": ["PC-140#pieces"], "theme": "pieces"}
+{"question": "Au secours, on se brûle en touchant le boîtier sur le réducteur RE-440, je fais quoi ?", "pertinents": ["RE-440#alarme_E23"], "theme": "alarme"}
+{"question": "Je dois choisir un palan pour lever le convoyeur CB-500, quel est son poids ?", "pertinents": ["CB-500#specs"], "theme": "specs"}
+{"question": "J'ai reçu la pièce neuve (le presse-étoupe) pour la vanne VM-950, comment je la pose ?", "pertinents": ["VM-950#remplacement"], "theme": "remplacement"}
+{"question": "Je dois choisir un palan pour lever l'échangeur EP-900, quel est son poids ?", "pertinents": ["EP-900#specs"], "theme": "specs"}
+{"question": "La maintenance est finie, comment je relance le compresseur CV-190 ?", "pertinents": ["CV-190#demarrage"], "theme": "demarrage"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour la vanne VM-950 ?", "pertinents": ["VM-950#preventif"], "theme": "preventif"}
+{"question": "La maintenance est finie, comment je relance le convoyeur CB-500 ?", "pertinents": ["CB-500#demarrage"], "theme": "demarrage"}
+{"question": "conditions d'ambiance PH-440", "pertinents": ["PH-440#environnement"], "theme": "environnement"}
+{"question": "La maintenance est finie, comment je relance l'échangeur EP-900 ?", "pertinents": ["EP-900#demarrage"], "theme": "demarrage"}
+{"question": "contrôles au lancement CV-190", "pertinents": ["CV-190#demarrage"], "theme": "demarrage"}
+{"question": "pose du cadenas RE-440", "pertinents": ["RE-440#consignation"], "theme": "consignation"}
+{"question": "nombre de tours par minute CV-190", "pertinents": ["CV-190#specs"], "theme": "specs"}
+{"question": "Je dois choisir un palan pour lever le compresseur CV-190, quel est son poids ?", "pertinents": ["CV-190#specs"], "theme": "specs"}
+{"question": "L'usine ferme en août, que prévoir pour la vanne VM-950 ?", "pertinents": ["VM-950#arret"], "theme": "arret"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur l'échangeur EP-900, c'est grave ?", "pertinents": ["EP-900#temperature"], "theme": "temperature"}
+{"question": "dose de graisse CB-500", "pertinents": ["CB-500#lubrification"], "theme": "lubrification"}
+{"question": "Je vais mettre les mains dans le compresseur CV-190, par quoi je commence pour ne pas me blesser ?", "pertinents": ["CV-190#consignation"], "theme": "consignation"}
+{"question": "Au secours, ça crépite à l'aspiration sur la pompe PC-140, je fais quoi ?", "pertinents": ["PC-140#alarme_E31"], "theme": "alarme"}
+{"question": "pose du cadenas PH-440", "pertinents": ["PH-440#consignation"], "theme": "consignation"}
+{"question": "mode opératoire de substitution : les joints à lèvres, RE-440", "pertinents": ["RE-440#remplacement"], "theme": "remplacement"}
+{"question": "Je passe une commande au fournisseur pour la vanne VM-950, quels numéros indiquer ?", "pertinents": ["VM-950#pieces"], "theme": "pieces"}
+{"question": "pose du cadenas EP-900", "pertinents": ["EP-900#consignation"], "theme": "consignation"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour la vanne VM-950 ?", "pertinents": ["VM-950#lubrification"], "theme": "lubrification"}
+{"question": "Je passe une commande au fournisseur pour le moteur MA-620, quels numéros indiquer ?", "pertinents": ["MA-620#pieces"], "theme": "pieces"}
+{"question": "Je vais mettre les mains dans la vanne VM-950, par quoi je commence pour ne pas me blesser ?", "pertinents": ["VM-950#consignation"], "theme": "consignation"}
+{"question": "La maintenance est finie, comment je relance la vanne VM-950 ?", "pertinents": ["VM-950#demarrage"], "theme": "demarrage"}
+{"question": "Au secours, le vérin n'appuie plus assez sur la presse PH-440, je fais quoi ?", "pertinents": ["PH-440#alarme_E11"], "theme": "alarme"}
+{"question": "conservation de MA-620 à l'arrêt", "pertinents": ["MA-620#arret"], "theme": "arret"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour la presse PH-440 ?", "pertinents": ["PH-440#lubrification"], "theme": "lubrification"}
+{"question": "On veut déplacer l'échangeur EP-900 contre un mur du hangar, c'est possible ?", "pertinents": ["EP-900#environnement"], "theme": "environnement"}
+{"question": "check-list d'inspection PH-440", "pertinents": ["PH-440#preventif"], "theme": "preventif"}
+{"question": "effort de serrage ancrages PC-140", "pertinents": ["PC-140#couple"], "theme": "couple"}
+{"question": "Je remonte l'échangeur EP-900 sur son socle, je serre à combien ?", "pertinents": ["EP-900#couple"], "theme": "couple"}
+{"question": "J'ai reçu la pièce neuve (le filtre séparateur) pour le compresseur CV-190, comment je la pose ?", "pertinents": ["CV-190#remplacement"], "theme": "remplacement"}
+{"question": "pose du cadenas CV-190", "pertinents": ["CV-190#consignation"], "theme": "consignation"}
+{"question": "code E13 PH-440 signification et remède", "pertinents": ["PH-440#alarme_E13"], "theme": "alarme"}
+{"question": "effort de serrage ancrages VM-950", "pertinents": ["VM-950#couple"], "theme": "couple"}
+{"question": "paliers trop chauds CB-500, limite", "pertinents": ["CB-500#temperature"], "theme": "temperature"}
+{"question": "nombre de tours par minute EP-900", "pertinents": ["EP-900#specs"], "theme": "specs"}
+{"question": "Au secours, l'alerte filtration s'affiche sur la presse PH-440, je fais quoi ?", "pertinents": ["PH-440#alarme_E13"], "theme": "alarme"}
+{"question": "consommables à approvisionner VM-950", "pertinents": ["VM-950#pieces"], "theme": "pieces"}
+{"question": "Au secours, les deux arbres ne sont plus en face sur le réducteur RE-440, je fais quoi ?", "pertinents": ["RE-440#alarme_E24"], "theme": "alarme"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour l'échangeur EP-900 ?", "pertinents": ["EP-900#preventif"], "theme": "preventif"}
+{"question": "On veut déplacer la presse PH-440 contre un mur du hangar, c'est possible ?", "pertinents": ["PH-440#environnement"], "theme": "environnement"}
+{"question": "mode opératoire de substitution : le filtre séparateur, CV-190", "pertinents": ["CV-190#remplacement"], "theme": "remplacement"}
+{"question": "Au secours, l'air comprimé laisse des taches grasses sur le compresseur CV-190, je fais quoi ?", "pertinents": ["CV-190#alarme_E53"], "theme": "alarme"}
+{"question": "Au secours, rien ne monte quand je la mets en marche sur la pompe PC-140, je fais quoi ?", "pertinents": ["PC-140#alarme_E34"], "theme": "alarme"}
+{"question": "secousses anormales VM-950, limite", "pertinents": ["VM-950#vibration"], "theme": "vibration"}
+{"question": "On veut déplacer la pompe PC-140 contre un mur du hangar, c'est possible ?", "pertinents": ["PC-140#environnement"], "theme": "environnement"}
+{"question": "code E11 MA-620 signification et remède", "pertinents": ["MA-620#alarme_E11"], "theme": "alarme"}
+{"question": "pose du cadenas MA-620", "pertinents": ["MA-620#consignation"], "theme": "consignation"}
+{"question": "consommables à approvisionner CB-500", "pertinents": ["CB-500#pieces"], "theme": "pieces"}
+{"question": "conservation de VM-950 à l'arrêt", "pertinents": ["VM-950#arret"], "theme": "arret"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur le moteur MA-620, c'est grave ?", "pertinents": ["MA-620#temperature"], "theme": "temperature"}
+{"question": "code E54 CV-190 signification et remède", "pertinents": ["CV-190#alarme_E54"], "theme": "alarme"}
+{"question": "Je dois choisir un palan pour lever le réducteur RE-440, quel est son poids ?", "pertinents": ["RE-440#specs"], "theme": "specs"}
+{"question": "code E51 VM-950 signification et remède", "pertinents": ["VM-950#alarme_E51"], "theme": "alarme"}
+{"question": "Au secours, ça goutte par terre à côté du bâti sur l'échangeur EP-900, je fais quoi ?", "pertinents": ["EP-900#alarme_E33"], "theme": "alarme"}
+{"question": "Au secours, on n'a plus qu'un filet en sortie sur la pompe PC-140, je fais quoi ?", "pertinents": ["PC-140#alarme_E32"], "theme": "alarme"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur le convoyeur CB-500, c'est grave ?", "pertinents": ["CB-500#temperature"], "theme": "temperature"}
+{"question": "conditions d'ambiance CV-190", "pertinents": ["CV-190#environnement"], "theme": "environnement"}
+{"question": "consommables à approvisionner RE-440", "pertinents": ["RE-440#pieces"], "theme": "pieces"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour le convoyeur CB-500 ?", "pertinents": ["CB-500#preventif"], "theme": "preventif"}
+{"question": "Au secours, le chauffage ne monte plus en température sur l'échangeur EP-900, je fais quoi ?", "pertinents": ["EP-900#alarme_E31"], "theme": "alarme"}
+{"question": "J'ai relevé 4 mm/s sur la vanne VM-950, je laisse tourner ?", "pertinents": ["VM-950#vibration"], "theme": "vibration"}
+{"question": "J'ai relevé 4 mm/s sur la pompe PC-140, je laisse tourner ?", "pertinents": ["PC-140#vibration"], "theme": "vibration"}
+{"question": "nombre de tours par minute RE-440", "pertinents": ["RE-440#specs"], "theme": "specs"}
+{"question": "J'ai relevé 4 mm/s sur la presse PH-440, je laisse tourner ?", "pertinents": ["PH-440#vibration"], "theme": "vibration"}
+{"question": "code E13 MA-620 signification et remède", "pertinents": ["MA-620#alarme_E13"], "theme": "alarme"}
+{"question": "Je passe une commande au fournisseur pour le réducteur RE-440, quels numéros indiquer ?", "pertinents": ["RE-440#pieces"], "theme": "pieces"}
+{"question": "secousses anormales PH-440, limite", "pertinents": ["PH-440#vibration"], "theme": "vibration"}
+{"question": "L'usine ferme en août, que prévoir pour le réducteur RE-440 ?", "pertinents": ["RE-440#arret"], "theme": "arret"}
+{"question": "La maintenance est finie, comment je relance le moteur MA-620 ?", "pertinents": ["MA-620#demarrage"], "theme": "demarrage"}
+{"question": "code E33 PC-140 signification et remède", "pertinents": ["PC-140#alarme_E33"], "theme": "alarme"}
+{"question": "Je passe une commande au fournisseur pour la presse PH-440, quels numéros indiquer ?", "pertinents": ["PH-440#pieces"], "theme": "pieces"}
+{"question": "Au secours, le sol est mouillé près du joint d'arbre sur la pompe PC-140, je fais quoi ?", "pertinents": ["PC-140#alarme_E33"], "theme": "alarme"}
+{"question": "Je vais mettre les mains dans la presse PH-440, par quoi je commence pour ne pas me blesser ?", "pertinents": ["PH-440#consignation"], "theme": "consignation"}
+{"question": "Le pistolet infrarouge affiche 80 °C sur la presse PH-440, c'est grave ?", "pertinents": ["PH-440#temperature"], "theme": "temperature"}
+{"question": "Au secours, ça passe encore alors qu'elle est commandée fermée sur la vanne VM-950, je fais quoi ?", "pertinents": ["VM-950#alarme_E51"], "theme": "alarme"}
+{"question": "La maintenance est finie, comment je relance le réducteur RE-440 ?", "pertinents": ["RE-440#demarrage"], "theme": "demarrage"}
+{"question": "contrôles au lancement RE-440", "pertinents": ["RE-440#demarrage"], "theme": "demarrage"}
+{"question": "Au secours, le débit baisse et la pompe force sur l'échangeur EP-900, je fais quoi ?", "pertinents": ["EP-900#alarme_E34"], "theme": "alarme"}
+{"question": "paliers trop chauds VM-950, limite", "pertinents": ["VM-950#temperature"], "theme": "temperature"}
+{"question": "mode opératoire de substitution : les racleurs, CB-500", "pertinents": ["CB-500#remplacement"], "theme": "remplacement"}
+{"question": "conservation de RE-440 à l'arrêt", "pertinents": ["RE-440#arret"], "theme": "arret"}
+{"question": "secousses anormales CV-190, limite", "pertinents": ["CV-190#vibration"], "theme": "vibration"}
+{"question": "dose de graisse MA-620", "pertinents": ["MA-620#lubrification"], "theme": "lubrification"}
+{"question": "dose de graisse PH-440", "pertinents": ["PH-440#lubrification"], "theme": "lubrification"}
+{"question": "code E51 CV-190 signification et remède", "pertinents": ["CV-190#alarme_E51"], "theme": "alarme"}
+{"question": "L'usine ferme en août, que prévoir pour le moteur MA-620 ?", "pertinents": ["MA-620#arret"], "theme": "arret"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour la pompe PC-140 ?", "pertinents": ["PC-140#lubrification"], "theme": "lubrification"}
+{"question": "J'ai relevé 4 mm/s sur le moteur MA-620, je laisse tourner ?", "pertinents": ["MA-620#vibration"], "theme": "vibration"}
+{"question": "Au secours, la sortie d'air est bouillante sur le compresseur CV-190, je fais quoi ?", "pertinents": ["CV-190#alarme_E51"], "theme": "alarme"}
+{"question": "Je vais mettre les mains dans le réducteur RE-440, par quoi je commence pour ne pas me blesser ?", "pertinents": ["RE-440#consignation"], "theme": "consignation"}
+{"question": "secousses anormales RE-440, limite", "pertinents": ["RE-440#vibration"], "theme": "vibration"}
+{"question": "conservation de PC-140 à l'arrêt", "pertinents": ["PC-140#arret"], "theme": "arret"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour la presse PH-440 ?", "pertinents": ["PH-440#preventif"], "theme": "preventif"}
+{"question": "mode opératoire de substitution : la garniture, PC-140", "pertinents": ["PC-140#remplacement"], "theme": "remplacement"}
+{"question": "J'ai relevé 4 mm/s sur le compresseur CV-190, je laisse tourner ?", "pertinents": ["CV-190#vibration"], "theme": "vibration"}
+{"question": "mode opératoire de substitution : le presse-étoupe, VM-950", "pertinents": ["VM-950#remplacement"], "theme": "remplacement"}
+{"question": "check-list d'inspection CB-500", "pertinents": ["CB-500#preventif"], "theme": "preventif"}
+{"question": "conditions d'ambiance RE-440", "pertinents": ["RE-440#environnement"], "theme": "environnement"}
+{"question": "mode opératoire de substitution : les joints de plaques, EP-900", "pertinents": ["EP-900#remplacement"], "theme": "remplacement"}
+{"question": "J'ai relevé 4 mm/s sur le convoyeur CB-500, je laisse tourner ?", "pertinents": ["CB-500#vibration"], "theme": "vibration"}
+{"question": "code E53 CB-500 signification et remède", "pertinents": ["CB-500#alarme_E53"], "theme": "alarme"}
+{"question": "effort de serrage ancrages EP-900", "pertinents": ["EP-900#couple"], "theme": "couple"}
+{"question": "Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour le convoyeur CB-500 ?", "pertinents": ["CB-500#lubrification"], "theme": "lubrification"}
+{"question": "Au secours, la chute est complètement bouchée sur le convoyeur CB-500, je fais quoi ?", "pertinents": ["CB-500#alarme_E54"], "theme": "alarme"}
+{"question": "conservation de EP-900 à l'arrêt", "pertinents": ["EP-900#arret"], "theme": "arret"}
+{"question": "nombre de tours par minute PH-440", "pertinents": ["PH-440#specs"], "theme": "specs"}
+{"question": "effort de serrage ancrages PH-440", "pertinents": ["PH-440#couple"], "theme": "couple"}
+{"question": "On veut déplacer la vanne VM-950 contre un mur du hangar, c'est possible ?", "pertinents": ["VM-950#environnement"], "theme": "environnement"}
+{"question": "Je vais mettre les mains dans le convoyeur CB-500, par quoi je commence pour ne pas me blesser ?", "pertinents": ["CB-500#consignation"], "theme": "consignation"}
+{"question": "Je prépare le planning de l'équipe, que faut-il prévoir pour le réducteur RE-440 ?", "pertinents": ["RE-440#preventif"], "theme": "preventif"}
+{"question": "pose du cadenas CB-500", "pertinents": ["CB-500#consignation"], "theme": "consignation"}

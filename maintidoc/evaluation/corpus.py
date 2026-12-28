@@ -3,8 +3,8 @@
 - 30 équipements (10 familles x 3 modèles), 16 passages chacun, comme dans un manuel.
 - Découpage PAR ÉQUIPEMENT : les équipements de test n'apparaissent jamais dans les
   questions d'entraînement.
-- Les formulations des questions de test sont elles aussi différentes de celles de
-  l'entraînement : on mesure la généralisation, pas la mémorisation des gabarits.
+- Entraînement, validation et test ont chacun leurs propres formulations : on choisit l'époque
+  et on mesure la généralisation, pas la mémorisation des gabarits.
 """
 from __future__ import annotations
 
@@ -68,34 +68,111 @@ FAMILLES = {
         ("Surchauffe liquide", "radiateur obstrué", "nettoyer le radiateur et vérifier la courroie", "l'aiguille du liquide est dans la zone rouge")]),
 }
 
-# thème -> (questions d'entraînement, questions de test). {e} = « la pompe PC-210 », {E} = « PC-210 »
+# thème -> formulations (entraînement, validation, test). {e} = « la pompe PC-210 », {E} = « PC-210 »
+# Les trois jeux de formulations sont disjoints.
 QUESTIONS = {
-    "specs": (["Quelle est la puissance nominale de {E} ?", "Donne les caractéristiques techniques de {e}", "vitesse de rotation {E}"],
-              ["Combien de kW consomme {e} ?", "fiche technique {E} : masse et tension d'alimentation"]),
-    "consignation": (["Comment consigner {e} avant intervention ?", "Procédure de consignation {E}", "Quelles étapes de verrouillage pour {e} ?"],
-                     ["Que faire pour travailler sans danger sur {e} ?", "mise en sécurité et cadenassage {E}"]),
-    "demarrage": (["Comment démarrer {e} ?", "Procédure de mise en service de {E}", "Que contrôler avant de lancer {e} ?"],
-                  ["Dans quel ordre remettre {e} en route après un arrêt ?", "remise en marche {E}"]),
-    "arret": (["Comment arrêter {e} ?", "Procédure d'arrêt normal {E}", "Que faire à l'arrêt prolongé de {e} ?"],
-              ["{e} ne va pas servir pendant deux mois, quelles précautions ?", "mise hors service {E}"]),
-    "lubrification": (["Quel lubrifiant utiliser pour {e} ?", "Fréquence de graissage {E}", "Quantité de graisse pour {e}"],
-                      ["Tous les combien d'heures faut-il graisser {e} ?", "référence de graisse {E}"]),
-    "vibration": (["Quel est le seuil de vibration de {E} ?", "Limite d'alarme vibratoire pour {e}", "Vibrations admissibles {E}"],
-                  ["À partir de combien de mm/s faut-il stopper {e} ?", "{e} tremble, quelle valeur est acceptable ?"]),
-    "temperature": (["Quelle température maximale pour {e} ?", "Seuil d'alarme température {E}", "Température normale des paliers de {E}"],
-                    ["{e} me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "échauffement toléré {E}"]),
-    "couple": (["Quel couple de serrage pour {e} ?", "Couple des boulons de fixation {E}", "Valeur de serrage des vis de {E}"],
-               ["À combien de N·m régler la clé dynamométrique sur {e} ?", "visserie du châssis {E}, ordre et valeur"]),
-    "preventif": (["Quel est le plan de maintenance préventive de {E} ?", "Opérations mensuelles sur {e}", "Que vérifier chaque semaine sur {e} ?"],
-                  ["Quels contrôles réguliers planifier pour {e} ?", "gamme d'entretien périodique {E}"]),
-    "pieces": (["Quelles pièces de rechange pour {e} ?", "Référence des roulements de {E}", "Liste des pièces d'usure {E}"],
-               ["Que faut-il garder en magasin pour {e} ?", "code article à commander pour {E}"]),
-    "remplacement": (["Comment remplacer {c} de {E} ?", "Procédure de changement : {c}, {E}", "Démontage : {c} sur {e}"],
-                     ["Étapes pour mettre à neuf {c} sur {E}", "{c} de {E} HS, comment les ou la changer ?"]),
-    "environnement": (["Dans quelles conditions installer {e} ?", "Température ambiante admissible {E}", "Indice de protection de {E}"],
-                      ["Peut-on placer {e} dehors ou dans un local poussiéreux ?", "exigences du local pour {E}"]),
-    "alarme": (["Que signifie l'alarme {k} sur {E} ?", "{e} affiche {k}, que faire ?", "Cause du défaut « {d} » sur {E}"],
-               ["Sur {E}, {p} : d'où ça vient ?", "Le pupitre de {e} indique {k}, quelle est l'action corrective ?"]),
+    "specs": ([
+        "Quelle est la puissance nominale de {E} ?", "Donne les caractéristiques techniques de {e}", "vitesse de rotation {E}",
+        "Sous quelle tension fonctionne {e} ?", "Combien pèse {E} ?", "À quel régime tourne {e} ?", "plaque signalétique {E}",
+        "Quelle puissance prévoir au départ électrique pour {e} ?", "{E} : données constructeur"],
+        ["Combien de kW consomme {e} ?", "fiche technique {E} : masse et tension d'alimentation"],
+        ["Je dois choisir un palan pour lever {e}, quel est son poids ?", "nombre de tours par minute {E}"]),
+    "consignation": ([
+        "Comment consigner {e} avant intervention ?", "Procédure de consignation {E}", "Quelles étapes de verrouillage pour {e} ?",
+        "Comment isoler {e} des énergies ?", "Quelles précautions avant d'ouvrir {e} ?", "condamnation électrique {E}",
+        "Comment être sûr qu'il n'y a plus de courant sur {e} ?", "Qui a le droit d'intervenir sur {E} ?", "{E} : purge des énergies avant travaux"],
+        ["Que faire pour travailler sans danger sur {e} ?", "mise en sécurité et cadenassage {E}"],
+        ["Je vais mettre les mains dans {e}, par quoi je commence pour ne pas me blesser ?", "pose du cadenas {E}"]),
+    "demarrage": ([
+        "Comment démarrer {e} ?", "Procédure de mise en service de {E}", "Que contrôler avant de lancer {e} ?",
+        "Première mise en route de {E}", "Comment vérifier le sens de rotation de {e} ?", "essai à vide {E}",
+        "{e} vient d'être installé(e), comment le ou la lancer ?", "Comment monter en charge {e} ?", "étapes de redémarrage {E}"],
+        ["Dans quel ordre remettre {e} en route après un arrêt ?", "remise en marche {E}"],
+        ["La maintenance est finie, comment je relance {e} ?", "contrôles au lancement {E}"]),
+    "arret": ([
+        "Comment arrêter {e} ?", "Procédure d'arrêt normal {E}", "Que faire à l'arrêt prolongé de {e} ?",
+        "Comment stocker {e} plusieurs semaines ?", "Faut-il vidanger {e} avant une longue inactivité ?", "mise à l'arrêt {E}",
+        "Comment protéger {e} de la rouille quand on ne l'utilise pas ?", "hivernage {E}", "Comment couper {e} proprement ?"],
+        ["{e} ne va pas servir pendant deux mois, quelles précautions ?", "mise hors service {E}"],
+        ["L'usine ferme en août, que prévoir pour {e} ?", "conservation de {E} à l'arrêt"]),
+    "lubrification": ([
+        "Quel lubrifiant utiliser pour {e} ?", "Fréquence de graissage {E}", "Quantité de graisse pour {e}",
+        "Avec quoi graisser {e} ?", "Combien de grammes faut-il injecter dans les paliers de {E} ?", "intervalle de lubrification {E}",
+        "Peut-on mélanger deux graisses sur {e} ?", "périodicité de l'appoint de graisse {E}", "Quand regraisser les roulements de {e} ?"],
+        ["Tous les combien d'heures faut-il graisser {e} ?", "référence de graisse {E}"],
+        ["Je n'ai plus que de la graisse standard au magasin, laquelle est prévue pour {e} ?", "dose de graisse {E}"]),
+    "vibration": ([
+        "Quel est le seuil de vibration de {E} ?", "Limite d'alarme vibratoire pour {e}", "Vibrations admissibles {E}",
+        "{e} vibre beaucoup, est-ce normal ?", "Que faire si les vibrations de {e} augmentent ?", "mesure vibratoire {E}",
+        "À quelle valeur vibratoire faut-il couper {e} ?", "Quand demander une analyse spectrale sur {e} ?", "niveau vibratoire maximal {E}"],
+        ["À partir de combien de mm/s faut-il stopper {e} ?", "{e} tremble, quelle valeur est acceptable ?"],
+        ["J'ai relevé 4 mm/s sur {e}, je laisse tourner ?", "secousses anormales {E}, limite"]),
+    "temperature": ([
+        "Quelle température maximale pour {e} ?", "Seuil d'alarme température {E}", "Température normale des paliers de {E}",
+        "{e} chauffe, à partir de quand s'inquiéter ?", "Comment mesurer la température de {e} ?", "déclenchement thermique {E}",
+        "Les paliers de {e} sont brûlants, quelle est la limite ?", "température de fonctionnement {E}", "surveillance de l'échauffement des paliers {E}"],
+        ["{e} me paraît chaud, jusqu'à combien de degrés est-ce normal ?", "échauffement toléré {E}"],
+        ["Le pistolet infrarouge affiche 80 °C sur {e}, c'est grave ?", "paliers trop chauds {E}, limite"]),
+    "couple": ([
+        "Quel couple de serrage pour {e} ?", "Couple des boulons de fixation {E}", "Valeur de serrage des vis de {E}",
+        "Comment serrer les boulons du châssis de {e} ?", "Quand resserrer les fixations de {e} ?", "serrage en croix {E}",
+        "Quelle classe de boulons sur {e} ?", "newton-mètre fixation {E}", "Les boulons de {e} se desserrent, quel serrage appliquer ?"],
+        ["À combien de N·m régler la clé dynamométrique sur {e} ?", "visserie du châssis {E}, ordre et valeur"],
+        ["Je remonte {e} sur son socle, je serre à combien ?", "effort de serrage ancrages {E}"]),
+    "preventif": ([
+        "Quel est le plan de maintenance préventive de {E} ?", "Opérations mensuelles sur {e}", "Que vérifier chaque semaine sur {e} ?",
+        "Programme d'entretien annuel {E}", "Quelles sont les visites systématiques de {e} ?", "ronde hebdomadaire {E}",
+        "Que contrôler une fois par an sur {e} ?", "calendrier de maintenance {E}", "Quand ouvrir {e} pour mesurer les jeux ?"],
+        ["Quels contrôles réguliers planifier pour {e} ?", "gamme d'entretien périodique {E}"],
+        ["Je prépare le planning de l'équipe, que faut-il prévoir pour {e} ?", "check-list d'inspection {E}"]),
+    "pieces": ([
+        "Quelles pièces de rechange pour {e} ?", "Référence des roulements de {E}", "Liste des pièces d'usure {E}",
+        "Quel roulement est monté sur {e} ?", "Quelle est la référence du jeu de joints de {E} ?", "références magasin {E}",
+        "Combien de pièces garder en stock pour {e} ?", "nomenclature {E}", "Je cherche le numéro de pièce du kit de {e}"],
+        ["Que faut-il garder en magasin pour {e} ?", "code article à commander pour {E}"],
+        ["Je passe une commande au fournisseur pour {e}, quels numéros indiquer ?", "consommables à approvisionner {E}"]),
+    "remplacement": ([
+        "Comment remplacer {c} de {E} ?", "Procédure de changement : {c}, {E}", "Démontage : {c} sur {e}",
+        "Comment monter un élément neuf ({c}) sur {e} ?", "Quel essai faire après avoir changé {c} de {E} ?", "échange {c} {E}",
+        "Dans quel ordre démonter {e} pour accéder à {c} ?", "remontage {c} {E}", "Comment extraire {c} de {e} sans abîmer les portées ?"],
+        ["Étapes pour mettre à neuf {c} sur {E}", "{c} de {E} HS, comment les ou la changer ?"],
+        ["J'ai reçu la pièce neuve ({c}) pour {e}, comment je la pose ?", "mode opératoire de substitution : {c}, {E}"]),
+    "environnement": ([
+        "Dans quelles conditions installer {e} ?", "Température ambiante admissible {E}", "Indice de protection de {E}",
+        "Quel espace laisser autour de {e} ?", "Quelle humidité maximale pour {e} ?", "implantation {E}",
+        "{e} peut-il ou peut-elle rester sous la pluie ?", "dégagement nécessaire {E}", "Faut-il un abri pour {e} ?"],
+        ["Peut-on placer {e} dehors ou dans un local poussiéreux ?", "exigences du local pour {E}"],
+        ["On veut déplacer {e} contre un mur du hangar, c'est possible ?", "conditions d'ambiance {E}"]),
+    "alarme": ([
+        "Que signifie l'alarme {k} sur {E} ?", "{e} affiche {k}, que faire ?", "Cause du défaut « {d} » sur {E}",
+        "{E} en défaut {k}", "Comment acquitter {k} sur {e} ?", "Sur {e} : {p1}. Que vérifier ?", "{E} : {p1}",
+        "Problème sur {e}, {p1}", "Pourquoi {p1} sur {E} ?"],
+        ["Sur {E}, {p} : d'où ça vient ?", "Le pupitre de {e} indique {k}, quelle est l'action corrective ?"],
+        ["Au secours, {p2} sur {e}, je fais quoi ?", "code {k} {E} signification et remède"]),
+}
+
+# plaintes par famille, dans l'ordre des 4 pannes : (entraînement, test). La validation utilise celles de FAMILLES.
+PLAINTES = {
+    "pompe centrifuge": (["elle claque comme si des billes roulaient dedans", "la cuve se remplit beaucoup trop lentement", "ça goutte sous l'arbre", "elle perd son eau quand on l'arrête"],
+                         ["ça crépite à l'aspiration", "on n'a plus qu'un filet en sortie", "le sol est mouillé près du joint d'arbre", "rien ne monte quand je la mets en marche"]),
+    "compresseur à vis": (["il se met en sécurité parce qu'il est trop chaud", "les outils pneumatiques manquent de force", "il faut rajouter de l'huile toutes les semaines", "la valve de sécurité s'ouvre toute seule"],
+                          ["la sortie d'air est bouillante", "on n'atteint jamais les 7 bars", "l'air comprimé laisse des taches grasses", "ça siffle fort par la soupape"]),
+    "moteur asynchrone": (["le relais thermique déclenche souvent", "on prend une châtaigne en touchant la carcasse", "ça sent le vernis chaud", "il ronfle sans tourner"],
+                          ["il tire trop d'ampères", "la protection différentielle tombe après le lavage", "le corps du moteur est bouillant", "impossible de faire tourner l'arbre à la main"]),
+    "convoyeur à bande": (["la bande frotte sur le bâti", "la bande glisse quand elle est chargée", "tout est arrêté depuis que quelqu'un a touché au câble", "le produit déborde en sortie"],
+                          ["la bande se décale vers la gauche", "ça ripe et ça sent le caoutchouc", "le câble de sécurité a été tiré et rien ne redémarre", "la chute est complètement bouchée"]),
+    "ventilateur industriel": (["il secoue tout le plancher", "on entend un claquement puis plus d'air", "la hotte n'aspire presque plus", "ça grince côté transmission"],
+                               ["les boulons du socle se desserrent tellement ça bouge", "la poulie tourne dans le vide", "la poussière reste dans l'atelier", "un bruit aigu vient du roulement"]),
+    "presse hydraulique": (["elle n'arrive plus à emboutir", "le groupe monte trop en température", "l'indicateur de colmatage est allumé", "elle refuse le cycle alors que la zone est libre"],
+                           ["le vérin n'appuie plus assez", "le réservoir est brûlant", "l'alerte filtration s'affiche", "la sécurité optique bloque la descente"]),
+    "échangeur à plaques": (["on ne récupère plus assez de chaleur", "l'eau propre a un goût sucré", "ça suinte entre les plaques", "la pression chute à travers l'appareil"],
+                            ["le chauffage ne monte plus en température", "les deux fluides se mélangent", "ça goutte par terre à côté du bâti", "le débit baisse et la pompe force"]),
+    "réducteur à engrenages": (["ça cogne régulièrement à l'intérieur", "il laisse des gouttes d'huile au sol", "le carter est brûlant", "l'accouplement fait de la poussière de caoutchouc"],
+                               ["on trouve de la limaille dans l'huile", "la jauge est au minimum", "on se brûle en touchant le boîtier", "les deux arbres ne sont plus en face"]),
+    "vanne motorisée": (["elle ne ferme pas jusqu'au bout", "le moteur se met en protection pendant la manœuvre", "l'écran indique une position fausse", "de la vapeur s'échappe en haut"],
+                        ["ça passe encore alors qu'elle est commandée fermée", "elle se bloque à mi-chemin", "plus de retour d'information en salle de contrôle", "ça fuit autour de l'axe"]),
+    "groupe électrogène": (["il tousse et s'arrête aussitôt", "le voyant d'huile reste allumé", "la tension fait varier l'éclairage", "le liquide de refroidissement bout"],
+                           ["rien ne se passe quand je tourne la clé", "l'alerte lubrification est apparue en marche", "les moteurs de l'atelier changent de vitesse tout seuls", "de la vapeur sort du radiateur"]),
 }
 
 
@@ -151,7 +228,8 @@ def _passages(famille: str, code: str, rng: random.Random) -> tuple[list[Passage
     base = rng.randint(1, 5) * 10
     for i, (defaut, cause, remede, plainte) in enumerate(pannes, 1):
         k = f"E{base + i:02d}"
-        add("alarme", f"Code {k} : {defaut}", f"Cause probable : {cause}. Action : {remede}. Acquitter le défaut {k} une fois la cause supprimée.", f"_{k}", k=k, d=defaut.lower(), p=plainte)
+        add("alarme", f"Code {k} : {defaut}", f"Cause probable : {cause}. Action : {remede}. Acquitter le défaut {k} une fois la cause supprimée.", f"_{k}", k=k, d=defaut.lower(), p=plainte,
+            p1=PLAINTES[famille][0][i - 1], p2=PLAINTES[famille][1][i - 1])
     return out, infos
 
 
@@ -169,7 +247,7 @@ def construire(graine: int = 42) -> dict:
             # 18 équipements en entraînement, 4 en validation, 8 en test
             jeu = "test" if m == 2 and f % 5 < 4 else "val" if m == 1 and f % 3 == 0 else "train"
             for p in ps:
-                gabarits = QUESTIONS[p.theme][1 if jeu == "test" else 0]
+                gabarits = QUESTIONS[p.theme][("train", "val", "test").index(jeu)]
                 for g in gabarits:
                     q = _contracter(g.format(e=f"{nom} {code}", E=code, **infos[p.id]))
                     jeux[jeu].append({"question": q, "pertinents": [p.id], "theme": p.theme})

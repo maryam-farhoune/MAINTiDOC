@@ -49,7 +49,7 @@ class Settings:
     min_image_size: int = int(_env("MIN_IMAGE_SIZE", "80"))  # px, ignore les icônes
 
     # --- Reranker (étape 2) ---
-    reranker_enabled: bool = _env("RERANKER_ENABLED", "true").lower() == "true"
+    reranker_enabled: bool = _env("RERANKER_ENABLED", "false").lower() == "true"
     reranker_model: str = _env("RERANKER_MODEL", "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1")
     reranker_adapter: str = _env("RERANKER_ADAPTER", str(ROOT_DIR / "models" / "reranker-lora"))
     fetch_k: int = int(_env("FETCH_K", "20"))  # candidats transmis au reranker

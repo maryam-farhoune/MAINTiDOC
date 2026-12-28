@@ -5,6 +5,7 @@ dans `models/reranker-lora`). Sans adaptateur, le modèle de base est utilisé t
 """
 from __future__ import annotations
 
+import json
 import logging
 import random
 from functools import lru_cache
@@ -14,6 +15,14 @@ from ..config import settings
 
 log = logging.getLogger(__name__)
 MAX_LENGTH = 256
+
+
+def fusionner(scores: list[float], alpha: float) -> list[float]:
+    """Combine deux classements : alpha/rang(reranker) + (1-alpha)/rang(première recherche).
+    alpha = 1 : reranker seul ; alpha = 0 : ordre de départ. Choisi sur la validation."""
+    ordre = sorted(range(len(scores)), key=lambda i: -scores[i])
+    rang = {i: r for r, i in enumerate(ordre, 1)}
+    return [alpha / rang[i] + (1 - alpha) / (i + 1) for i in range(len(scores))]
 
 
 class Reranker:
@@ -30,6 +39,8 @@ class Reranker:
             from peft import PeftModel
 
             self.model = PeftModel.from_pretrained(self.model, str(adaptateur))
+        reglage = Path(adaptateur) / "reglage.json" if self.fine_tune else None
+        self.alpha = json.loads(reglage.read_text())["alpha"] if reglage and reglage.exists() else 1.0
         self.model = self.model.to(self.device).eval()
 
     def logits(self, paires: list[tuple[str, str]]):
@@ -47,10 +58,10 @@ class Reranker:
         return out
 
     def rerank(self, question: str, hits: list, k: int | None = None) -> list:
-        """Reclasse des `Hit` ; le score devient celui du reranker."""
+        """Reclasse des `Hit` reçus dans l'ordre de la première recherche."""
         if not hits:
             return []
-        for h, s in zip(hits, self.scores(question, [h.content for h in hits])):
+        for h, s in zip(hits, fusionner(self.scores(question, [h.content for h in hits]), self.alpha)):
             h.score = s
         return sorted(hits, key=lambda h: h.score, reverse=True)[:k]
 

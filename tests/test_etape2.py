@@ -10,7 +10,7 @@ from PIL import Image
 
 from maintidoc.evaluation.corpus import construire, ecrire, lire
 from maintidoc.evaluation.metrics import evaluer, mrr_at_k, ndcg_at_k
-from maintidoc.rag.reranker import Reranker, entrainer
+from maintidoc.rag.reranker import Reranker, entrainer, fusionner
 from maintidoc.rag.retriever import Hit, MultimodalRetriever
 from maintidoc.vision.photo import (AnalysePhoto, PhotoInvalide, VLMIndisponible, analyser_photo,
                                     lire_analyse, preparer_image)
@@ -39,10 +39,19 @@ def test_corpus_sans_fuite(tmp_path):
     eq = {p.id: p.equipement for p in d["passages"]}
     groupes = {j: {eq[x["pertinents"][0]] for x in d[j]} for j in ("train", "val", "test")}
     assert not groupes["train"] & groupes["test"] and not groupes["val"] & groupes["test"]
-    assert not {x["question"] for x in d["train"]} & {x["question"] for x in d["test"]}
+    from maintidoc.evaluation.corpus import FAMILLES, PLAINTES, QUESTIONS
+    for jeux in QUESTIONS.values():
+        assert len({q for j in jeux for q in j}) == sum(map(len, jeux))      # formulations disjointes
+    assert all(len({*(p[3] for p in FAMILLES[f][6]), *a, *b}) == 12 for f, (a, b) in PLAINTES.items())
 
 
 # --- reranker ---
+def test_fusion():
+    s = [0.1, 0.9, 0.5]                                  # la première recherche préfère 0, le reranker préfère 1
+    assert max(range(3), key=fusionner(s, 1.0).__getitem__) == 1
+    assert max(range(3), key=fusionner(s, 0.0).__getitem__) == 0
+
+
 @pytest.fixture(scope="module")
 def mini(tmp_path_factory):
     from tokenizers import Tokenizer, models, pre_tokenizers, processors, trainers

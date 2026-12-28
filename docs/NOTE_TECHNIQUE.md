@@ -50,8 +50,7 @@ citées (✅) et non citées.
   et des requêtes en français. Les descriptions VLM compensent en partie.
 - **Le LLM local** peut omettre une citation ou mal choisir un outil ; les citations invalides sont
   filtrées mais la justesse de l'affirmation n'est pas vérifiée automatiquement.
-- **Pas de reranker** ni d'évaluation chiffrée (nDCG, MRR) : prévus à l'étape 2.
-- **Pas d'authentification ni de contrôle d'accès** par document : prévus aux étapes 3-4.
+- **Pas de contrôle d'accès par document** : tout compte valide lit tous les manuels indexés.
 
 ## 4. Questions de test
 
@@ -78,3 +77,43 @@ Réponses attendues tirées du document (à comparer aux réponses obtenues en d
   filtrage par type, recherche CLIP, RAG simple et boucle d'outils de l'agent.
 - Les réponses des vrais modèles (BGE-M3, CLIP, Qwen) restent à valider sur une machine avec
   Ollama ; les réponses du tableau ci-dessus sont celles attendues, pas des résultats observés.
+
+---
+
+# Partie II — Photos et reranker
+
+- **Photo** : vérifiée (JPEG, PNG, WEBP), réorientée, réduite à 1280 px et ré-encodée, ce qui supprime les
+  métadonnées (dont le GPS). Qwen2.5-VL répond en JSON validé par Pydantic ; les codes lus sur la plaque
+  enrichissent la requête envoyée au RAG. La réponse sépare ce qui est vu de ce que dit le manuel.
+- **Reranker** : `mmarco-mMiniLMv2-L12-H384-v1` (multilingue) relit 20 candidats. Adaptateur LoRA
+  (r = 16, `query` et `value`, tête de classement entraînée), perte softmax à 1 positif contre 7 négatifs difficiles.
+- **Protocole** : 30 équipements fictifs, 480 passages. Découpage par équipement (18 / 4 / 8) et formulations propres
+  à chaque jeu. L'époque et le poids du reranker (`alpha`) sont choisis sur la validation. Le corpus étant généré, les scores ne prédisent pas
+  ceux de vrais manuels.
+
+# Partie III — Workflow et MCP
+
+- **Pourquoi `interrupt` ?** L'exécution s'arrête avant l'ouverture du ticket ; l'état est dans PostgreSQL et
+  reprend après la décision, même si l'application a redémarré (testé).
+- **Garanties** : statut initial `en_attente` imposé ; décision par `UPDATE … WHERE statut = 'en_attente'`, donc
+  une seule décision possible même en cas d'appels simultanés ; rôle vérifié par le dépôt lui-même et pas seulement
+  par l'interface ; journal des propositions et décisions.
+- **MCP** : aucun outil d'approbation n'est exposé. Un modèle manipulé par un document piégé peut au pire proposer
+  un ticket, qu'un humain verra.
+- **Repli** : si le LLM échoue, l'orientation retombe sur la documentation et le ticket reprend la demande telle quelle.
+
+# Partie IV — Sécurité et déploiement
+
+| Risque | Mesure |
+|---|---|
+| Accès non autorisé | Clés de 256 bits, seule l'empreinte SHA-256 est stockée ; refus par défaut si aucune clé |
+| Abus | Limite par utilisateur et par IP en cas d'échecs ; taille maximale des requêtes et fichiers |
+| Fichiers piégés | Vérification du contenu, nom de fichier nettoyé, dossier temporaire |
+| Injection par un document ou une photo | Contenu traité comme une donnée, outils en lecture seule, approbation humaine |
+| Fuite d'information | Erreurs génériques, chemins internes retirés, secrets hors des journaux |
+| Bot | Liste d'identifiants autorisés, chacun avec sa propre clé ; conversations privées uniquement |
+| Conteneurs | Utilisateur non root, capacités retirées, ports ouverts sur 127.0.0.1 |
+
+**Limites** : la limite de débit est en mémoire (un seul processus) ; pas de HTTPS intégré (à placer derrière un
+reverse proxy avant toute exposition) ; l'image Docker, le vrai bot Telegram et les réponses de Qwen via Ollama restent à
+valider sur une machine équipée.
