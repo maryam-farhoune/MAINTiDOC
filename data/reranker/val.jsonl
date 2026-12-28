@@ -1,0 +1,192 @@
+{"question": "Que vérifier chaque semaine sur le convoyeur CB-570 ?", "pertinents": ["CB-570#preventif"], "theme": "preventif"}
+{"question": "la pompe PC-250 affiche E44, que faire ?", "pertinents": ["PC-250#alarme_E44"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E14 sur GE-350 ?", "pertinents": ["GE-350#alarme_E14"], "theme": "alarme"}
+{"question": "Que faire à l'arrêt prolongé de l'échangeur EP-690 ?", "pertinents": ["EP-690#arret"], "theme": "arret"}
+{"question": "Donne les caractéristiques techniques du convoyeur CB-570", "pertinents": ["CB-570#specs"], "theme": "specs"}
+{"question": "Dans quelles conditions installer le groupe GE-350 ?", "pertinents": ["GE-350#environnement"], "theme": "environnement"}
+{"question": "Que signifie l'alarme E41 sur PC-250 ?", "pertinents": ["PC-250#alarme_E41"], "theme": "alarme"}
+{"question": "Seuil d'alarme température GE-350", "pertinents": ["GE-350#temperature"], "theme": "temperature"}
+{"question": "le groupe GE-350 affiche E11, que faire ?", "pertinents": ["GE-350#alarme_E11"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E52 sur CB-570 ?", "pertinents": ["CB-570#alarme_E52"], "theme": "alarme"}
+{"question": "Cause du défaut « perte de charge élevée » sur EP-690", "pertinents": ["EP-690#alarme_E24"], "theme": "alarme"}
+{"question": "le convoyeur CB-570 affiche E51, que faire ?", "pertinents": ["CB-570#alarme_E51"], "theme": "alarme"}
+{"question": "Indice de protection de GE-350", "pertinents": ["GE-350#environnement"], "theme": "environnement"}
+{"question": "Quel est le seuil de vibration de CB-570 ?", "pertinents": ["CB-570#vibration"], "theme": "vibration"}
+{"question": "Donne les caractéristiques techniques de la pompe PC-250", "pertinents": ["PC-250#specs"], "theme": "specs"}
+{"question": "Que signifie l'alarme E12 sur GE-350 ?", "pertinents": ["GE-350#alarme_E12"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E44 sur PC-250 ?", "pertinents": ["PC-250#alarme_E44"], "theme": "alarme"}
+{"question": "Procédure de consignation CB-570", "pertinents": ["CB-570#consignation"], "theme": "consignation"}
+{"question": "Quel lubrifiant utiliser pour la pompe PC-250 ?", "pertinents": ["PC-250#lubrification"], "theme": "lubrification"}
+{"question": "Température normale des paliers de GE-350", "pertinents": ["GE-350#temperature"], "theme": "temperature"}
+{"question": "vitesse de rotation GE-350", "pertinents": ["GE-350#specs"], "theme": "specs"}
+{"question": "Température normale des paliers de CB-570", "pertinents": ["CB-570#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « mélange des circuits » sur EP-690", "pertinents": ["EP-690#alarme_E22"], "theme": "alarme"}
+{"question": "le convoyeur CB-570 affiche E53, que faire ?", "pertinents": ["CB-570#alarme_E53"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de EP-690 ?", "pertinents": ["EP-690#vibration"], "theme": "vibration"}
+{"question": "Limite d'alarme vibratoire pour l'échangeur EP-690", "pertinents": ["EP-690#vibration"], "theme": "vibration"}
+{"question": "Comment arrêter la pompe PC-250 ?", "pertinents": ["PC-250#arret"], "theme": "arret"}
+{"question": "Dans quelles conditions installer le convoyeur CB-570 ?", "pertinents": ["CB-570#environnement"], "theme": "environnement"}
+{"question": "Comment remplacer la garniture de PC-250 ?", "pertinents": ["PC-250#remplacement"], "theme": "remplacement"}
+{"question": "Procédure de consignation PC-250", "pertinents": ["PC-250#consignation"], "theme": "consignation"}
+{"question": "Cause du défaut « surchauffe liquide » sur GE-350", "pertinents": ["GE-350#alarme_E14"], "theme": "alarme"}
+{"question": "la pompe PC-250 affiche E42, que faire ?", "pertinents": ["PC-250#alarme_E42"], "theme": "alarme"}
+{"question": "Quel couple de serrage pour le convoyeur CB-570 ?", "pertinents": ["CB-570#couple"], "theme": "couple"}
+{"question": "Procédure de consignation EP-690", "pertinents": ["EP-690#consignation"], "theme": "consignation"}
+{"question": "Quelles étapes de verrouillage pour l'échangeur EP-690 ?", "pertinents": ["EP-690#consignation"], "theme": "consignation"}
+{"question": "Quel lubrifiant utiliser pour le groupe GE-350 ?", "pertinents": ["GE-350#lubrification"], "theme": "lubrification"}
+{"question": "Quel couple de serrage pour le groupe GE-350 ?", "pertinents": ["GE-350#couple"], "theme": "couple"}
+{"question": "le groupe GE-350 affiche E13, que faire ?", "pertinents": ["GE-350#alarme_E13"], "theme": "alarme"}
+{"question": "vitesse de rotation PC-250", "pertinents": ["PC-250#specs"], "theme": "specs"}
+{"question": "Démontage : le filtre à gazole sur le groupe GE-350", "pertinents": ["GE-350#remplacement"], "theme": "remplacement"}
+{"question": "Que signifie l'alarme E23 sur EP-690 ?", "pertinents": ["EP-690#alarme_E23"], "theme": "alarme"}
+{"question": "Que contrôler avant de lancer le convoyeur CB-570 ?", "pertinents": ["CB-570#demarrage"], "theme": "demarrage"}
+{"question": "Cause du défaut « fréquence instable » sur GE-350", "pertinents": ["GE-350#alarme_E13"], "theme": "alarme"}
+{"question": "Quantité de graisse pour le convoyeur CB-570", "pertinents": ["CB-570#lubrification"], "theme": "lubrification"}
+{"question": "Comment démarrer le groupe GE-350 ?", "pertinents": ["GE-350#demarrage"], "theme": "demarrage"}
+{"question": "vitesse de rotation CB-570", "pertinents": ["CB-570#specs"], "theme": "specs"}
+{"question": "Comment arrêter le convoyeur CB-570 ?", "pertinents": ["CB-570#arret"], "theme": "arret"}
+{"question": "Couple des boulons de fixation PC-250", "pertinents": ["PC-250#couple"], "theme": "couple"}
+{"question": "Procédure de mise en service de PC-250", "pertinents": ["PC-250#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E11 sur GE-350 ?", "pertinents": ["GE-350#alarme_E11"], "theme": "alarme"}
+{"question": "Que vérifier chaque semaine sur le groupe GE-350 ?", "pertinents": ["GE-350#preventif"], "theme": "preventif"}
+{"question": "Couple des boulons de fixation EP-690", "pertinents": ["EP-690#couple"], "theme": "couple"}
+{"question": "Quel lubrifiant utiliser pour le convoyeur CB-570 ?", "pertinents": ["CB-570#lubrification"], "theme": "lubrification"}
+{"question": "Procédure de changement : les joints de plaques, EP-690", "pertinents": ["EP-690#remplacement"], "theme": "remplacement"}
+{"question": "Que faire à l'arrêt prolongé du convoyeur CB-570 ?", "pertinents": ["CB-570#arret"], "theme": "arret"}
+{"question": "Cause du défaut « cavitation détectée » sur PC-250", "pertinents": ["PC-250#alarme_E41"], "theme": "alarme"}
+{"question": "Quelles pièces de rechange pour le groupe GE-350 ?", "pertinents": ["GE-350#pieces"], "theme": "pieces"}
+{"question": "Référence des roulements de CB-570", "pertinents": ["CB-570#pieces"], "theme": "pieces"}
+{"question": "Que signifie l'alarme E43 sur PC-250 ?", "pertinents": ["PC-250#alarme_E43"], "theme": "alarme"}
+{"question": "Procédure de mise en service de GE-350", "pertinents": ["GE-350#demarrage"], "theme": "demarrage"}
+{"question": "Donne les caractéristiques techniques du groupe GE-350", "pertinents": ["GE-350#specs"], "theme": "specs"}
+{"question": "Quelles étapes de verrouillage pour la pompe PC-250 ?", "pertinents": ["PC-250#consignation"], "theme": "consignation"}
+{"question": "Comment remplacer le filtre à gazole de GE-350 ?", "pertinents": ["GE-350#remplacement"], "theme": "remplacement"}
+{"question": "Quelle température maximale pour le convoyeur CB-570 ?", "pertinents": ["CB-570#temperature"], "theme": "temperature"}
+{"question": "Comment consigner l'échangeur EP-690 avant intervention ?", "pertinents": ["EP-690#consignation"], "theme": "consignation"}
+{"question": "Quelles pièces de rechange pour l'échangeur EP-690 ?", "pertinents": ["EP-690#pieces"], "theme": "pieces"}
+{"question": "Comment démarrer la pompe PC-250 ?", "pertinents": ["PC-250#demarrage"], "theme": "demarrage"}
+{"question": "Procédure d'arrêt normal PC-250", "pertinents": ["PC-250#arret"], "theme": "arret"}
+{"question": "Cause du défaut « débit insuffisant » sur PC-250", "pertinents": ["PC-250#alarme_E42"], "theme": "alarme"}
+{"question": "Démontage : les joints de plaques sur l'échangeur EP-690", "pertinents": ["EP-690#remplacement"], "theme": "remplacement"}
+{"question": "Quelle température maximale pour l'échangeur EP-690 ?", "pertinents": ["EP-690#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « pression d'huile basse » sur GE-350", "pertinents": ["GE-350#alarme_E12"], "theme": "alarme"}
+{"question": "l'échangeur EP-690 affiche E23, que faire ?", "pertinents": ["EP-690#alarme_E23"], "theme": "alarme"}
+{"question": "Température ambiante admissible GE-350", "pertinents": ["GE-350#environnement"], "theme": "environnement"}
+{"question": "Quelles étapes de verrouillage pour le convoyeur CB-570 ?", "pertinents": ["CB-570#consignation"], "theme": "consignation"}
+{"question": "Quelle est la puissance nominale de CB-570 ?", "pertinents": ["CB-570#specs"], "theme": "specs"}
+{"question": "Référence des roulements de EP-690", "pertinents": ["EP-690#pieces"], "theme": "pieces"}
+{"question": "Seuil d'alarme température CB-570", "pertinents": ["CB-570#temperature"], "theme": "temperature"}
+{"question": "Que faire à l'arrêt prolongé de la pompe PC-250 ?", "pertinents": ["PC-250#arret"], "theme": "arret"}
+{"question": "Que signifie l'alarme E54 sur CB-570 ?", "pertinents": ["CB-570#alarme_E54"], "theme": "alarme"}
+{"question": "Quelle est la puissance nominale de EP-690 ?", "pertinents": ["EP-690#specs"], "theme": "specs"}
+{"question": "Que contrôler avant de lancer la pompe PC-250 ?", "pertinents": ["PC-250#demarrage"], "theme": "demarrage"}
+{"question": "Comment consigner le convoyeur CB-570 avant intervention ?", "pertinents": ["CB-570#consignation"], "theme": "consignation"}
+{"question": "Quel est le plan de maintenance préventive de CB-570 ?", "pertinents": ["CB-570#preventif"], "theme": "preventif"}
+{"question": "Que signifie l'alarme E13 sur GE-350 ?", "pertinents": ["GE-350#alarme_E13"], "theme": "alarme"}
+{"question": "Cause du défaut « arrêt d'urgence à câble actionné » sur CB-570", "pertinents": ["CB-570#alarme_E53"], "theme": "alarme"}
+{"question": "Quelle est la puissance nominale de PC-250 ?", "pertinents": ["PC-250#specs"], "theme": "specs"}
+{"question": "Quel couple de serrage pour l'échangeur EP-690 ?", "pertinents": ["EP-690#couple"], "theme": "couple"}
+{"question": "la pompe PC-250 affiche E43, que faire ?", "pertinents": ["PC-250#alarme_E43"], "theme": "alarme"}
+{"question": "Comment consigner le groupe GE-350 avant intervention ?", "pertinents": ["GE-350#consignation"], "theme": "consignation"}
+{"question": "Cause du défaut « patinage » sur CB-570", "pertinents": ["CB-570#alarme_E52"], "theme": "alarme"}
+{"question": "le convoyeur CB-570 affiche E54, que faire ?", "pertinents": ["CB-570#alarme_E54"], "theme": "alarme"}
+{"question": "l'échangeur EP-690 affiche E24, que faire ?", "pertinents": ["EP-690#alarme_E24"], "theme": "alarme"}
+{"question": "Cause du défaut « encrassement des plaques » sur EP-690", "pertinents": ["EP-690#alarme_E21"], "theme": "alarme"}
+{"question": "Température ambiante admissible PC-250", "pertinents": ["PC-250#environnement"], "theme": "environnement"}
+{"question": "le convoyeur CB-570 affiche E52, que faire ?", "pertinents": ["CB-570#alarme_E52"], "theme": "alarme"}
+{"question": "Que vérifier chaque semaine sur l'échangeur EP-690 ?", "pertinents": ["EP-690#preventif"], "theme": "preventif"}
+{"question": "Liste des pièces d'usure CB-570", "pertinents": ["CB-570#pieces"], "theme": "pieces"}
+{"question": "Comment consigner la pompe PC-250 avant intervention ?", "pertinents": ["PC-250#consignation"], "theme": "consignation"}
+{"question": "Valeur de serrage des vis de GE-350", "pertinents": ["GE-350#couple"], "theme": "couple"}
+{"question": "le groupe GE-350 affiche E12, que faire ?", "pertinents": ["GE-350#alarme_E12"], "theme": "alarme"}
+{"question": "Fréquence de graissage GE-350", "pertinents": ["GE-350#lubrification"], "theme": "lubrification"}
+{"question": "Comment remplacer les racleurs de CB-570 ?", "pertinents": ["CB-570#remplacement"], "theme": "remplacement"}
+{"question": "Quel est le plan de maintenance préventive de GE-350 ?", "pertinents": ["GE-350#preventif"], "theme": "preventif"}
+{"question": "Que contrôler avant de lancer l'échangeur EP-690 ?", "pertinents": ["EP-690#demarrage"], "theme": "demarrage"}
+{"question": "vitesse de rotation EP-690", "pertinents": ["EP-690#specs"], "theme": "specs"}
+{"question": "Limite d'alarme vibratoire pour le groupe GE-350", "pertinents": ["GE-350#vibration"], "theme": "vibration"}
+{"question": "Comment démarrer le convoyeur CB-570 ?", "pertinents": ["CB-570#demarrage"], "theme": "demarrage"}
+{"question": "Procédure de mise en service de EP-690", "pertinents": ["EP-690#demarrage"], "theme": "demarrage"}
+{"question": "Quel est le plan de maintenance préventive de EP-690 ?", "pertinents": ["EP-690#preventif"], "theme": "preventif"}
+{"question": "Comment remplacer les joints de plaques de EP-690 ?", "pertinents": ["EP-690#remplacement"], "theme": "remplacement"}
+{"question": "Indice de protection de PC-250", "pertinents": ["PC-250#environnement"], "theme": "environnement"}
+{"question": "Liste des pièces d'usure GE-350", "pertinents": ["GE-350#pieces"], "theme": "pieces"}
+{"question": "Quantité de graisse pour la pompe PC-250", "pertinents": ["PC-250#lubrification"], "theme": "lubrification"}
+{"question": "Cause du défaut « désamorçage » sur PC-250", "pertinents": ["PC-250#alarme_E44"], "theme": "alarme"}
+{"question": "Valeur de serrage des vis de CB-570", "pertinents": ["CB-570#couple"], "theme": "couple"}
+{"question": "Valeur de serrage des vis de EP-690", "pertinents": ["EP-690#couple"], "theme": "couple"}
+{"question": "Cause du défaut « fuite à l'étanchéité » sur PC-250", "pertinents": ["PC-250#alarme_E43"], "theme": "alarme"}
+{"question": "Indice de protection de EP-690", "pertinents": ["EP-690#environnement"], "theme": "environnement"}
+{"question": "Que signifie l'alarme E21 sur EP-690 ?", "pertinents": ["EP-690#alarme_E21"], "theme": "alarme"}
+{"question": "Référence des roulements de PC-250", "pertinents": ["PC-250#pieces"], "theme": "pieces"}
+{"question": "Fréquence de graissage CB-570", "pertinents": ["CB-570#lubrification"], "theme": "lubrification"}
+{"question": "l'échangeur EP-690 affiche E22, que faire ?", "pertinents": ["EP-690#alarme_E22"], "theme": "alarme"}
+{"question": "Seuil d'alarme température PC-250", "pertinents": ["PC-250#temperature"], "theme": "temperature"}
+{"question": "le groupe GE-350 affiche E14, que faire ?", "pertinents": ["GE-350#alarme_E14"], "theme": "alarme"}
+{"question": "Limite d'alarme vibratoire pour le convoyeur CB-570", "pertinents": ["CB-570#vibration"], "theme": "vibration"}
+{"question": "Température ambiante admissible EP-690", "pertinents": ["EP-690#environnement"], "theme": "environnement"}
+{"question": "Que vérifier chaque semaine sur la pompe PC-250 ?", "pertinents": ["PC-250#preventif"], "theme": "preventif"}
+{"question": "l'échangeur EP-690 affiche E21, que faire ?", "pertinents": ["EP-690#alarme_E21"], "theme": "alarme"}
+{"question": "Procédure de changement : les racleurs, CB-570", "pertinents": ["CB-570#remplacement"], "theme": "remplacement"}
+{"question": "Opérations mensuelles sur le convoyeur CB-570", "pertinents": ["CB-570#preventif"], "theme": "preventif"}
+{"question": "Fréquence de graissage PC-250", "pertinents": ["PC-250#lubrification"], "theme": "lubrification"}
+{"question": "Quel lubrifiant utiliser pour l'échangeur EP-690 ?", "pertinents": ["EP-690#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E53 sur CB-570 ?", "pertinents": ["CB-570#alarme_E53"], "theme": "alarme"}
+{"question": "Quantité de graisse pour le groupe GE-350", "pertinents": ["GE-350#lubrification"], "theme": "lubrification"}
+{"question": "Procédure de changement : la garniture, PC-250", "pertinents": ["PC-250#remplacement"], "theme": "remplacement"}
+{"question": "Que signifie l'alarme E51 sur CB-570 ?", "pertinents": ["CB-570#alarme_E51"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de PC-250 ?", "pertinents": ["PC-250#vibration"], "theme": "vibration"}
+{"question": "Dans quelles conditions installer la pompe PC-250 ?", "pertinents": ["PC-250#environnement"], "theme": "environnement"}
+{"question": "Procédure de consignation GE-350", "pertinents": ["GE-350#consignation"], "theme": "consignation"}
+{"question": "Comment arrêter le groupe GE-350 ?", "pertinents": ["GE-350#arret"], "theme": "arret"}
+{"question": "Vibrations admissibles GE-350", "pertinents": ["GE-350#vibration"], "theme": "vibration"}
+{"question": "Quelle est la puissance nominale de GE-350 ?", "pertinents": ["GE-350#specs"], "theme": "specs"}
+{"question": "Quel couple de serrage pour la pompe PC-250 ?", "pertinents": ["PC-250#couple"], "theme": "couple"}
+{"question": "Valeur de serrage des vis de PC-250", "pertinents": ["PC-250#couple"], "theme": "couple"}
+{"question": "Vibrations admissibles PC-250", "pertinents": ["PC-250#vibration"], "theme": "vibration"}
+{"question": "Opérations mensuelles sur l'échangeur EP-690", "pertinents": ["EP-690#preventif"], "theme": "preventif"}
+{"question": "Que signifie l'alarme E42 sur PC-250 ?", "pertinents": ["PC-250#alarme_E42"], "theme": "alarme"}
+{"question": "Cause du défaut « bourrage goulotte » sur CB-570", "pertinents": ["CB-570#alarme_E54"], "theme": "alarme"}
+{"question": "Vibrations admissibles CB-570", "pertinents": ["CB-570#vibration"], "theme": "vibration"}
+{"question": "Référence des roulements de GE-350", "pertinents": ["GE-350#pieces"], "theme": "pieces"}
+{"question": "Fréquence de graissage EP-690", "pertinents": ["EP-690#lubrification"], "theme": "lubrification"}
+{"question": "Démontage : les racleurs sur le convoyeur CB-570", "pertinents": ["CB-570#remplacement"], "theme": "remplacement"}
+{"question": "Quel est le plan de maintenance préventive de PC-250 ?", "pertinents": ["PC-250#preventif"], "theme": "preventif"}
+{"question": "Procédure d'arrêt normal EP-690", "pertinents": ["EP-690#arret"], "theme": "arret"}
+{"question": "Comment démarrer l'échangeur EP-690 ?", "pertinents": ["EP-690#demarrage"], "theme": "demarrage"}
+{"question": "Opérations mensuelles sur le groupe GE-350", "pertinents": ["GE-350#preventif"], "theme": "preventif"}
+{"question": "Cause du défaut « déport de bande » sur CB-570", "pertinents": ["CB-570#alarme_E51"], "theme": "alarme"}
+{"question": "Comment arrêter l'échangeur EP-690 ?", "pertinents": ["EP-690#arret"], "theme": "arret"}
+{"question": "Procédure d'arrêt normal CB-570", "pertinents": ["CB-570#arret"], "theme": "arret"}
+{"question": "Seuil d'alarme température EP-690", "pertinents": ["EP-690#temperature"], "theme": "temperature"}
+{"question": "Couple des boulons de fixation GE-350", "pertinents": ["GE-350#couple"], "theme": "couple"}
+{"question": "Procédure de mise en service de CB-570", "pertinents": ["CB-570#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E24 sur EP-690 ?", "pertinents": ["EP-690#alarme_E24"], "theme": "alarme"}
+{"question": "Liste des pièces d'usure PC-250", "pertinents": ["PC-250#pieces"], "theme": "pieces"}
+{"question": "Opérations mensuelles sur la pompe PC-250", "pertinents": ["PC-250#preventif"], "theme": "preventif"}
+{"question": "Quantité de graisse pour l'échangeur EP-690", "pertinents": ["EP-690#lubrification"], "theme": "lubrification"}
+{"question": "Procédure d'arrêt normal GE-350", "pertinents": ["GE-350#arret"], "theme": "arret"}
+{"question": "Dans quelles conditions installer l'échangeur EP-690 ?", "pertinents": ["EP-690#environnement"], "theme": "environnement"}
+{"question": "Température normale des paliers de EP-690", "pertinents": ["EP-690#temperature"], "theme": "temperature"}
+{"question": "Quelles pièces de rechange pour le convoyeur CB-570 ?", "pertinents": ["CB-570#pieces"], "theme": "pieces"}
+{"question": "Que signifie l'alarme E22 sur EP-690 ?", "pertinents": ["EP-690#alarme_E22"], "theme": "alarme"}
+{"question": "Que contrôler avant de lancer le groupe GE-350 ?", "pertinents": ["GE-350#demarrage"], "theme": "demarrage"}
+{"question": "Donne les caractéristiques techniques de l'échangeur EP-690", "pertinents": ["EP-690#specs"], "theme": "specs"}
+{"question": "Indice de protection de CB-570", "pertinents": ["CB-570#environnement"], "theme": "environnement"}
+{"question": "Cause du défaut « fuite externe » sur EP-690", "pertinents": ["EP-690#alarme_E23"], "theme": "alarme"}
+{"question": "Quelles étapes de verrouillage pour le groupe GE-350 ?", "pertinents": ["GE-350#consignation"], "theme": "consignation"}
+{"question": "Quelle température maximale pour le groupe GE-350 ?", "pertinents": ["GE-350#temperature"], "theme": "temperature"}
+{"question": "Quel est le seuil de vibration de GE-350 ?", "pertinents": ["GE-350#vibration"], "theme": "vibration"}
+{"question": "Couple des boulons de fixation CB-570", "pertinents": ["CB-570#couple"], "theme": "couple"}
+{"question": "Démontage : la garniture sur la pompe PC-250", "pertinents": ["PC-250#remplacement"], "theme": "remplacement"}
+{"question": "Limite d'alarme vibratoire pour la pompe PC-250", "pertinents": ["PC-250#vibration"], "theme": "vibration"}
+{"question": "la pompe PC-250 affiche E41, que faire ?", "pertinents": ["PC-250#alarme_E41"], "theme": "alarme"}
+{"question": "Que faire à l'arrêt prolongé du groupe GE-350 ?", "pertinents": ["GE-350#arret"], "theme": "arret"}
+{"question": "Température ambiante admissible CB-570", "pertinents": ["CB-570#environnement"], "theme": "environnement"}
+{"question": "Température normale des paliers de PC-250", "pertinents": ["PC-250#temperature"], "theme": "temperature"}
+{"question": "Quelle température maximale pour la pompe PC-250 ?", "pertinents": ["PC-250#temperature"], "theme": "temperature"}
+{"question": "Vibrations admissibles EP-690", "pertinents": ["EP-690#vibration"], "theme": "vibration"}
+{"question": "Cause du défaut « échec démarrage » sur GE-350", "pertinents": ["GE-350#alarme_E11"], "theme": "alarme"}
+{"question": "Liste des pièces d'usure EP-690", "pertinents": ["EP-690#pieces"], "theme": "pieces"}
+{"question": "Quelles pièces de rechange pour la pompe PC-250 ?", "pertinents": ["PC-250#pieces"], "theme": "pieces"}
+{"question": "Procédure de changement : le filtre à gazole, GE-350", "pertinents": ["GE-350#remplacement"], "theme": "remplacement"}

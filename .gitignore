@@ -7,5 +7,7 @@ venv/
 data/extracted_images/
 data/pdfs/*
 !data/pdfs/attention_is_all_you_need.pdf
+!data/pdfs/manuel_maintenance_fictif.pdf
+data/photos/
 .ipynb_checkpoints/
 .DS_Store

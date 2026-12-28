@@ -10,6 +10,7 @@ from langchain_core.messages import HumanMessage, SystemMessage
 
 from ..config import settings
 from ..models import get_chat_llm
+from ..vision.photo import AnalysePhoto, analyser_photo
 from .retriever import Hit, MultimodalRetriever, format_context
 
 
@@ -52,3 +53,33 @@ class RAGPipeline:
         text = self.llm.invoke(messages).content
         return RAGAnswer(answer=text, sources=hits, cited=cited_indices(text, len(hits)),
                          prompt_version=self.prompt["version"])
+
+
+@dataclass
+class PhotoAnswer(RAGAnswer):
+    analyse: AnalysePhoto | None = None
+
+
+class PhotoAssistant:
+    """Photo -> analyse par le VLM -> recherche dans les manuels -> réponse sourcée."""
+
+    def __init__(self, retriever: MultimodalRetriever | None = None, llm=None, vlm=None,
+                 prompt_name: str = "photo_v1"):
+        self.retriever = retriever or MultimodalRetriever()
+        self.llm = llm or get_chat_llm()
+        self.vlm = vlm
+        self.prompt = load_prompt(prompt_name)
+
+    def answer(self, photo: bytes, question: str = "", doc_id: str | None = None) -> PhotoAnswer:
+        analyse = analyser_photo(photo, self.vlm)
+        hits = self.retriever.search(analyse.requete_recherche(question), doc_id=doc_id)
+        if not hits:
+            return PhotoAnswer("Aucun passage de la documentation ne correspond à cette photo.",
+                               prompt_version=self.prompt["version"], analyse=analyse)
+        question = question.strip() or "Quelles vérifications la documentation recommande-t-elle ?"
+        messages = [SystemMessage(self.prompt["system"]),
+                    HumanMessage(self.prompt["user"].format(photo=analyse.model_dump_json(indent=1),
+                                                            context=format_context(hits), question=question))]
+        text = self.llm.invoke(messages).content
+        return PhotoAnswer(answer=text, sources=hits, cited=cited_indices(text, len(hits)),
+                           prompt_version=self.prompt["version"], analyse=analyse)

@@ -10,6 +10,7 @@ from llama_index.core.vector_stores import (FilterOperator, MetadataFilter, Meta
 from ..config import settings
 from ..indexing.store import get_image_store, get_text_store
 from ..models import get_embed_model
+from .reranker import get_reranker
 
 
 @dataclass
@@ -47,8 +48,9 @@ def _filters(doc_id: str | None, element_types: list[str] | None) -> MetadataFil
 
 
 class MultimodalRetriever:
-    def __init__(self, top_k: int = settings.top_k):
+    def __init__(self, top_k: int = settings.top_k, reranker=None):
         self.top_k = top_k
+        self.reranker = reranker or get_reranker()
         self._index = VectorStoreIndex.from_vector_store(get_text_store(), embed_model=get_embed_model())
 
     # --- recherche dans l'index texte (passages, tableaux, descriptions d'images) ---
@@ -70,9 +72,11 @@ class MultimodalRetriever:
     # --- recherche hybride multimodale ---
     def search(self, query: str, k: int | None = None, doc_id: str | None = None,
                use_images: bool = True, rrf_k: int = 60) -> list[Hit]:
-        """Fusionne les listes texte et CLIP par RRF : score = Σ 1/(rrf_k + rang)."""
+        """Fusionne les listes texte et CLIP par RRF : score = Σ 1/(rrf_k + rang).
+        Avec un reranker, on récupère d'abord `fetch_k` candidats puis on les reclasse."""
         k = k or self.top_k
-        lists = [self.search_text(query, k=k, doc_id=doc_id)]
+        fetch = max(settings.fetch_k, k) if self.reranker else k
+        lists = [self.search_text(query, k=fetch, doc_id=doc_id)]
         if use_images:
             try:
                 lists.append(self.search_images(query, k=2, doc_id=doc_id))
@@ -89,7 +93,8 @@ class MultimodalRetriever:
                 else:
                     h.score = rrf
                     fused[key] = h
-        return sorted(fused.values(), key=lambda h: h.score, reverse=True)[:k]
+        ranked = sorted(fused.values(), key=lambda h: h.score, reverse=True)
+        return self.reranker.rerank(query, ranked, k) if self.reranker else ranked[:k]
 
 
 def format_context(hits: list[Hit]) -> str:

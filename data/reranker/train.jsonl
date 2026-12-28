@@ -1,0 +1,864 @@
+{"question": "Démontage : le filtre à gazole sur le groupe GE-270", "pertinents": ["GE-270#remplacement"], "theme": "remplacement"}
+{"question": "Température normale des paliers de GE-640", "pertinents": ["GE-640#temperature"], "theme": "temperature"}
+{"question": "Opérations mensuelles sur la pompe PC-920", "pertinents": ["PC-920#preventif"], "theme": "preventif"}
+{"question": "Donne les caractéristiques techniques de la vanne VM-140", "pertinents": ["VM-140#specs"], "theme": "specs"}
+{"question": "Comment arrêter le réducteur RE-270 ?", "pertinents": ["RE-270#arret"], "theme": "arret"}
+{"question": "Que signifie l'alarme E13 sur VM-390 ?", "pertinents": ["VM-390#alarme_E13"], "theme": "alarme"}
+{"question": "Quel est le plan de maintenance préventive de VM-140 ?", "pertinents": ["VM-140#preventif"], "theme": "preventif"}
+{"question": "Quel est le plan de maintenance préventive de RE-920 ?", "pertinents": ["RE-920#preventif"], "theme": "preventif"}
+{"question": "Procédure de consignation CV-350", "pertinents": ["CV-350#consignation"], "theme": "consignation"}
+{"question": "Démontage : la garniture sur la pompe PC-920", "pertinents": ["PC-920#remplacement"], "theme": "remplacement"}
+{"question": "Fréquence de graissage VI-710", "pertinents": ["VI-710#lubrification"], "theme": "lubrification"}
+{"question": "Que vérifier chaque semaine sur le ventilateur VI-270 ?", "pertinents": ["VI-270#preventif"], "theme": "preventif"}
+{"question": "Quel couple de serrage pour le moteur MA-850 ?", "pertinents": ["MA-850#couple"], "theme": "couple"}
+{"question": "le ventilateur VI-840 affiche E44, que faire ?", "pertinents": ["VI-840#alarme_E44"], "theme": "alarme"}
+{"question": "Indice de protection de CV-350", "pertinents": ["CV-350#environnement"], "theme": "environnement"}
+{"question": "Cause du défaut « balourd turbine » sur VI-840", "pertinents": ["VI-840#alarme_E41"], "theme": "alarme"}
+{"question": "le réducteur RE-920 affiche E32, que faire ?", "pertinents": ["RE-920#alarme_E32"], "theme": "alarme"}
+{"question": "Cause du défaut « courroie rompue » sur VI-270", "pertinents": ["VI-270#alarme_E12"], "theme": "alarme"}
+{"question": "Quelle est la puissance nominale de PH-110 ?", "pertinents": ["PH-110#specs"], "theme": "specs"}
+{"question": "Que signifie l'alarme E44 sur VI-840 ?", "pertinents": ["VI-840#alarme_E44"], "theme": "alarme"}
+{"question": "Quel est le plan de maintenance préventive de VM-390 ?", "pertinents": ["VM-390#preventif"], "theme": "preventif"}
+{"question": "Procédure de changement : les joints de vérin, PH-110", "pertinents": ["PH-110#remplacement"], "theme": "remplacement"}
+{"question": "vitesse de rotation PH-600", "pertinents": ["PH-600#specs"], "theme": "specs"}
+{"question": "Cause du défaut « entraînement d'huile » sur CV-350", "pertinents": ["CV-350#alarme_E13"], "theme": "alarme"}
+{"question": "Cause du défaut « échec démarrage » sur GE-640", "pertinents": ["GE-640#alarme_E11"], "theme": "alarme"}
+{"question": "Comment remplacer les courroies de VI-840 ?", "pertinents": ["VI-840#remplacement"], "theme": "remplacement"}
+{"question": "Que signifie l'alarme E52 sur PC-920 ?", "pertinents": ["PC-920#alarme_E52"], "theme": "alarme"}
+{"question": "Que faire à l'arrêt prolongé du compresseur CV-350 ?", "pertinents": ["CV-350#arret"], "theme": "arret"}
+{"question": "le moteur MA-650 affiche E51, que faire ?", "pertinents": ["MA-650#alarme_E51"], "theme": "alarme"}
+{"question": "Référence des roulements de VM-390", "pertinents": ["VM-390#pieces"], "theme": "pieces"}
+{"question": "le ventilateur VI-710 affiche E43, que faire ?", "pertinents": ["VI-710#alarme_E43"], "theme": "alarme"}
+{"question": "Quelle température maximale pour le compresseur CV-350 ?", "pertinents": ["CV-350#temperature"], "theme": "temperature"}
+{"question": "Couple des boulons de fixation PH-110", "pertinents": ["PH-110#couple"], "theme": "couple"}
+{"question": "Que signifie l'alarme E43 sur GE-270 ?", "pertinents": ["GE-270#alarme_E43"], "theme": "alarme"}
+{"question": "Valeur de serrage des vis de GE-640", "pertinents": ["GE-640#couple"], "theme": "couple"}
+{"question": "Que faire à l'arrêt prolongé du réducteur RE-920 ?", "pertinents": ["RE-920#arret"], "theme": "arret"}
+{"question": "Cause du défaut « pression d'huile basse » sur GE-270", "pertinents": ["GE-270#alarme_E42"], "theme": "alarme"}
+{"question": "Procédure de mise en service de MA-650", "pertinents": ["MA-650#demarrage"], "theme": "demarrage"}
+{"question": "Limite d'alarme vibratoire pour la pompe PC-920", "pertinents": ["PC-920#vibration"], "theme": "vibration"}
+{"question": "Température ambiante admissible PC-920", "pertinents": ["PC-920#environnement"], "theme": "environnement"}
+{"question": "Couple des boulons de fixation EP-120", "pertinents": ["EP-120#couple"], "theme": "couple"}
+{"question": "Quelles étapes de verrouillage pour la presse PH-600 ?", "pertinents": ["PH-600#consignation"], "theme": "consignation"}
+{"question": "Comment consigner le compresseur CV-350 avant intervention ?", "pertinents": ["CV-350#consignation"], "theme": "consignation"}
+{"question": "Que signifie l'alarme E53 sur VM-140 ?", "pertinents": ["VM-140#alarme_E53"], "theme": "alarme"}
+{"question": "Température normale des paliers de RE-270", "pertinents": ["RE-270#temperature"], "theme": "temperature"}
+{"question": "Comment arrêter la pompe PC-920 ?", "pertinents": ["PC-920#arret"], "theme": "arret"}
+{"question": "Que vérifier chaque semaine sur le ventilateur VI-840 ?", "pertinents": ["VI-840#preventif"], "theme": "preventif"}
+{"question": "Procédure de mise en service de CV-350", "pertinents": ["CV-350#demarrage"], "theme": "demarrage"}
+{"question": "Cause du défaut « défaut soupape de sûreté » sur CV-350", "pertinents": ["CV-350#alarme_E14"], "theme": "alarme"}
+{"question": "la pompe PC-920 affiche E51, que faire ?", "pertinents": ["PC-920#alarme_E51"], "theme": "alarme"}
+{"question": "Que vérifier chaque semaine sur le réducteur RE-270 ?", "pertinents": ["RE-270#preventif"], "theme": "preventif"}
+{"question": "Quelles pièces de rechange pour le groupe GE-270 ?", "pertinents": ["GE-270#pieces"], "theme": "pieces"}
+{"question": "Cause du défaut « surintensité » sur MA-650", "pertinents": ["MA-650#alarme_E51"], "theme": "alarme"}
+{"question": "Cause du défaut « température de refoulement élevée » sur CV-350", "pertinents": ["CV-350#alarme_E11"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E11 sur PH-110 ?", "pertinents": ["PH-110#alarme_E11"], "theme": "alarme"}
+{"question": "Température normale des paliers de PH-110", "pertinents": ["PH-110#temperature"], "theme": "temperature"}
+{"question": "Quelles étapes de verrouillage pour le ventilateur VI-840 ?", "pertinents": ["VI-840#consignation"], "theme": "consignation"}
+{"question": "Seuil d'alarme température VI-270", "pertinents": ["VI-270#temperature"], "theme": "temperature"}
+{"question": "Quel lubrifiant utiliser pour l'échangeur EP-120 ?", "pertinents": ["EP-120#lubrification"], "theme": "lubrification"}
+{"question": "le compresseur CV-350 affiche E11, que faire ?", "pertinents": ["CV-350#alarme_E11"], "theme": "alarme"}
+{"question": "Quel couple de serrage pour la pompe PC-920 ?", "pertinents": ["PC-920#couple"], "theme": "couple"}
+{"question": "Procédure d'arrêt normal GE-270", "pertinents": ["GE-270#arret"], "theme": "arret"}
+{"question": "Comment arrêter le groupe GE-270 ?", "pertinents": ["GE-270#arret"], "theme": "arret"}
+{"question": "Comment consigner l'échangeur EP-120 avant intervention ?", "pertinents": ["EP-120#consignation"], "theme": "consignation"}
+{"question": "Démontage : le filtre séparateur sur le compresseur CV-840", "pertinents": ["CV-840#remplacement"], "theme": "remplacement"}
+{"question": "Que faire à l'arrêt prolongé de la pompe PC-920 ?", "pertinents": ["PC-920#arret"], "theme": "arret"}
+{"question": "Que signifie l'alarme E11 sur CV-350 ?", "pertinents": ["CV-350#alarme_E11"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de PC-920 ?", "pertinents": ["PC-920#vibration"], "theme": "vibration"}
+{"question": "Que signifie l'alarme E53 sur PH-600 ?", "pertinents": ["PH-600#alarme_E53"], "theme": "alarme"}
+{"question": "Opérations mensuelles sur la presse PH-110", "pertinents": ["PH-110#preventif"], "theme": "preventif"}
+{"question": "Procédure d'arrêt normal VI-710", "pertinents": ["VI-710#arret"], "theme": "arret"}
+{"question": "Quelles étapes de verrouillage pour le ventilateur VI-270 ?", "pertinents": ["VI-270#consignation"], "theme": "consignation"}
+{"question": "Seuil d'alarme température GE-270", "pertinents": ["GE-270#temperature"], "theme": "temperature"}
+{"question": "Donne les caractéristiques techniques du ventilateur VI-840", "pertinents": ["VI-840#specs"], "theme": "specs"}
+{"question": "Procédure d'arrêt normal RE-920", "pertinents": ["RE-920#arret"], "theme": "arret"}
+{"question": "Quantité de graisse pour l'échangeur EP-120", "pertinents": ["EP-120#lubrification"], "theme": "lubrification"}
+{"question": "Comment remplacer le filtre à gazole de GE-270 ?", "pertinents": ["GE-270#remplacement"], "theme": "remplacement"}
+{"question": "Comment arrêter le ventilateur VI-270 ?", "pertinents": ["VI-270#arret"], "theme": "arret"}
+{"question": "Comment remplacer le filtre séparateur de CV-350 ?", "pertinents": ["CV-350#remplacement"], "theme": "remplacement"}
+{"question": "le moteur MA-650 affiche E52, que faire ?", "pertinents": ["MA-650#alarme_E52"], "theme": "alarme"}
+{"question": "Température ambiante admissible VM-140", "pertinents": ["VM-140#environnement"], "theme": "environnement"}
+{"question": "Quelles pièces de rechange pour le ventilateur VI-270 ?", "pertinents": ["VI-270#pieces"], "theme": "pieces"}
+{"question": "Quelle température maximale pour le ventilateur VI-710 ?", "pertinents": ["VI-710#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « défaut barrière immatérielle » sur PH-600", "pertinents": ["PH-600#alarme_E54"], "theme": "alarme"}
+{"question": "Couple des boulons de fixation VM-390", "pertinents": ["VM-390#couple"], "theme": "couple"}
+{"question": "Que faire à l'arrêt prolongé du ventilateur VI-840 ?", "pertinents": ["VI-840#arret"], "theme": "arret"}
+{"question": "le ventilateur VI-840 affiche E41, que faire ?", "pertinents": ["VI-840#alarme_E41"], "theme": "alarme"}
+{"question": "vitesse de rotation RE-270", "pertinents": ["RE-270#specs"], "theme": "specs"}
+{"question": "Quel est le seuil de vibration de CV-350 ?", "pertinents": ["CV-350#vibration"], "theme": "vibration"}
+{"question": "Procédure de mise en service de GE-270", "pertinents": ["GE-270#demarrage"], "theme": "demarrage"}
+{"question": "Donne les caractéristiques techniques du moteur MA-650", "pertinents": ["MA-650#specs"], "theme": "specs"}
+{"question": "la vanne VM-140 affiche E52, que faire ?", "pertinents": ["VM-140#alarme_E52"], "theme": "alarme"}
+{"question": "Opérations mensuelles sur le groupe GE-270", "pertinents": ["GE-270#preventif"], "theme": "preventif"}
+{"question": "Quelle température maximale pour la vanne VM-140 ?", "pertinents": ["VM-140#temperature"], "theme": "temperature"}
+{"question": "Fréquence de graissage GE-270", "pertinents": ["GE-270#lubrification"], "theme": "lubrification"}
+{"question": "Quelles pièces de rechange pour le convoyeur CB-250 ?", "pertinents": ["CB-250#pieces"], "theme": "pieces"}
+{"question": "Opérations mensuelles sur le ventilateur VI-840", "pertinents": ["VI-840#preventif"], "theme": "preventif"}
+{"question": "le moteur MA-650 affiche E53, que faire ?", "pertinents": ["MA-650#alarme_E53"], "theme": "alarme"}
+{"question": "Donne les caractéristiques techniques du compresseur CV-840", "pertinents": ["CV-840#specs"], "theme": "specs"}
+{"question": "Quantité de graisse pour la presse PH-600", "pertinents": ["PH-600#lubrification"], "theme": "lubrification"}
+{"question": "Température normale des paliers de CV-840", "pertinents": ["CV-840#temperature"], "theme": "temperature"}
+{"question": "Comment consigner la presse PH-600 avant intervention ?", "pertinents": ["PH-600#consignation"], "theme": "consignation"}
+{"question": "Quelle est la puissance nominale de MA-850 ?", "pertinents": ["MA-850#specs"], "theme": "specs"}
+{"question": "Fréquence de graissage CV-350", "pertinents": ["CV-350#lubrification"], "theme": "lubrification"}
+{"question": "la vanne VM-140 affiche E51, que faire ?", "pertinents": ["VM-140#alarme_E51"], "theme": "alarme"}
+{"question": "Limite d'alarme vibratoire pour la presse PH-110", "pertinents": ["PH-110#vibration"], "theme": "vibration"}
+{"question": "Procédure de consignation PC-920", "pertinents": ["PC-920#consignation"], "theme": "consignation"}
+{"question": "Que contrôler avant de lancer le moteur MA-850 ?", "pertinents": ["MA-850#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E31 sur RE-270 ?", "pertinents": ["RE-270#alarme_E31"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de RE-920 ?", "pertinents": ["RE-920#vibration"], "theme": "vibration"}
+{"question": "Que vérifier chaque semaine sur l'échangeur EP-120 ?", "pertinents": ["EP-120#preventif"], "theme": "preventif"}
+{"question": "Procédure de consignation VI-840", "pertinents": ["VI-840#consignation"], "theme": "consignation"}
+{"question": "Procédure de changement : les joints de vérin, PH-600", "pertinents": ["PH-600#remplacement"], "theme": "remplacement"}
+{"question": "Valeur de serrage des vis de RE-270", "pertinents": ["RE-270#couple"], "theme": "couple"}
+{"question": "Vibrations admissibles VI-710", "pertinents": ["VI-710#vibration"], "theme": "vibration"}
+{"question": "Température ambiante admissible EP-120", "pertinents": ["EP-120#environnement"], "theme": "environnement"}
+{"question": "Procédure de changement : les courroies, VI-840", "pertinents": ["VI-840#remplacement"], "theme": "remplacement"}
+{"question": "le ventilateur VI-710 affiche E41, que faire ?", "pertinents": ["VI-710#alarme_E41"], "theme": "alarme"}
+{"question": "Procédure de changement : les courroies, VI-710", "pertinents": ["VI-710#remplacement"], "theme": "remplacement"}
+{"question": "Comment remplacer le presse-étoupe de VM-390 ?", "pertinents": ["VM-390#remplacement"], "theme": "remplacement"}
+{"question": "Référence des roulements de VI-710", "pertinents": ["VI-710#pieces"], "theme": "pieces"}
+{"question": "Quelle est la puissance nominale de VI-270 ?", "pertinents": ["VI-270#specs"], "theme": "specs"}
+{"question": "Cause du défaut « surchauffe liquide » sur GE-270", "pertinents": ["GE-270#alarme_E44"], "theme": "alarme"}
+{"question": "Valeur de serrage des vis de CV-840", "pertinents": ["CV-840#couple"], "theme": "couple"}
+{"question": "Cause du défaut « échec démarrage » sur GE-270", "pertinents": ["GE-270#alarme_E41"], "theme": "alarme"}
+{"question": "le réducteur RE-270 affiche E32, que faire ?", "pertinents": ["RE-270#alarme_E32"], "theme": "alarme"}
+{"question": "Procédure d'arrêt normal EP-120", "pertinents": ["EP-120#arret"], "theme": "arret"}
+{"question": "Quel lubrifiant utiliser pour le groupe GE-270 ?", "pertinents": ["GE-270#lubrification"], "theme": "lubrification"}
+{"question": "Quelles pièces de rechange pour le groupe GE-640 ?", "pertinents": ["GE-640#pieces"], "theme": "pieces"}
+{"question": "Dans quelles conditions installer la presse PH-600 ?", "pertinents": ["PH-600#environnement"], "theme": "environnement"}
+{"question": "Procédure d'arrêt normal GE-640", "pertinents": ["GE-640#arret"], "theme": "arret"}
+{"question": "Indice de protection de RE-270", "pertinents": ["RE-270#environnement"], "theme": "environnement"}
+{"question": "Quel est le seuil de vibration de MA-850 ?", "pertinents": ["MA-850#vibration"], "theme": "vibration"}
+{"question": "Quel est le seuil de vibration de PH-110 ?", "pertinents": ["PH-110#vibration"], "theme": "vibration"}
+{"question": "le compresseur CV-840 affiche E14, que faire ?", "pertinents": ["CV-840#alarme_E14"], "theme": "alarme"}
+{"question": "Couple des boulons de fixation MA-850", "pertinents": ["MA-850#couple"], "theme": "couple"}
+{"question": "Cause du défaut « perte de signal 4-20 ma » sur VM-390", "pertinents": ["VM-390#alarme_E13"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E43 sur VI-840 ?", "pertinents": ["VI-840#alarme_E43"], "theme": "alarme"}
+{"question": "Comment consigner la pompe PC-920 avant intervention ?", "pertinents": ["PC-920#consignation"], "theme": "consignation"}
+{"question": "la vanne VM-390 affiche E14, que faire ?", "pertinents": ["VM-390#alarme_E14"], "theme": "alarme"}
+{"question": "Référence des roulements de VI-270", "pertinents": ["VI-270#pieces"], "theme": "pieces"}
+{"question": "Quel lubrifiant utiliser pour le réducteur RE-270 ?", "pertinents": ["RE-270#lubrification"], "theme": "lubrification"}
+{"question": "Dans quelles conditions installer la vanne VM-390 ?", "pertinents": ["VM-390#environnement"], "theme": "environnement"}
+{"question": "Comment arrêter le compresseur CV-840 ?", "pertinents": ["CV-840#arret"], "theme": "arret"}
+{"question": "le moteur MA-850 affiche E34, que faire ?", "pertinents": ["MA-850#alarme_E34"], "theme": "alarme"}
+{"question": "Quelles étapes de verrouillage pour la vanne VM-140 ?", "pertinents": ["VM-140#consignation"], "theme": "consignation"}
+{"question": "Que faire à l'arrêt prolongé de l'échangeur EP-120 ?", "pertinents": ["EP-120#arret"], "theme": "arret"}
+{"question": "Dans quelles conditions installer la vanne VM-140 ?", "pertinents": ["VM-140#environnement"], "theme": "environnement"}
+{"question": "Cause du défaut « température de refoulement élevée » sur CV-840", "pertinents": ["CV-840#alarme_E11"], "theme": "alarme"}
+{"question": "Que vérifier chaque semaine sur le moteur MA-850 ?", "pertinents": ["MA-850#preventif"], "theme": "preventif"}
+{"question": "Quelle température maximale pour le ventilateur VI-840 ?", "pertinents": ["VI-840#temperature"], "theme": "temperature"}
+{"question": "Température normale des paliers de VI-710", "pertinents": ["VI-710#temperature"], "theme": "temperature"}
+{"question": "Quelles étapes de verrouillage pour la vanne VM-390 ?", "pertinents": ["VM-390#consignation"], "theme": "consignation"}
+{"question": "Opérations mensuelles sur le ventilateur VI-710", "pertinents": ["VI-710#preventif"], "theme": "preventif"}
+{"question": "Dans quelles conditions installer le réducteur RE-920 ?", "pertinents": ["RE-920#environnement"], "theme": "environnement"}
+{"question": "Cause du défaut « bourrage goulotte » sur CB-250", "pertinents": ["CB-250#alarme_E54"], "theme": "alarme"}
+{"question": "Quel lubrifiant utiliser pour le ventilateur VI-710 ?", "pertinents": ["VI-710#lubrification"], "theme": "lubrification"}
+{"question": "Couple des boulons de fixation VM-140", "pertinents": ["VM-140#couple"], "theme": "couple"}
+{"question": "Référence des roulements de MA-650", "pertinents": ["MA-650#pieces"], "theme": "pieces"}
+{"question": "Procédure de consignation EP-120", "pertinents": ["EP-120#consignation"], "theme": "consignation"}
+{"question": "la vanne VM-140 affiche E54, que faire ?", "pertinents": ["VM-140#alarme_E54"], "theme": "alarme"}
+{"question": "Procédure d'arrêt normal CV-350", "pertinents": ["CV-350#arret"], "theme": "arret"}
+{"question": "Que signifie l'alarme E54 sur PH-600 ?", "pertinents": ["PH-600#alarme_E54"], "theme": "alarme"}
+{"question": "Comment arrêter le moteur MA-850 ?", "pertinents": ["MA-850#arret"], "theme": "arret"}
+{"question": "Procédure de changement : les joints à lèvres, RE-920", "pertinents": ["RE-920#remplacement"], "theme": "remplacement"}
+{"question": "Température ambiante admissible PH-600", "pertinents": ["PH-600#environnement"], "theme": "environnement"}
+{"question": "Que signifie l'alarme E14 sur CV-840 ?", "pertinents": ["CV-840#alarme_E14"], "theme": "alarme"}
+{"question": "Procédure de consignation MA-650", "pertinents": ["MA-650#consignation"], "theme": "consignation"}
+{"question": "Que contrôler avant de lancer la pompe PC-920 ?", "pertinents": ["PC-920#demarrage"], "theme": "demarrage"}
+{"question": "Limite d'alarme vibratoire pour le compresseur CV-350", "pertinents": ["CV-350#vibration"], "theme": "vibration"}
+{"question": "vitesse de rotation VI-270", "pertinents": ["VI-270#specs"], "theme": "specs"}
+{"question": "Quel lubrifiant utiliser pour la presse PH-110 ?", "pertinents": ["PH-110#lubrification"], "theme": "lubrification"}
+{"question": "Limite d'alarme vibratoire pour le ventilateur VI-710", "pertinents": ["VI-710#vibration"], "theme": "vibration"}
+{"question": "Donne les caractéristiques techniques de la vanne VM-390", "pertinents": ["VM-390#specs"], "theme": "specs"}
+{"question": "Quel est le plan de maintenance préventive de PC-920 ?", "pertinents": ["PC-920#preventif"], "theme": "preventif"}
+{"question": "la presse PH-600 affiche E52, que faire ?", "pertinents": ["PH-600#alarme_E52"], "theme": "alarme"}
+{"question": "Liste des pièces d'usure RE-270", "pertinents": ["RE-270#pieces"], "theme": "pieces"}
+{"question": "Comment consigner le convoyeur CB-250 avant intervention ?", "pertinents": ["CB-250#consignation"], "theme": "consignation"}
+{"question": "Procédure de mise en service de MA-850", "pertinents": ["MA-850#demarrage"], "theme": "demarrage"}
+{"question": "Quelles étapes de verrouillage pour le groupe GE-640 ?", "pertinents": ["GE-640#consignation"], "theme": "consignation"}
+{"question": "Valeur de serrage des vis de MA-850", "pertinents": ["MA-850#couple"], "theme": "couple"}
+{"question": "Indice de protection de GE-270", "pertinents": ["GE-270#environnement"], "theme": "environnement"}
+{"question": "Quelle est la puissance nominale de CV-840 ?", "pertinents": ["CV-840#specs"], "theme": "specs"}
+{"question": "vitesse de rotation GE-270", "pertinents": ["GE-270#specs"], "theme": "specs"}
+{"question": "Que contrôler avant de lancer le compresseur CV-840 ?", "pertinents": ["CV-840#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E13 sur CV-840 ?", "pertinents": ["CV-840#alarme_E13"], "theme": "alarme"}
+{"question": "Fréquence de graissage VM-140", "pertinents": ["VM-140#lubrification"], "theme": "lubrification"}
+{"question": "Comment remplacer les joints de vérin de PH-600 ?", "pertinents": ["PH-600#remplacement"], "theme": "remplacement"}
+{"question": "Référence des roulements de CB-250", "pertinents": ["CB-250#pieces"], "theme": "pieces"}
+{"question": "Référence des roulements de EP-120", "pertinents": ["EP-120#pieces"], "theme": "pieces"}
+{"question": "vitesse de rotation VI-710", "pertinents": ["VI-710#specs"], "theme": "specs"}
+{"question": "la presse PH-110 affiche E11, que faire ?", "pertinents": ["PH-110#alarme_E11"], "theme": "alarme"}
+{"question": "Seuil d'alarme température GE-640", "pertinents": ["GE-640#temperature"], "theme": "temperature"}
+{"question": "le moteur MA-650 affiche E54, que faire ?", "pertinents": ["MA-650#alarme_E54"], "theme": "alarme"}
+{"question": "Procédure de changement : les roulements, MA-650", "pertinents": ["MA-650#remplacement"], "theme": "remplacement"}
+{"question": "Fréquence de graissage EP-120", "pertinents": ["EP-120#lubrification"], "theme": "lubrification"}
+{"question": "Cause du défaut « surintensité » sur MA-850", "pertinents": ["MA-850#alarme_E31"], "theme": "alarme"}
+{"question": "Quelle est la puissance nominale de VM-390 ?", "pertinents": ["VM-390#specs"], "theme": "specs"}
+{"question": "Comment démarrer le réducteur RE-270 ?", "pertinents": ["RE-270#demarrage"], "theme": "demarrage"}
+{"question": "Quelles étapes de verrouillage pour le réducteur RE-270 ?", "pertinents": ["RE-270#consignation"], "theme": "consignation"}
+{"question": "Quelles étapes de verrouillage pour la pompe PC-920 ?", "pertinents": ["PC-920#consignation"], "theme": "consignation"}
+{"question": "Quel couple de serrage pour le réducteur RE-920 ?", "pertinents": ["RE-920#couple"], "theme": "couple"}
+{"question": "Indice de protection de MA-650", "pertinents": ["MA-650#environnement"], "theme": "environnement"}
+{"question": "Seuil d'alarme température EP-120", "pertinents": ["EP-120#temperature"], "theme": "temperature"}
+{"question": "Opérations mensuelles sur le réducteur RE-920", "pertinents": ["RE-920#preventif"], "theme": "preventif"}
+{"question": "le compresseur CV-840 affiche E13, que faire ?", "pertinents": ["CV-840#alarme_E13"], "theme": "alarme"}
+{"question": "vitesse de rotation MA-650", "pertinents": ["MA-650#specs"], "theme": "specs"}
+{"question": "la presse PH-600 affiche E53, que faire ?", "pertinents": ["PH-600#alarme_E53"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E42 sur VI-840 ?", "pertinents": ["VI-840#alarme_E42"], "theme": "alarme"}
+{"question": "Quelles étapes de verrouillage pour la presse PH-110 ?", "pertinents": ["PH-110#consignation"], "theme": "consignation"}
+{"question": "Quantité de graisse pour le réducteur RE-270", "pertinents": ["RE-270#lubrification"], "theme": "lubrification"}
+{"question": "vitesse de rotation CV-350", "pertinents": ["CV-350#specs"], "theme": "specs"}
+{"question": "la presse PH-600 affiche E54, que faire ?", "pertinents": ["PH-600#alarme_E54"], "theme": "alarme"}
+{"question": "Cause du défaut « défaut barrière immatérielle » sur PH-110", "pertinents": ["PH-110#alarme_E14"], "theme": "alarme"}
+{"question": "Vibrations admissibles VM-390", "pertinents": ["VM-390#vibration"], "theme": "vibration"}
+{"question": "Comment arrêter le réducteur RE-920 ?", "pertinents": ["RE-920#arret"], "theme": "arret"}
+{"question": "Indice de protection de VI-840", "pertinents": ["VI-840#environnement"], "theme": "environnement"}
+{"question": "Quelle est la puissance nominale de VM-140 ?", "pertinents": ["VM-140#specs"], "theme": "specs"}
+{"question": "le moteur MA-850 affiche E33, que faire ?", "pertinents": ["MA-850#alarme_E33"], "theme": "alarme"}
+{"question": "Cause du défaut « balourd turbine » sur VI-270", "pertinents": ["VI-270#alarme_E11"], "theme": "alarme"}
+{"question": "Quel couple de serrage pour le convoyeur CB-250 ?", "pertinents": ["CB-250#couple"], "theme": "couple"}
+{"question": "Couple des boulons de fixation RE-920", "pertinents": ["RE-920#couple"], "theme": "couple"}
+{"question": "Vibrations admissibles CV-350", "pertinents": ["CV-350#vibration"], "theme": "vibration"}
+{"question": "Seuil d'alarme température VM-390", "pertinents": ["VM-390#temperature"], "theme": "temperature"}
+{"question": "la pompe PC-920 affiche E52, que faire ?", "pertinents": ["PC-920#alarme_E52"], "theme": "alarme"}
+{"question": "Quelle température maximale pour le groupe GE-270 ?", "pertinents": ["GE-270#temperature"], "theme": "temperature"}
+{"question": "Procédure de consignation RE-920", "pertinents": ["RE-920#consignation"], "theme": "consignation"}
+{"question": "Vibrations admissibles RE-270", "pertinents": ["RE-270#vibration"], "theme": "vibration"}
+{"question": "le réducteur RE-920 affiche E34, que faire ?", "pertinents": ["RE-920#alarme_E34"], "theme": "alarme"}
+{"question": "Quel est le plan de maintenance préventive de VI-710 ?", "pertinents": ["VI-710#preventif"], "theme": "preventif"}
+{"question": "Que signifie l'alarme E52 sur PH-600 ?", "pertinents": ["PH-600#alarme_E52"], "theme": "alarme"}
+{"question": "Dans quelles conditions installer le ventilateur VI-270 ?", "pertinents": ["VI-270#environnement"], "theme": "environnement"}
+{"question": "Que signifie l'alarme E33 sur MA-850 ?", "pertinents": ["MA-850#alarme_E33"], "theme": "alarme"}
+{"question": "Donne les caractéristiques techniques du groupe GE-640", "pertinents": ["GE-640#specs"], "theme": "specs"}
+{"question": "Procédure de changement : le filtre à gazole, GE-270", "pertinents": ["GE-270#remplacement"], "theme": "remplacement"}
+{"question": "Seuil d'alarme température MA-650", "pertinents": ["MA-650#temperature"], "theme": "temperature"}
+{"question": "Couple des boulons de fixation CV-350", "pertinents": ["CV-350#couple"], "theme": "couple"}
+{"question": "Que contrôler avant de lancer le groupe GE-270 ?", "pertinents": ["GE-270#demarrage"], "theme": "demarrage"}
+{"question": "Quelles pièces de rechange pour le réducteur RE-270 ?", "pertinents": ["RE-270#pieces"], "theme": "pieces"}
+{"question": "Vibrations admissibles VI-840", "pertinents": ["VI-840#vibration"], "theme": "vibration"}
+{"question": "Quelles pièces de rechange pour le réducteur RE-920 ?", "pertinents": ["RE-920#pieces"], "theme": "pieces"}
+{"question": "Procédure de changement : le filtre séparateur, CV-350", "pertinents": ["CV-350#remplacement"], "theme": "remplacement"}
+{"question": "Cause du défaut « pression d'huile basse » sur GE-640", "pertinents": ["GE-640#alarme_E12"], "theme": "alarme"}
+{"question": "Quelle est la puissance nominale de RE-270 ?", "pertinents": ["RE-270#specs"], "theme": "specs"}
+{"question": "Quantité de graisse pour le moteur MA-650", "pertinents": ["MA-650#lubrification"], "theme": "lubrification"}
+{"question": "Comment démarrer le ventilateur VI-840 ?", "pertinents": ["VI-840#demarrage"], "theme": "demarrage"}
+{"question": "Procédure de changement : les racleurs, CB-250", "pertinents": ["CB-250#remplacement"], "theme": "remplacement"}
+{"question": "Que signifie l'alarme E31 sur RE-920 ?", "pertinents": ["RE-920#alarme_E31"], "theme": "alarme"}
+{"question": "vitesse de rotation VM-390", "pertinents": ["VM-390#specs"], "theme": "specs"}
+{"question": "Cause du défaut « fuite à l'étanchéité » sur PC-920", "pertinents": ["PC-920#alarme_E53"], "theme": "alarme"}
+{"question": "la pompe PC-920 affiche E53, que faire ?", "pertinents": ["PC-920#alarme_E53"], "theme": "alarme"}
+{"question": "Démontage : les racleurs sur le convoyeur CB-250", "pertinents": ["CB-250#remplacement"], "theme": "remplacement"}
+{"question": "Procédure d'arrêt normal MA-850", "pertinents": ["MA-850#arret"], "theme": "arret"}
+{"question": "Couple des boulons de fixation GE-640", "pertinents": ["GE-640#couple"], "theme": "couple"}
+{"question": "Température normale des paliers de VI-840", "pertinents": ["VI-840#temperature"], "theme": "temperature"}
+{"question": "Couple des boulons de fixation VI-270", "pertinents": ["VI-270#couple"], "theme": "couple"}
+{"question": "Liste des pièces d'usure CV-350", "pertinents": ["CV-350#pieces"], "theme": "pieces"}
+{"question": "Procédure d'arrêt normal PH-110", "pertinents": ["PH-110#arret"], "theme": "arret"}
+{"question": "Référence des roulements de MA-850", "pertinents": ["MA-850#pieces"], "theme": "pieces"}
+{"question": "Cause du défaut « blocage rotor » sur MA-650", "pertinents": ["MA-650#alarme_E54"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E54 sur EP-120 ?", "pertinents": ["EP-120#alarme_E54"], "theme": "alarme"}
+{"question": "Comment démarrer le moteur MA-650 ?", "pertinents": ["MA-650#demarrage"], "theme": "demarrage"}
+{"question": "Référence des roulements de PC-920", "pertinents": ["PC-920#pieces"], "theme": "pieces"}
+{"question": "Couple des boulons de fixation MA-650", "pertinents": ["MA-650#couple"], "theme": "couple"}
+{"question": "Valeur de serrage des vis de PC-920", "pertinents": ["PC-920#couple"], "theme": "couple"}
+{"question": "Que signifie l'alarme E41 sur VI-840 ?", "pertinents": ["VI-840#alarme_E41"], "theme": "alarme"}
+{"question": "Comment arrêter le moteur MA-650 ?", "pertinents": ["MA-650#arret"], "theme": "arret"}
+{"question": "Opérations mensuelles sur la vanne VM-140", "pertinents": ["VM-140#preventif"], "theme": "preventif"}
+{"question": "Indice de protection de MA-850", "pertinents": ["MA-850#environnement"], "theme": "environnement"}
+{"question": "le ventilateur VI-270 affiche E12, que faire ?", "pertinents": ["VI-270#alarme_E12"], "theme": "alarme"}
+{"question": "vitesse de rotation CV-840", "pertinents": ["CV-840#specs"], "theme": "specs"}
+{"question": "Comment remplacer les roulements de MA-850 ?", "pertinents": ["MA-850#remplacement"], "theme": "remplacement"}
+{"question": "Quel est le seuil de vibration de GE-640 ?", "pertinents": ["GE-640#vibration"], "theme": "vibration"}
+{"question": "Comment remplacer les joints à lèvres de RE-920 ?", "pertinents": ["RE-920#remplacement"], "theme": "remplacement"}
+{"question": "Référence des roulements de RE-270", "pertinents": ["RE-270#pieces"], "theme": "pieces"}
+{"question": "Quel est le plan de maintenance préventive de CV-350 ?", "pertinents": ["CV-350#preventif"], "theme": "preventif"}
+{"question": "Quelle température maximale pour la presse PH-600 ?", "pertinents": ["PH-600#temperature"], "theme": "temperature"}
+{"question": "Quantité de graisse pour le ventilateur VI-270", "pertinents": ["VI-270#lubrification"], "theme": "lubrification"}
+{"question": "Comment arrêter le ventilateur VI-710 ?", "pertinents": ["VI-710#arret"], "theme": "arret"}
+{"question": "Procédure de changement : les joints à lèvres, RE-270", "pertinents": ["RE-270#remplacement"], "theme": "remplacement"}
+{"question": "Comment arrêter la vanne VM-390 ?", "pertinents": ["VM-390#arret"], "theme": "arret"}
+{"question": "vitesse de rotation MA-850", "pertinents": ["MA-850#specs"], "theme": "specs"}
+{"question": "Dans quelles conditions installer le convoyeur CB-250 ?", "pertinents": ["CB-250#environnement"], "theme": "environnement"}
+{"question": "Démontage : les joints à lèvres sur le réducteur RE-270", "pertinents": ["RE-270#remplacement"], "theme": "remplacement"}
+{"question": "la presse PH-600 affiche E51, que faire ?", "pertinents": ["PH-600#alarme_E51"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de VM-390 ?", "pertinents": ["VM-390#vibration"], "theme": "vibration"}
+{"question": "Liste des pièces d'usure MA-650", "pertinents": ["MA-650#pieces"], "theme": "pieces"}
+{"question": "Procédure d'arrêt normal RE-270", "pertinents": ["RE-270#arret"], "theme": "arret"}
+{"question": "Que vérifier chaque semaine sur le groupe GE-270 ?", "pertinents": ["GE-270#preventif"], "theme": "preventif"}
+{"question": "Cause du défaut « cavitation détectée » sur PC-920", "pertinents": ["PC-920#alarme_E51"], "theme": "alarme"}
+{"question": "Quelle est la puissance nominale de GE-640 ?", "pertinents": ["GE-640#specs"], "theme": "specs"}
+{"question": "Comment arrêter la presse PH-110 ?", "pertinents": ["PH-110#arret"], "theme": "arret"}
+{"question": "Opérations mensuelles sur le compresseur CV-840", "pertinents": ["CV-840#preventif"], "theme": "preventif"}
+{"question": "Référence des roulements de VI-840", "pertinents": ["VI-840#pieces"], "theme": "pieces"}
+{"question": "Liste des pièces d'usure VI-270", "pertinents": ["VI-270#pieces"], "theme": "pieces"}
+{"question": "Liste des pièces d'usure CB-250", "pertinents": ["CB-250#pieces"], "theme": "pieces"}
+{"question": "Indice de protection de PH-600", "pertinents": ["PH-600#environnement"], "theme": "environnement"}
+{"question": "Quel lubrifiant utiliser pour le groupe GE-640 ?", "pertinents": ["GE-640#lubrification"], "theme": "lubrification"}
+{"question": "Seuil d'alarme température VM-140", "pertinents": ["VM-140#temperature"], "theme": "temperature"}
+{"question": "Que signifie l'alarme E51 sur VM-140 ?", "pertinents": ["VM-140#alarme_E51"], "theme": "alarme"}
+{"question": "Quel couple de serrage pour la vanne VM-390 ?", "pertinents": ["VM-390#couple"], "theme": "couple"}
+{"question": "Limite d'alarme vibratoire pour le compresseur CV-840", "pertinents": ["CV-840#vibration"], "theme": "vibration"}
+{"question": "Quel couple de serrage pour le groupe GE-640 ?", "pertinents": ["GE-640#couple"], "theme": "couple"}
+{"question": "Cause du défaut « perte de signal 4-20 ma » sur VM-140", "pertinents": ["VM-140#alarme_E53"], "theme": "alarme"}
+{"question": "Quantité de graisse pour la vanne VM-390", "pertinents": ["VM-390#lubrification"], "theme": "lubrification"}
+{"question": "Quelle température maximale pour la vanne VM-390 ?", "pertinents": ["VM-390#temperature"], "theme": "temperature"}
+{"question": "le réducteur RE-270 affiche E34, que faire ?", "pertinents": ["RE-270#alarme_E34"], "theme": "alarme"}
+{"question": "vitesse de rotation CB-250", "pertinents": ["CB-250#specs"], "theme": "specs"}
+{"question": "Vibrations admissibles GE-640", "pertinents": ["GE-640#vibration"], "theme": "vibration"}
+{"question": "Couple des boulons de fixation PC-920", "pertinents": ["PC-920#couple"], "theme": "couple"}
+{"question": "Liste des pièces d'usure VI-710", "pertinents": ["VI-710#pieces"], "theme": "pieces"}
+{"question": "Opérations mensuelles sur la presse PH-600", "pertinents": ["PH-600#preventif"], "theme": "preventif"}
+{"question": "Cause du défaut « surchauffe liquide » sur GE-640", "pertinents": ["GE-640#alarme_E14"], "theme": "alarme"}
+{"question": "le groupe GE-270 affiche E44, que faire ?", "pertinents": ["GE-270#alarme_E44"], "theme": "alarme"}
+{"question": "l'échangeur EP-120 affiche E54, que faire ?", "pertinents": ["EP-120#alarme_E54"], "theme": "alarme"}
+{"question": "Valeur de serrage des vis de VI-710", "pertinents": ["VI-710#couple"], "theme": "couple"}
+{"question": "Cause du défaut « désalignement accouplement » sur RE-920", "pertinents": ["RE-920#alarme_E34"], "theme": "alarme"}
+{"question": "Procédure d'arrêt normal VI-840", "pertinents": ["VI-840#arret"], "theme": "arret"}
+{"question": "Donne les caractéristiques techniques du moteur MA-850", "pertinents": ["MA-850#specs"], "theme": "specs"}
+{"question": "Quel lubrifiant utiliser pour la presse PH-600 ?", "pertinents": ["PH-600#lubrification"], "theme": "lubrification"}
+{"question": "Vibrations admissibles PH-110", "pertinents": ["PH-110#vibration"], "theme": "vibration"}
+{"question": "Indice de protection de VI-710", "pertinents": ["VI-710#environnement"], "theme": "environnement"}
+{"question": "Démontage : les roulements sur le moteur MA-650", "pertinents": ["MA-650#remplacement"], "theme": "remplacement"}
+{"question": "Que signifie l'alarme E34 sur RE-920 ?", "pertinents": ["RE-920#alarme_E34"], "theme": "alarme"}
+{"question": "Indice de protection de CB-250", "pertinents": ["CB-250#environnement"], "theme": "environnement"}
+{"question": "Que signifie l'alarme E31 sur MA-850 ?", "pertinents": ["MA-850#alarme_E31"], "theme": "alarme"}
+{"question": "Procédure de consignation VM-140", "pertinents": ["VM-140#consignation"], "theme": "consignation"}
+{"question": "Procédure d'arrêt normal CB-250", "pertinents": ["CB-250#arret"], "theme": "arret"}
+{"question": "Que contrôler avant de lancer le ventilateur VI-270 ?", "pertinents": ["VI-270#demarrage"], "theme": "demarrage"}
+{"question": "Indice de protection de RE-920", "pertinents": ["RE-920#environnement"], "theme": "environnement"}
+{"question": "Limite d'alarme vibratoire pour l'échangeur EP-120", "pertinents": ["EP-120#vibration"], "theme": "vibration"}
+{"question": "Quelle est la puissance nominale de MA-650 ?", "pertinents": ["MA-650#specs"], "theme": "specs"}
+{"question": "Donne les caractéristiques techniques de la pompe PC-920", "pertinents": ["PC-920#specs"], "theme": "specs"}
+{"question": "Cause du défaut « débit d'air faible » sur VI-840", "pertinents": ["VI-840#alarme_E43"], "theme": "alarme"}
+{"question": "Seuil d'alarme température CB-250", "pertinents": ["CB-250#temperature"], "theme": "temperature"}
+{"question": "Comment remplacer les roulements de MA-650 ?", "pertinents": ["MA-650#remplacement"], "theme": "remplacement"}
+{"question": "Quantité de graisse pour le ventilateur VI-840", "pertinents": ["VI-840#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E42 sur GE-270 ?", "pertinents": ["GE-270#alarme_E42"], "theme": "alarme"}
+{"question": "Indice de protection de PC-920", "pertinents": ["PC-920#environnement"], "theme": "environnement"}
+{"question": "Quel couple de serrage pour le compresseur CV-840 ?", "pertinents": ["CV-840#couple"], "theme": "couple"}
+{"question": "le réducteur RE-920 affiche E31, que faire ?", "pertinents": ["RE-920#alarme_E31"], "theme": "alarme"}
+{"question": "Quantité de graisse pour le groupe GE-640", "pertinents": ["GE-640#lubrification"], "theme": "lubrification"}
+{"question": "Donne les caractéristiques techniques du compresseur CV-350", "pertinents": ["CV-350#specs"], "theme": "specs"}
+{"question": "Que contrôler avant de lancer le réducteur RE-270 ?", "pertinents": ["RE-270#demarrage"], "theme": "demarrage"}
+{"question": "Que vérifier chaque semaine sur le compresseur CV-840 ?", "pertinents": ["CV-840#preventif"], "theme": "preventif"}
+{"question": "Démontage : les courroies sur le ventilateur VI-840", "pertinents": ["VI-840#remplacement"], "theme": "remplacement"}
+{"question": "Cause du défaut « défaut d'isolement » sur MA-850", "pertinents": ["MA-850#alarme_E32"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E11 sur GE-640 ?", "pertinents": ["GE-640#alarme_E11"], "theme": "alarme"}
+{"question": "Donne les caractéristiques techniques du convoyeur CB-250", "pertinents": ["CB-250#specs"], "theme": "specs"}
+{"question": "Quelles pièces de rechange pour la vanne VM-390 ?", "pertinents": ["VM-390#pieces"], "theme": "pieces"}
+{"question": "Quelle est la puissance nominale de EP-120 ?", "pertinents": ["EP-120#specs"], "theme": "specs"}
+{"question": "Température ambiante admissible PH-110", "pertinents": ["PH-110#environnement"], "theme": "environnement"}
+{"question": "Température normale des paliers de CB-250", "pertinents": ["CB-250#temperature"], "theme": "temperature"}
+{"question": "Quelles étapes de verrouillage pour le moteur MA-650 ?", "pertinents": ["MA-650#consignation"], "theme": "consignation"}
+{"question": "Donne les caractéristiques techniques du ventilateur VI-710", "pertinents": ["VI-710#specs"], "theme": "specs"}
+{"question": "Comment remplacer le filtre séparateur de CV-840 ?", "pertinents": ["CV-840#remplacement"], "theme": "remplacement"}
+{"question": "Comment remplacer les joints de plaques de EP-120 ?", "pertinents": ["EP-120#remplacement"], "theme": "remplacement"}
+{"question": "Quel lubrifiant utiliser pour le compresseur CV-840 ?", "pertinents": ["CV-840#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E41 sur GE-270 ?", "pertinents": ["GE-270#alarme_E41"], "theme": "alarme"}
+{"question": "Fréquence de graissage PH-600", "pertinents": ["PH-600#lubrification"], "theme": "lubrification"}
+{"question": "Que faire à l'arrêt prolongé de la presse PH-600 ?", "pertinents": ["PH-600#arret"], "theme": "arret"}
+{"question": "Cause du défaut « désamorçage » sur PC-920", "pertinents": ["PC-920#alarme_E54"], "theme": "alarme"}
+{"question": "Limite d'alarme vibratoire pour le moteur MA-850", "pertinents": ["MA-850#vibration"], "theme": "vibration"}
+{"question": "Liste des pièces d'usure VI-840", "pertinents": ["VI-840#pieces"], "theme": "pieces"}
+{"question": "Procédure de mise en service de PC-920", "pertinents": ["PC-920#demarrage"], "theme": "demarrage"}
+{"question": "vitesse de rotation RE-920", "pertinents": ["RE-920#specs"], "theme": "specs"}
+{"question": "Quel est le seuil de vibration de MA-650 ?", "pertinents": ["MA-650#vibration"], "theme": "vibration"}
+{"question": "Dans quelles conditions installer le compresseur CV-840 ?", "pertinents": ["CV-840#environnement"], "theme": "environnement"}
+{"question": "Procédure de mise en service de RE-920", "pertinents": ["RE-920#demarrage"], "theme": "demarrage"}
+{"question": "Que faire à l'arrêt prolongé du réducteur RE-270 ?", "pertinents": ["RE-270#arret"], "theme": "arret"}
+{"question": "Opérations mensuelles sur le réducteur RE-270", "pertinents": ["RE-270#preventif"], "theme": "preventif"}
+{"question": "Température ambiante admissible VI-270", "pertinents": ["VI-270#environnement"], "theme": "environnement"}
+{"question": "l'échangeur EP-120 affiche E53, que faire ?", "pertinents": ["EP-120#alarme_E53"], "theme": "alarme"}
+{"question": "Quantité de graisse pour le compresseur CV-840", "pertinents": ["CV-840#lubrification"], "theme": "lubrification"}
+{"question": "Procédure de changement : le filtre à gazole, GE-640", "pertinents": ["GE-640#remplacement"], "theme": "remplacement"}
+{"question": "Quel couple de serrage pour le ventilateur VI-840 ?", "pertinents": ["VI-840#couple"], "theme": "couple"}
+{"question": "Comment remplacer les joints de vérin de PH-110 ?", "pertinents": ["PH-110#remplacement"], "theme": "remplacement"}
+{"question": "Quel couple de serrage pour l'échangeur EP-120 ?", "pertinents": ["EP-120#couple"], "theme": "couple"}
+{"question": "Seuil d'alarme température CV-840", "pertinents": ["CV-840#temperature"], "theme": "temperature"}
+{"question": "Limite d'alarme vibratoire pour la vanne VM-390", "pertinents": ["VM-390#vibration"], "theme": "vibration"}
+{"question": "Que signifie l'alarme E32 sur RE-270 ?", "pertinents": ["RE-270#alarme_E32"], "theme": "alarme"}
+{"question": "Procédure d'arrêt normal VM-390", "pertinents": ["VM-390#arret"], "theme": "arret"}
+{"question": "Température normale des paliers de VM-390", "pertinents": ["VM-390#temperature"], "theme": "temperature"}
+{"question": "Comment arrêter la vanne VM-140 ?", "pertinents": ["VM-140#arret"], "theme": "arret"}
+{"question": "Que signifie l'alarme E33 sur RE-270 ?", "pertinents": ["RE-270#alarme_E33"], "theme": "alarme"}
+{"question": "le groupe GE-640 affiche E11, que faire ?", "pertinents": ["GE-640#alarme_E11"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E52 sur VM-140 ?", "pertinents": ["VM-140#alarme_E52"], "theme": "alarme"}
+{"question": "Cause du défaut « défaut d'isolement » sur MA-650", "pertinents": ["MA-650#alarme_E52"], "theme": "alarme"}
+{"question": "Donne les caractéristiques techniques de la presse PH-110", "pertinents": ["PH-110#specs"], "theme": "specs"}
+{"question": "Quelle est la puissance nominale de CV-350 ?", "pertinents": ["CV-350#specs"], "theme": "specs"}
+{"question": "Que vérifier chaque semaine sur la vanne VM-140 ?", "pertinents": ["VM-140#preventif"], "theme": "preventif"}
+{"question": "Valeur de serrage des vis de GE-270", "pertinents": ["GE-270#couple"], "theme": "couple"}
+{"question": "Quel est le seuil de vibration de RE-270 ?", "pertinents": ["RE-270#vibration"], "theme": "vibration"}
+{"question": "Quelle température maximale pour le réducteur RE-270 ?", "pertinents": ["RE-270#temperature"], "theme": "temperature"}
+{"question": "Quelle est la puissance nominale de VI-840 ?", "pertinents": ["VI-840#specs"], "theme": "specs"}
+{"question": "Quelle est la puissance nominale de PC-920 ?", "pertinents": ["PC-920#specs"], "theme": "specs"}
+{"question": "Valeur de serrage des vis de CB-250", "pertinents": ["CB-250#couple"], "theme": "couple"}
+{"question": "Indice de protection de GE-640", "pertinents": ["GE-640#environnement"], "theme": "environnement"}
+{"question": "Que faire à l'arrêt prolongé du ventilateur VI-710 ?", "pertinents": ["VI-710#arret"], "theme": "arret"}
+{"question": "Que faire à l'arrêt prolongé du compresseur CV-840 ?", "pertinents": ["CV-840#arret"], "theme": "arret"}
+{"question": "le réducteur RE-270 affiche E31, que faire ?", "pertinents": ["RE-270#alarme_E31"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E51 sur EP-120 ?", "pertinents": ["EP-120#alarme_E51"], "theme": "alarme"}
+{"question": "Vibrations admissibles MA-650", "pertinents": ["MA-650#vibration"], "theme": "vibration"}
+{"question": "Que signifie l'alarme E54 sur PC-920 ?", "pertinents": ["PC-920#alarme_E54"], "theme": "alarme"}
+{"question": "Référence des roulements de PH-600", "pertinents": ["PH-600#pieces"], "theme": "pieces"}
+{"question": "Quelle température maximale pour la pompe PC-920 ?", "pertinents": ["PC-920#temperature"], "theme": "temperature"}
+{"question": "vitesse de rotation GE-640", "pertinents": ["GE-640#specs"], "theme": "specs"}
+{"question": "Que contrôler avant de lancer l'échangeur EP-120 ?", "pertinents": ["EP-120#demarrage"], "theme": "demarrage"}
+{"question": "Fréquence de graissage MA-850", "pertinents": ["MA-850#lubrification"], "theme": "lubrification"}
+{"question": "Comment consigner le ventilateur VI-840 avant intervention ?", "pertinents": ["VI-840#consignation"], "theme": "consignation"}
+{"question": "Que signifie l'alarme E13 sur PH-110 ?", "pertinents": ["PH-110#alarme_E13"], "theme": "alarme"}
+{"question": "la vanne VM-390 affiche E13, que faire ?", "pertinents": ["VM-390#alarme_E13"], "theme": "alarme"}
+{"question": "Procédure de consignation VM-390", "pertinents": ["VM-390#consignation"], "theme": "consignation"}
+{"question": "Quelle température maximale pour le moteur MA-850 ?", "pertinents": ["MA-850#temperature"], "theme": "temperature"}
+{"question": "Quel est le plan de maintenance préventive de MA-650 ?", "pertinents": ["MA-650#preventif"], "theme": "preventif"}
+{"question": "le groupe GE-270 affiche E42, que faire ?", "pertinents": ["GE-270#alarme_E42"], "theme": "alarme"}
+{"question": "Dans quelles conditions installer le groupe GE-270 ?", "pertinents": ["GE-270#environnement"], "theme": "environnement"}
+{"question": "le groupe GE-270 affiche E43, que faire ?", "pertinents": ["GE-270#alarme_E43"], "theme": "alarme"}
+{"question": "Température normale des paliers de MA-650", "pertinents": ["MA-650#temperature"], "theme": "temperature"}
+{"question": "Que vérifier chaque semaine sur le moteur MA-650 ?", "pertinents": ["MA-650#preventif"], "theme": "preventif"}
+{"question": "Vibrations admissibles MA-850", "pertinents": ["MA-850#vibration"], "theme": "vibration"}
+{"question": "Température ambiante admissible MA-650", "pertinents": ["MA-650#environnement"], "theme": "environnement"}
+{"question": "vitesse de rotation PH-110", "pertinents": ["PH-110#specs"], "theme": "specs"}
+{"question": "Liste des pièces d'usure EP-120", "pertinents": ["EP-120#pieces"], "theme": "pieces"}
+{"question": "Valeur de serrage des vis de RE-920", "pertinents": ["RE-920#couple"], "theme": "couple"}
+{"question": "le réducteur RE-270 affiche E33, que faire ?", "pertinents": ["RE-270#alarme_E33"], "theme": "alarme"}
+{"question": "le ventilateur VI-270 affiche E11, que faire ?", "pertinents": ["VI-270#alarme_E11"], "theme": "alarme"}
+{"question": "Démontage : le presse-étoupe sur la vanne VM-390", "pertinents": ["VM-390#remplacement"], "theme": "remplacement"}
+{"question": "l'échangeur EP-120 affiche E51, que faire ?", "pertinents": ["EP-120#alarme_E51"], "theme": "alarme"}
+{"question": "Cause du défaut « entraînement d'huile » sur CV-840", "pertinents": ["CV-840#alarme_E13"], "theme": "alarme"}
+{"question": "le compresseur CV-350 affiche E14, que faire ?", "pertinents": ["CV-350#alarme_E14"], "theme": "alarme"}
+{"question": "Référence des roulements de GE-640", "pertinents": ["GE-640#pieces"], "theme": "pieces"}
+{"question": "Que signifie l'alarme E14 sur VI-270 ?", "pertinents": ["VI-270#alarme_E14"], "theme": "alarme"}
+{"question": "Fréquence de graissage GE-640", "pertinents": ["GE-640#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E44 sur GE-270 ?", "pertinents": ["GE-270#alarme_E44"], "theme": "alarme"}
+{"question": "Cause du défaut « pression réseau non atteinte » sur CV-840", "pertinents": ["CV-840#alarme_E12"], "theme": "alarme"}
+{"question": "Comment consigner le ventilateur VI-710 avant intervention ?", "pertinents": ["VI-710#consignation"], "theme": "consignation"}
+{"question": "Comment démarrer le ventilateur VI-710 ?", "pertinents": ["VI-710#demarrage"], "theme": "demarrage"}
+{"question": "Quelles pièces de rechange pour la presse PH-110 ?", "pertinents": ["PH-110#pieces"], "theme": "pieces"}
+{"question": "Démontage : les joints de vérin sur la presse PH-600", "pertinents": ["PH-600#remplacement"], "theme": "remplacement"}
+{"question": "Cause du défaut « pression réseau non atteinte » sur CV-350", "pertinents": ["CV-350#alarme_E12"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E41 sur VI-710 ?", "pertinents": ["VI-710#alarme_E41"], "theme": "alarme"}
+{"question": "Quantité de graisse pour le réducteur RE-920", "pertinents": ["RE-920#lubrification"], "theme": "lubrification"}
+{"question": "Procédure de mise en service de VI-710", "pertinents": ["VI-710#demarrage"], "theme": "demarrage"}
+{"question": "Limite d'alarme vibratoire pour le réducteur RE-920", "pertinents": ["RE-920#vibration"], "theme": "vibration"}
+{"question": "Quel lubrifiant utiliser pour le ventilateur VI-270 ?", "pertinents": ["VI-270#lubrification"], "theme": "lubrification"}
+{"question": "Comment démarrer le ventilateur VI-270 ?", "pertinents": ["VI-270#demarrage"], "theme": "demarrage"}
+{"question": "Liste des pièces d'usure PH-600", "pertinents": ["PH-600#pieces"], "theme": "pieces"}
+{"question": "Cause du défaut « débit d'air faible » sur VI-710", "pertinents": ["VI-710#alarme_E43"], "theme": "alarme"}
+{"question": "Quel lubrifiant utiliser pour la vanne VM-140 ?", "pertinents": ["VM-140#lubrification"], "theme": "lubrification"}
+{"question": "Opérations mensuelles sur la vanne VM-390", "pertinents": ["VM-390#preventif"], "theme": "preventif"}
+{"question": "Que signifie l'alarme E52 sur EP-120 ?", "pertinents": ["EP-120#alarme_E52"], "theme": "alarme"}
+{"question": "Fréquence de graissage PC-920", "pertinents": ["PC-920#lubrification"], "theme": "lubrification"}
+{"question": "Démontage : le filtre séparateur sur le compresseur CV-350", "pertinents": ["CV-350#remplacement"], "theme": "remplacement"}
+{"question": "Liste des pièces d'usure GE-640", "pertinents": ["GE-640#pieces"], "theme": "pieces"}
+{"question": "Quel couple de serrage pour le moteur MA-650 ?", "pertinents": ["MA-650#couple"], "theme": "couple"}
+{"question": "le ventilateur VI-840 affiche E42, que faire ?", "pertinents": ["VI-840#alarme_E42"], "theme": "alarme"}
+{"question": "Dans quelles conditions installer le groupe GE-640 ?", "pertinents": ["GE-640#environnement"], "theme": "environnement"}
+{"question": "Valeur de serrage des vis de PH-110", "pertinents": ["PH-110#couple"], "theme": "couple"}
+{"question": "Cause du défaut « couple excessif » sur VM-390", "pertinents": ["VM-390#alarme_E12"], "theme": "alarme"}
+{"question": "Quelle température maximale pour le ventilateur VI-270 ?", "pertinents": ["VI-270#temperature"], "theme": "temperature"}
+{"question": "Que signifie l'alarme E14 sur VM-390 ?", "pertinents": ["VM-390#alarme_E14"], "theme": "alarme"}
+{"question": "Quel est le plan de maintenance préventive de PH-600 ?", "pertinents": ["PH-600#preventif"], "theme": "preventif"}
+{"question": "Quel lubrifiant utiliser pour le convoyeur CB-250 ?", "pertinents": ["CB-250#lubrification"], "theme": "lubrification"}
+{"question": "Démontage : les joints à lèvres sur le réducteur RE-920", "pertinents": ["RE-920#remplacement"], "theme": "remplacement"}
+{"question": "Limite d'alarme vibratoire pour le convoyeur CB-250", "pertinents": ["CB-250#vibration"], "theme": "vibration"}
+{"question": "le compresseur CV-350 affiche E13, que faire ?", "pertinents": ["CV-350#alarme_E13"], "theme": "alarme"}
+{"question": "Quantité de graisse pour le moteur MA-850", "pertinents": ["MA-850#lubrification"], "theme": "lubrification"}
+{"question": "vitesse de rotation VM-140", "pertinents": ["VM-140#specs"], "theme": "specs"}
+{"question": "Comment consigner la vanne VM-390 avant intervention ?", "pertinents": ["VM-390#consignation"], "theme": "consignation"}
+{"question": "Quel est le plan de maintenance préventive de RE-270 ?", "pertinents": ["RE-270#preventif"], "theme": "preventif"}
+{"question": "Cause du défaut « blocage rotor » sur MA-850", "pertinents": ["MA-850#alarme_E34"], "theme": "alarme"}
+{"question": "Quel est le plan de maintenance préventive de GE-270 ?", "pertinents": ["GE-270#preventif"], "theme": "preventif"}
+{"question": "Cause du défaut « fuite presse-étoupe » sur VM-140", "pertinents": ["VM-140#alarme_E54"], "theme": "alarme"}
+{"question": "Comment consigner le moteur MA-650 avant intervention ?", "pertinents": ["MA-650#consignation"], "theme": "consignation"}
+{"question": "Que signifie l'alarme E12 sur PH-110 ?", "pertinents": ["PH-110#alarme_E12"], "theme": "alarme"}
+{"question": "Démontage : les joints de plaques sur l'échangeur EP-120", "pertinents": ["EP-120#remplacement"], "theme": "remplacement"}
+{"question": "Cause du défaut « balourd turbine » sur VI-710", "pertinents": ["VI-710#alarme_E41"], "theme": "alarme"}
+{"question": "Cause du défaut « palier bruyant » sur VI-840", "pertinents": ["VI-840#alarme_E44"], "theme": "alarme"}
+{"question": "Comment démarrer le groupe GE-640 ?", "pertinents": ["GE-640#demarrage"], "theme": "demarrage"}
+{"question": "Fréquence de graissage MA-650", "pertinents": ["MA-650#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E33 sur RE-920 ?", "pertinents": ["RE-920#alarme_E33"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E11 sur CV-840 ?", "pertinents": ["CV-840#alarme_E11"], "theme": "alarme"}
+{"question": "Comment remplacer la garniture de PC-920 ?", "pertinents": ["PC-920#remplacement"], "theme": "remplacement"}
+{"question": "Quelles pièces de rechange pour la presse PH-600 ?", "pertinents": ["PH-600#pieces"], "theme": "pieces"}
+{"question": "Quel est le plan de maintenance préventive de CV-840 ?", "pertinents": ["CV-840#preventif"], "theme": "preventif"}
+{"question": "Que signifie l'alarme E42 sur VI-710 ?", "pertinents": ["VI-710#alarme_E42"], "theme": "alarme"}
+{"question": "Température ambiante admissible GE-640", "pertinents": ["GE-640#environnement"], "theme": "environnement"}
+{"question": "Quantité de graisse pour la vanne VM-140", "pertinents": ["VM-140#lubrification"], "theme": "lubrification"}
+{"question": "Cause du défaut « huile trop chaude » sur PH-600", "pertinents": ["PH-600#alarme_E52"], "theme": "alarme"}
+{"question": "le ventilateur VI-270 affiche E13, que faire ?", "pertinents": ["VI-270#alarme_E13"], "theme": "alarme"}
+{"question": "Seuil d'alarme température CV-350", "pertinents": ["CV-350#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « fréquence instable » sur GE-270", "pertinents": ["GE-270#alarme_E43"], "theme": "alarme"}
+{"question": "Procédure d'arrêt normal CV-840", "pertinents": ["CV-840#arret"], "theme": "arret"}
+{"question": "Que contrôler avant de lancer le réducteur RE-920 ?", "pertinents": ["RE-920#demarrage"], "theme": "demarrage"}
+{"question": "Cause du défaut « désalignement accouplement » sur RE-270", "pertinents": ["RE-270#alarme_E34"], "theme": "alarme"}
+{"question": "Indice de protection de VM-140", "pertinents": ["VM-140#environnement"], "theme": "environnement"}
+{"question": "Quelles pièces de rechange pour le ventilateur VI-710 ?", "pertinents": ["VI-710#pieces"], "theme": "pieces"}
+{"question": "Quel couple de serrage pour le réducteur RE-270 ?", "pertinents": ["RE-270#couple"], "theme": "couple"}
+{"question": "Quel est le plan de maintenance préventive de GE-640 ?", "pertinents": ["GE-640#preventif"], "theme": "preventif"}
+{"question": "Démontage : les courroies sur le ventilateur VI-270", "pertinents": ["VI-270#remplacement"], "theme": "remplacement"}
+{"question": "Quel couple de serrage pour le ventilateur VI-710 ?", "pertinents": ["VI-710#couple"], "theme": "couple"}
+{"question": "Comment remplacer le presse-étoupe de VM-140 ?", "pertinents": ["VM-140#remplacement"], "theme": "remplacement"}
+{"question": "Que signifie l'alarme E12 sur CV-350 ?", "pertinents": ["CV-350#alarme_E12"], "theme": "alarme"}
+{"question": "Cause du défaut « huile trop chaude » sur PH-110", "pertinents": ["PH-110#alarme_E12"], "theme": "alarme"}
+{"question": "Valeur de serrage des vis de CV-350", "pertinents": ["CV-350#couple"], "theme": "couple"}
+{"question": "Quel est le seuil de vibration de VI-840 ?", "pertinents": ["VI-840#vibration"], "theme": "vibration"}
+{"question": "Que signifie l'alarme E51 sur PC-920 ?", "pertinents": ["PC-920#alarme_E51"], "theme": "alarme"}
+{"question": "Cause du défaut « perte de charge élevée » sur EP-120", "pertinents": ["EP-120#alarme_E54"], "theme": "alarme"}
+{"question": "Que contrôler avant de lancer la presse PH-110 ?", "pertinents": ["PH-110#demarrage"], "theme": "demarrage"}
+{"question": "Valeur de serrage des vis de VI-840", "pertinents": ["VI-840#couple"], "theme": "couple"}
+{"question": "Quelles pièces de rechange pour la vanne VM-140 ?", "pertinents": ["VM-140#pieces"], "theme": "pieces"}
+{"question": "Procédure de mise en service de VI-270", "pertinents": ["VI-270#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E34 sur MA-850 ?", "pertinents": ["MA-850#alarme_E34"], "theme": "alarme"}
+{"question": "Dans quelles conditions installer la pompe PC-920 ?", "pertinents": ["PC-920#environnement"], "theme": "environnement"}
+{"question": "Procédure d'arrêt normal VI-270", "pertinents": ["VI-270#arret"], "theme": "arret"}
+{"question": "Comment démarrer la vanne VM-140 ?", "pertinents": ["VM-140#demarrage"], "theme": "demarrage"}
+{"question": "Procédure de consignation RE-270", "pertinents": ["RE-270#consignation"], "theme": "consignation"}
+{"question": "Température ambiante admissible VI-710", "pertinents": ["VI-710#environnement"], "theme": "environnement"}
+{"question": "vitesse de rotation PC-920", "pertinents": ["PC-920#specs"], "theme": "specs"}
+{"question": "Cause du défaut « filtre colmaté » sur PH-600", "pertinents": ["PH-600#alarme_E53"], "theme": "alarme"}
+{"question": "Référence des roulements de CV-840", "pertinents": ["CV-840#pieces"], "theme": "pieces"}
+{"question": "Dans quelles conditions installer le moteur MA-650 ?", "pertinents": ["MA-650#environnement"], "theme": "environnement"}
+{"question": "Quelles étapes de verrouillage pour le convoyeur CB-250 ?", "pertinents": ["CB-250#consignation"], "theme": "consignation"}
+{"question": "Limite d'alarme vibratoire pour le moteur MA-650", "pertinents": ["MA-650#vibration"], "theme": "vibration"}
+{"question": "Procédure de mise en service de VM-140", "pertinents": ["VM-140#demarrage"], "theme": "demarrage"}
+{"question": "Comment remplacer les racleurs de CB-250 ?", "pertinents": ["CB-250#remplacement"], "theme": "remplacement"}
+{"question": "Quel est le seuil de vibration de VM-140 ?", "pertinents": ["VM-140#vibration"], "theme": "vibration"}
+{"question": "Température normale des paliers de MA-850", "pertinents": ["MA-850#temperature"], "theme": "temperature"}
+{"question": "Quelles étapes de verrouillage pour le compresseur CV-350 ?", "pertinents": ["CV-350#consignation"], "theme": "consignation"}
+{"question": "Fréquence de graissage CV-840", "pertinents": ["CV-840#lubrification"], "theme": "lubrification"}
+{"question": "Quel est le plan de maintenance préventive de VI-270 ?", "pertinents": ["VI-270#preventif"], "theme": "preventif"}
+{"question": "Procédure de mise en service de PH-110", "pertinents": ["PH-110#demarrage"], "theme": "demarrage"}
+{"question": "Limite d'alarme vibratoire pour le ventilateur VI-270", "pertinents": ["VI-270#vibration"], "theme": "vibration"}
+{"question": "Opérations mensuelles sur le groupe GE-640", "pertinents": ["GE-640#preventif"], "theme": "preventif"}
+{"question": "Température normale des paliers de RE-920", "pertinents": ["RE-920#temperature"], "theme": "temperature"}
+{"question": "Quantité de graisse pour le groupe GE-270", "pertinents": ["GE-270#lubrification"], "theme": "lubrification"}
+{"question": "Procédure de mise en service de EP-120", "pertinents": ["EP-120#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E32 sur MA-850 ?", "pertinents": ["MA-850#alarme_E32"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E43 sur VI-710 ?", "pertinents": ["VI-710#alarme_E43"], "theme": "alarme"}
+{"question": "Opérations mensuelles sur le compresseur CV-350", "pertinents": ["CV-350#preventif"], "theme": "preventif"}
+{"question": "Quantité de graisse pour le convoyeur CB-250", "pertinents": ["CB-250#lubrification"], "theme": "lubrification"}
+{"question": "Que vérifier chaque semaine sur la vanne VM-390 ?", "pertinents": ["VM-390#preventif"], "theme": "preventif"}
+{"question": "Valeur de serrage des vis de VI-270", "pertinents": ["VI-270#couple"], "theme": "couple"}
+{"question": "Que contrôler avant de lancer le moteur MA-650 ?", "pertinents": ["MA-650#demarrage"], "theme": "demarrage"}
+{"question": "Que faire à l'arrêt prolongé du moteur MA-650 ?", "pertinents": ["MA-650#arret"], "theme": "arret"}
+{"question": "Comment démarrer le compresseur CV-840 ?", "pertinents": ["CV-840#demarrage"], "theme": "demarrage"}
+{"question": "Quelles pièces de rechange pour le compresseur CV-840 ?", "pertinents": ["CV-840#pieces"], "theme": "pieces"}
+{"question": "Valeur de serrage des vis de PH-600", "pertinents": ["PH-600#couple"], "theme": "couple"}
+{"question": "Que vérifier chaque semaine sur le ventilateur VI-710 ?", "pertinents": ["VI-710#preventif"], "theme": "preventif"}
+{"question": "Quelle température maximale pour le compresseur CV-840 ?", "pertinents": ["CV-840#temperature"], "theme": "temperature"}
+{"question": "Température normale des paliers de CV-350", "pertinents": ["CV-350#temperature"], "theme": "temperature"}
+{"question": "Comment arrêter la presse PH-600 ?", "pertinents": ["PH-600#arret"], "theme": "arret"}
+{"question": "Que contrôler avant de lancer la vanne VM-140 ?", "pertinents": ["VM-140#demarrage"], "theme": "demarrage"}
+{"question": "Procédure de consignation CV-840", "pertinents": ["CV-840#consignation"], "theme": "consignation"}
+{"question": "Cause du défaut « échauffement stator » sur MA-650", "pertinents": ["MA-650#alarme_E53"], "theme": "alarme"}
+{"question": "Quelles étapes de verrouillage pour le réducteur RE-920 ?", "pertinents": ["RE-920#consignation"], "theme": "consignation"}
+{"question": "Seuil d'alarme température PH-110", "pertinents": ["PH-110#temperature"], "theme": "temperature"}
+{"question": "Procédure d'arrêt normal PH-600", "pertinents": ["PH-600#arret"], "theme": "arret"}
+{"question": "Quelle est la puissance nominale de PH-600 ?", "pertinents": ["PH-600#specs"], "theme": "specs"}
+{"question": "Comment consigner le ventilateur VI-270 avant intervention ?", "pertinents": ["VI-270#consignation"], "theme": "consignation"}
+{"question": "Cause du défaut « échauffement carter » sur RE-920", "pertinents": ["RE-920#alarme_E33"], "theme": "alarme"}
+{"question": "Comment arrêter le compresseur CV-350 ?", "pertinents": ["CV-350#arret"], "theme": "arret"}
+{"question": "Que contrôler avant de lancer la vanne VM-390 ?", "pertinents": ["VM-390#demarrage"], "theme": "demarrage"}
+{"question": "Donne les caractéristiques techniques du réducteur RE-920", "pertinents": ["RE-920#specs"], "theme": "specs"}
+{"question": "Que faire à l'arrêt prolongé du ventilateur VI-270 ?", "pertinents": ["VI-270#arret"], "theme": "arret"}
+{"question": "Procédure de mise en service de CV-840", "pertinents": ["CV-840#demarrage"], "theme": "demarrage"}
+{"question": "la pompe PC-920 affiche E54, que faire ?", "pertinents": ["PC-920#alarme_E54"], "theme": "alarme"}
+{"question": "le convoyeur CB-250 affiche E52, que faire ?", "pertinents": ["CB-250#alarme_E52"], "theme": "alarme"}
+{"question": "la vanne VM-390 affiche E11, que faire ?", "pertinents": ["VM-390#alarme_E11"], "theme": "alarme"}
+{"question": "Procédure de consignation GE-270", "pertinents": ["GE-270#consignation"], "theme": "consignation"}
+{"question": "Quantité de graisse pour la pompe PC-920", "pertinents": ["PC-920#lubrification"], "theme": "lubrification"}
+{"question": "Quel couple de serrage pour le ventilateur VI-270 ?", "pertinents": ["VI-270#couple"], "theme": "couple"}
+{"question": "Que signifie l'alarme E52 sur MA-650 ?", "pertinents": ["MA-650#alarme_E52"], "theme": "alarme"}
+{"question": "Dans quelles conditions installer le ventilateur VI-840 ?", "pertinents": ["VI-840#environnement"], "theme": "environnement"}
+{"question": "le moteur MA-850 affiche E32, que faire ?", "pertinents": ["MA-850#alarme_E32"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de VI-270 ?", "pertinents": ["VI-270#vibration"], "theme": "vibration"}
+{"question": "Comment démarrer le moteur MA-850 ?", "pertinents": ["MA-850#demarrage"], "theme": "demarrage"}
+{"question": "Comment démarrer le compresseur CV-350 ?", "pertinents": ["CV-350#demarrage"], "theme": "demarrage"}
+{"question": "Donne les caractéristiques techniques du ventilateur VI-270", "pertinents": ["VI-270#specs"], "theme": "specs"}
+{"question": "Comment arrêter l'échangeur EP-120 ?", "pertinents": ["EP-120#arret"], "theme": "arret"}
+{"question": "Comment arrêter le groupe GE-640 ?", "pertinents": ["GE-640#arret"], "theme": "arret"}
+{"question": "Liste des pièces d'usure RE-920", "pertinents": ["RE-920#pieces"], "theme": "pieces"}
+{"question": "Liste des pièces d'usure MA-850", "pertinents": ["MA-850#pieces"], "theme": "pieces"}
+{"question": "Procédure de consignation MA-850", "pertinents": ["MA-850#consignation"], "theme": "consignation"}
+{"question": "Que signifie l'alarme E54 sur MA-650 ?", "pertinents": ["MA-650#alarme_E54"], "theme": "alarme"}
+{"question": "Température normale des paliers de EP-120", "pertinents": ["EP-120#temperature"], "theme": "temperature"}
+{"question": "Que vérifier chaque semaine sur le compresseur CV-350 ?", "pertinents": ["CV-350#preventif"], "theme": "preventif"}
+{"question": "Indice de protection de VI-270", "pertinents": ["VI-270#environnement"], "theme": "environnement"}
+{"question": "Quelles étapes de verrouillage pour le moteur MA-850 ?", "pertinents": ["MA-850#consignation"], "theme": "consignation"}
+{"question": "Procédure de mise en service de VM-390", "pertinents": ["VM-390#demarrage"], "theme": "demarrage"}
+{"question": "le groupe GE-270 affiche E41, que faire ?", "pertinents": ["GE-270#alarme_E41"], "theme": "alarme"}
+{"question": "Vibrations admissibles CB-250", "pertinents": ["CB-250#vibration"], "theme": "vibration"}
+{"question": "Cause du défaut « usure de denture » sur RE-920", "pertinents": ["RE-920#alarme_E31"], "theme": "alarme"}
+{"question": "le convoyeur CB-250 affiche E51, que faire ?", "pertinents": ["CB-250#alarme_E51"], "theme": "alarme"}
+{"question": "Démontage : les joints de vérin sur la presse PH-110", "pertinents": ["PH-110#remplacement"], "theme": "remplacement"}
+{"question": "Que faire à l'arrêt prolongé du groupe GE-270 ?", "pertinents": ["GE-270#arret"], "theme": "arret"}
+{"question": "le groupe GE-640 affiche E13, que faire ?", "pertinents": ["GE-640#alarme_E13"], "theme": "alarme"}
+{"question": "Indice de protection de EP-120", "pertinents": ["EP-120#environnement"], "theme": "environnement"}
+{"question": "le groupe GE-640 affiche E14, que faire ?", "pertinents": ["GE-640#alarme_E14"], "theme": "alarme"}
+{"question": "Limite d'alarme vibratoire pour le ventilateur VI-840", "pertinents": ["VI-840#vibration"], "theme": "vibration"}
+{"question": "Comment remplacer le filtre à gazole de GE-640 ?", "pertinents": ["GE-640#remplacement"], "theme": "remplacement"}
+{"question": "Cause du défaut « encrassement des plaques » sur EP-120", "pertinents": ["EP-120#alarme_E51"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E11 sur VM-390 ?", "pertinents": ["VM-390#alarme_E11"], "theme": "alarme"}
+{"question": "Liste des pièces d'usure VM-390", "pertinents": ["VM-390#pieces"], "theme": "pieces"}
+{"question": "Seuil d'alarme température RE-270", "pertinents": ["RE-270#temperature"], "theme": "temperature"}
+{"question": "Opérations mensuelles sur le ventilateur VI-270", "pertinents": ["VI-270#preventif"], "theme": "preventif"}
+{"question": "Seuil d'alarme température RE-920", "pertinents": ["RE-920#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « course incomplète » sur VM-140", "pertinents": ["VM-140#alarme_E51"], "theme": "alarme"}
+{"question": "Température ambiante admissible MA-850", "pertinents": ["MA-850#environnement"], "theme": "environnement"}
+{"question": "Fréquence de graissage VI-270", "pertinents": ["VI-270#lubrification"], "theme": "lubrification"}
+{"question": "Cause du défaut « défaut soupape de sûreté » sur CV-840", "pertinents": ["CV-840#alarme_E14"], "theme": "alarme"}
+{"question": "Vibrations admissibles PC-920", "pertinents": ["PC-920#vibration"], "theme": "vibration"}
+{"question": "Que vérifier chaque semaine sur la presse PH-110 ?", "pertinents": ["PH-110#preventif"], "theme": "preventif"}
+{"question": "Couple des boulons de fixation PH-600", "pertinents": ["PH-600#couple"], "theme": "couple"}
+{"question": "Procédure de mise en service de PH-600", "pertinents": ["PH-600#demarrage"], "theme": "demarrage"}
+{"question": "Comment démarrer le convoyeur CB-250 ?", "pertinents": ["CB-250#demarrage"], "theme": "demarrage"}
+{"question": "l'échangeur EP-120 affiche E52, que faire ?", "pertinents": ["EP-120#alarme_E52"], "theme": "alarme"}
+{"question": "Température normale des paliers de PH-600", "pertinents": ["PH-600#temperature"], "theme": "temperature"}
+{"question": "Démontage : les courroies sur le ventilateur VI-710", "pertinents": ["VI-710#remplacement"], "theme": "remplacement"}
+{"question": "Procédure de mise en service de CB-250", "pertinents": ["CB-250#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E12 sur CV-840 ?", "pertinents": ["CV-840#alarme_E12"], "theme": "alarme"}
+{"question": "Comment consigner le moteur MA-850 avant intervention ?", "pertinents": ["MA-850#consignation"], "theme": "consignation"}
+{"question": "Donne les caractéristiques techniques de l'échangeur EP-120", "pertinents": ["EP-120#specs"], "theme": "specs"}
+{"question": "Procédure d'arrêt normal PC-920", "pertinents": ["PC-920#arret"], "theme": "arret"}
+{"question": "Cause du défaut « mélange des circuits » sur EP-120", "pertinents": ["EP-120#alarme_E52"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E53 sur CB-250 ?", "pertinents": ["CB-250#alarme_E53"], "theme": "alarme"}
+{"question": "Température ambiante admissible RE-270", "pertinents": ["RE-270#environnement"], "theme": "environnement"}
+{"question": "le convoyeur CB-250 affiche E54, que faire ?", "pertinents": ["CB-250#alarme_E54"], "theme": "alarme"}
+{"question": "Quel lubrifiant utiliser pour le ventilateur VI-840 ?", "pertinents": ["VI-840#lubrification"], "theme": "lubrification"}
+{"question": "Quel est le plan de maintenance préventive de CB-250 ?", "pertinents": ["CB-250#preventif"], "theme": "preventif"}
+{"question": "Quelles pièces de rechange pour le ventilateur VI-840 ?", "pertinents": ["VI-840#pieces"], "theme": "pieces"}
+{"question": "Opérations mensuelles sur le moteur MA-850", "pertinents": ["MA-850#preventif"], "theme": "preventif"}
+{"question": "Quelle est la puissance nominale de GE-270 ?", "pertinents": ["GE-270#specs"], "theme": "specs"}
+{"question": "Température normale des paliers de VM-140", "pertinents": ["VM-140#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « débit d'air faible » sur VI-270", "pertinents": ["VI-270#alarme_E13"], "theme": "alarme"}
+{"question": "Que vérifier chaque semaine sur la presse PH-600 ?", "pertinents": ["PH-600#preventif"], "theme": "preventif"}
+{"question": "la vanne VM-140 affiche E53, que faire ?", "pertinents": ["VM-140#alarme_E53"], "theme": "alarme"}
+{"question": "Limite d'alarme vibratoire pour le groupe GE-640", "pertinents": ["GE-640#vibration"], "theme": "vibration"}
+{"question": "Que faire à l'arrêt prolongé de la vanne VM-140 ?", "pertinents": ["VM-140#arret"], "theme": "arret"}
+{"question": "Quelle est la puissance nominale de RE-920 ?", "pertinents": ["RE-920#specs"], "theme": "specs"}
+{"question": "Procédure de mise en service de RE-270", "pertinents": ["RE-270#demarrage"], "theme": "demarrage"}
+{"question": "Démontage : le filtre à gazole sur le groupe GE-640", "pertinents": ["GE-640#remplacement"], "theme": "remplacement"}
+{"question": "Comment arrêter le convoyeur CB-250 ?", "pertinents": ["CB-250#arret"], "theme": "arret"}
+{"question": "Liste des pièces d'usure PH-110", "pertinents": ["PH-110#pieces"], "theme": "pieces"}
+{"question": "Que signifie l'alarme E54 sur CB-250 ?", "pertinents": ["CB-250#alarme_E54"], "theme": "alarme"}
+{"question": "le compresseur CV-840 affiche E12, que faire ?", "pertinents": ["CV-840#alarme_E12"], "theme": "alarme"}
+{"question": "Que faire à l'arrêt prolongé du convoyeur CB-250 ?", "pertinents": ["CB-250#arret"], "theme": "arret"}
+{"question": "Que signifie l'alarme E13 sur VI-270 ?", "pertinents": ["VI-270#alarme_E13"], "theme": "alarme"}
+{"question": "Température ambiante admissible CB-250", "pertinents": ["CB-250#environnement"], "theme": "environnement"}
+{"question": "Indice de protection de VM-390", "pertinents": ["VM-390#environnement"], "theme": "environnement"}
+{"question": "Que vérifier chaque semaine sur le groupe GE-640 ?", "pertinents": ["GE-640#preventif"], "theme": "preventif"}
+{"question": "Procédure de changement : le presse-étoupe, VM-390", "pertinents": ["VM-390#remplacement"], "theme": "remplacement"}
+{"question": "Quel est le seuil de vibration de PH-600 ?", "pertinents": ["PH-600#vibration"], "theme": "vibration"}
+{"question": "Comment démarrer le groupe GE-270 ?", "pertinents": ["GE-270#demarrage"], "theme": "demarrage"}
+{"question": "Comment démarrer le réducteur RE-920 ?", "pertinents": ["RE-920#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E51 sur CB-250 ?", "pertinents": ["CB-250#alarme_E51"], "theme": "alarme"}
+{"question": "Comment démarrer l'échangeur EP-120 ?", "pertinents": ["EP-120#demarrage"], "theme": "demarrage"}
+{"question": "Cause du défaut « fréquence instable » sur GE-640", "pertinents": ["GE-640#alarme_E13"], "theme": "alarme"}
+{"question": "Fréquence de graissage PH-110", "pertinents": ["PH-110#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E12 sur VM-390 ?", "pertinents": ["VM-390#alarme_E12"], "theme": "alarme"}
+{"question": "Cause du défaut « chute de pression » sur PH-110", "pertinents": ["PH-110#alarme_E11"], "theme": "alarme"}
+{"question": "Que vérifier chaque semaine sur le réducteur RE-920 ?", "pertinents": ["RE-920#preventif"], "theme": "preventif"}
+{"question": "Température ambiante admissible VI-840", "pertinents": ["VI-840#environnement"], "theme": "environnement"}
+{"question": "Que faire à l'arrêt prolongé de la presse PH-110 ?", "pertinents": ["PH-110#arret"], "theme": "arret"}
+{"question": "Quel lubrifiant utiliser pour le compresseur CV-350 ?", "pertinents": ["CV-350#lubrification"], "theme": "lubrification"}
+{"question": "Quel couple de serrage pour la presse PH-600 ?", "pertinents": ["PH-600#couple"], "theme": "couple"}
+{"question": "Couple des boulons de fixation GE-270", "pertinents": ["GE-270#couple"], "theme": "couple"}
+{"question": "Quel lubrifiant utiliser pour la pompe PC-920 ?", "pertinents": ["PC-920#lubrification"], "theme": "lubrification"}
+{"question": "Fréquence de graissage VI-840", "pertinents": ["VI-840#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E32 sur RE-920 ?", "pertinents": ["RE-920#alarme_E32"], "theme": "alarme"}
+{"question": "Cause du défaut « chute de pression » sur PH-600", "pertinents": ["PH-600#alarme_E51"], "theme": "alarme"}
+{"question": "Cause du défaut « fuite presse-étoupe » sur VM-390", "pertinents": ["VM-390#alarme_E14"], "theme": "alarme"}
+{"question": "le ventilateur VI-840 affiche E43, que faire ?", "pertinents": ["VI-840#alarme_E43"], "theme": "alarme"}
+{"question": "Valeur de serrage des vis de VM-140", "pertinents": ["VM-140#couple"], "theme": "couple"}
+{"question": "Vibrations admissibles EP-120", "pertinents": ["EP-120#vibration"], "theme": "vibration"}
+{"question": "Seuil d'alarme température VI-840", "pertinents": ["VI-840#temperature"], "theme": "temperature"}
+{"question": "Que signifie l'alarme E53 sur PC-920 ?", "pertinents": ["PC-920#alarme_E53"], "theme": "alarme"}
+{"question": "Comment consigner le réducteur RE-270 avant intervention ?", "pertinents": ["RE-270#consignation"], "theme": "consignation"}
+{"question": "Quelles pièces de rechange pour le compresseur CV-350 ?", "pertinents": ["CV-350#pieces"], "theme": "pieces"}
+{"question": "Cause du défaut « usure de denture » sur RE-270", "pertinents": ["RE-270#alarme_E31"], "theme": "alarme"}
+{"question": "Température normale des paliers de VI-270", "pertinents": ["VI-270#temperature"], "theme": "temperature"}
+{"question": "Que contrôler avant de lancer le compresseur CV-350 ?", "pertinents": ["CV-350#demarrage"], "theme": "demarrage"}
+{"question": "Que contrôler avant de lancer le convoyeur CB-250 ?", "pertinents": ["CB-250#demarrage"], "theme": "demarrage"}
+{"question": "Quelle température maximale pour le réducteur RE-920 ?", "pertinents": ["RE-920#temperature"], "theme": "temperature"}
+{"question": "Liste des pièces d'usure VM-140", "pertinents": ["VM-140#pieces"], "theme": "pieces"}
+{"question": "Liste des pièces d'usure CV-840", "pertinents": ["CV-840#pieces"], "theme": "pieces"}
+{"question": "Que faire à l'arrêt prolongé du moteur MA-850 ?", "pertinents": ["MA-850#arret"], "theme": "arret"}
+{"question": "Couple des boulons de fixation VI-710", "pertinents": ["VI-710#couple"], "theme": "couple"}
+{"question": "Quelle est la puissance nominale de VI-710 ?", "pertinents": ["VI-710#specs"], "theme": "specs"}
+{"question": "Que contrôler avant de lancer le groupe GE-640 ?", "pertinents": ["GE-640#demarrage"], "theme": "demarrage"}
+{"question": "Procédure de changement : les courroies, VI-270", "pertinents": ["VI-270#remplacement"], "theme": "remplacement"}
+{"question": "Que vérifier chaque semaine sur la pompe PC-920 ?", "pertinents": ["PC-920#preventif"], "theme": "preventif"}
+{"question": "Limite d'alarme vibratoire pour le réducteur RE-270", "pertinents": ["RE-270#vibration"], "theme": "vibration"}
+{"question": "Quantité de graisse pour le compresseur CV-350", "pertinents": ["CV-350#lubrification"], "theme": "lubrification"}
+{"question": "Comment remplacer les courroies de VI-270 ?", "pertinents": ["VI-270#remplacement"], "theme": "remplacement"}
+{"question": "Valeur de serrage des vis de MA-650", "pertinents": ["MA-650#couple"], "theme": "couple"}
+{"question": "Température ambiante admissible VM-390", "pertinents": ["VM-390#environnement"], "theme": "environnement"}
+{"question": "Que signifie l'alarme E34 sur RE-270 ?", "pertinents": ["RE-270#alarme_E34"], "theme": "alarme"}
+{"question": "Cause du défaut « échauffement carter » sur RE-270", "pertinents": ["RE-270#alarme_E33"], "theme": "alarme"}
+{"question": "Quelles pièces de rechange pour le moteur MA-650 ?", "pertinents": ["MA-650#pieces"], "theme": "pieces"}
+{"question": "Cause du défaut « courroie rompue » sur VI-840", "pertinents": ["VI-840#alarme_E42"], "theme": "alarme"}
+{"question": "Couple des boulons de fixation CB-250", "pertinents": ["CB-250#couple"], "theme": "couple"}
+{"question": "Cause du défaut « filtre colmaté » sur PH-110", "pertinents": ["PH-110#alarme_E13"], "theme": "alarme"}
+{"question": "Procédure de changement : les roulements, MA-850", "pertinents": ["MA-850#remplacement"], "theme": "remplacement"}
+{"question": "Référence des roulements de VM-140", "pertinents": ["VM-140#pieces"], "theme": "pieces"}
+{"question": "Quel couple de serrage pour le compresseur CV-350 ?", "pertinents": ["CV-350#couple"], "theme": "couple"}
+{"question": "Fréquence de graissage VM-390", "pertinents": ["VM-390#lubrification"], "theme": "lubrification"}
+{"question": "Procédure de consignation PH-600", "pertinents": ["PH-600#consignation"], "theme": "consignation"}
+{"question": "Dans quelles conditions installer le compresseur CV-350 ?", "pertinents": ["CV-350#environnement"], "theme": "environnement"}
+{"question": "Comment consigner le groupe GE-640 avant intervention ?", "pertinents": ["GE-640#consignation"], "theme": "consignation"}
+{"question": "Température ambiante admissible GE-270", "pertinents": ["GE-270#environnement"], "theme": "environnement"}
+{"question": "Quel lubrifiant utiliser pour le réducteur RE-920 ?", "pertinents": ["RE-920#lubrification"], "theme": "lubrification"}
+{"question": "Vibrations admissibles GE-270", "pertinents": ["GE-270#vibration"], "theme": "vibration"}
+{"question": "Quel lubrifiant utiliser pour le moteur MA-850 ?", "pertinents": ["MA-850#lubrification"], "theme": "lubrification"}
+{"question": "Que faire à l'arrêt prolongé du groupe GE-640 ?", "pertinents": ["GE-640#arret"], "theme": "arret"}
+{"question": "Procédure de changement : la garniture, PC-920", "pertinents": ["PC-920#remplacement"], "theme": "remplacement"}
+{"question": "Cause du défaut « débit insuffisant » sur PC-920", "pertinents": ["PC-920#alarme_E52"], "theme": "alarme"}
+{"question": "le réducteur RE-920 affiche E33, que faire ?", "pertinents": ["RE-920#alarme_E33"], "theme": "alarme"}
+{"question": "Couple des boulons de fixation CV-840", "pertinents": ["CV-840#couple"], "theme": "couple"}
+{"question": "Cause du défaut « niveau d'huile bas » sur RE-920", "pertinents": ["RE-920#alarme_E32"], "theme": "alarme"}
+{"question": "le moteur MA-850 affiche E31, que faire ?", "pertinents": ["MA-850#alarme_E31"], "theme": "alarme"}
+{"question": "Couple des boulons de fixation VI-840", "pertinents": ["VI-840#couple"], "theme": "couple"}
+{"question": "Quelles étapes de verrouillage pour le compresseur CV-840 ?", "pertinents": ["CV-840#consignation"], "theme": "consignation"}
+{"question": "Quel est le plan de maintenance préventive de EP-120 ?", "pertinents": ["EP-120#preventif"], "theme": "preventif"}
+{"question": "Seuil d'alarme température PC-920", "pertinents": ["PC-920#temperature"], "theme": "temperature"}
+{"question": "Donne les caractéristiques techniques de la presse PH-600", "pertinents": ["PH-600#specs"], "theme": "specs"}
+{"question": "Indice de protection de CV-840", "pertinents": ["CV-840#environnement"], "theme": "environnement"}
+{"question": "Quelle température maximale pour le convoyeur CB-250 ?", "pertinents": ["CB-250#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « palier bruyant » sur VI-710", "pertinents": ["VI-710#alarme_E44"], "theme": "alarme"}
+{"question": "Cause du défaut « arrêt d'urgence à câble actionné » sur CB-250", "pertinents": ["CB-250#alarme_E53"], "theme": "alarme"}
+{"question": "Vibrations admissibles VM-140", "pertinents": ["VM-140#vibration"], "theme": "vibration"}
+{"question": "Comment arrêter le ventilateur VI-840 ?", "pertinents": ["VI-840#arret"], "theme": "arret"}
+{"question": "le ventilateur VI-270 affiche E14, que faire ?", "pertinents": ["VI-270#alarme_E14"], "theme": "alarme"}
+{"question": "Dans quelles conditions installer la presse PH-110 ?", "pertinents": ["PH-110#environnement"], "theme": "environnement"}
+{"question": "Quel est le plan de maintenance préventive de MA-850 ?", "pertinents": ["MA-850#preventif"], "theme": "preventif"}
+{"question": "Cause du défaut « palier bruyant » sur VI-270", "pertinents": ["VI-270#alarme_E14"], "theme": "alarme"}
+{"question": "Procédure de consignation VI-710", "pertinents": ["VI-710#consignation"], "theme": "consignation"}
+{"question": "Que vérifier chaque semaine sur le convoyeur CB-250 ?", "pertinents": ["CB-250#preventif"], "theme": "preventif"}
+{"question": "Que signifie l'alarme E12 sur GE-640 ?", "pertinents": ["GE-640#alarme_E12"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E53 sur MA-650 ?", "pertinents": ["MA-650#alarme_E53"], "theme": "alarme"}
+{"question": "la presse PH-110 affiche E12, que faire ?", "pertinents": ["PH-110#alarme_E12"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E13 sur CV-350 ?", "pertinents": ["CV-350#alarme_E13"], "theme": "alarme"}
+{"question": "Comment démarrer la presse PH-110 ?", "pertinents": ["PH-110#demarrage"], "theme": "demarrage"}
+{"question": "Température ambiante admissible RE-920", "pertinents": ["RE-920#environnement"], "theme": "environnement"}
+{"question": "le compresseur CV-840 affiche E11, que faire ?", "pertinents": ["CV-840#alarme_E11"], "theme": "alarme"}
+{"question": "Procédure de changement : le presse-étoupe, VM-140", "pertinents": ["VM-140#remplacement"], "theme": "remplacement"}
+{"question": "Comment démarrer la vanne VM-390 ?", "pertinents": ["VM-390#demarrage"], "theme": "demarrage"}
+{"question": "Donne les caractéristiques techniques du réducteur RE-270", "pertinents": ["RE-270#specs"], "theme": "specs"}
+{"question": "Comment remplacer les joints à lèvres de RE-270 ?", "pertinents": ["RE-270#remplacement"], "theme": "remplacement"}
+{"question": "Seuil d'alarme température VI-710", "pertinents": ["VI-710#temperature"], "theme": "temperature"}
+{"question": "Quelles pièces de rechange pour la pompe PC-920 ?", "pertinents": ["PC-920#pieces"], "theme": "pieces"}
+{"question": "Quelle température maximale pour l'échangeur EP-120 ?", "pertinents": ["EP-120#temperature"], "theme": "temperature"}
+{"question": "Fréquence de graissage RE-920", "pertinents": ["RE-920#lubrification"], "theme": "lubrification"}
+{"question": "Température ambiante admissible CV-350", "pertinents": ["CV-350#environnement"], "theme": "environnement"}
+{"question": "la presse PH-110 affiche E14, que faire ?", "pertinents": ["PH-110#alarme_E14"], "theme": "alarme"}
+{"question": "Opérations mensuelles sur le moteur MA-650", "pertinents": ["MA-650#preventif"], "theme": "preventif"}
+{"question": "Quel couple de serrage pour la vanne VM-140 ?", "pertinents": ["VM-140#couple"], "theme": "couple"}
+{"question": "Comment remplacer les courroies de VI-710 ?", "pertinents": ["VI-710#remplacement"], "theme": "remplacement"}
+{"question": "Valeur de serrage des vis de VM-390", "pertinents": ["VM-390#couple"], "theme": "couple"}
+{"question": "Quel lubrifiant utiliser pour la vanne VM-390 ?", "pertinents": ["VM-390#lubrification"], "theme": "lubrification"}
+{"question": "Que contrôler avant de lancer le ventilateur VI-840 ?", "pertinents": ["VI-840#demarrage"], "theme": "demarrage"}
+{"question": "Quel couple de serrage pour le groupe GE-270 ?", "pertinents": ["GE-270#couple"], "theme": "couple"}
+{"question": "Liste des pièces d'usure PC-920", "pertinents": ["PC-920#pieces"], "theme": "pieces"}
+{"question": "Vibrations admissibles PH-600", "pertinents": ["PH-600#vibration"], "theme": "vibration"}
+{"question": "Quantité de graisse pour la presse PH-110", "pertinents": ["PH-110#lubrification"], "theme": "lubrification"}
+{"question": "Que signifie l'alarme E52 sur CB-250 ?", "pertinents": ["CB-250#alarme_E52"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E14 sur GE-640 ?", "pertinents": ["GE-640#alarme_E14"], "theme": "alarme"}
+{"question": "Seuil d'alarme température PH-600", "pertinents": ["PH-600#temperature"], "theme": "temperature"}
+{"question": "Dans quelles conditions installer le moteur MA-850 ?", "pertinents": ["MA-850#environnement"], "theme": "environnement"}
+{"question": "Cause du défaut « niveau d'huile bas » sur RE-270", "pertinents": ["RE-270#alarme_E32"], "theme": "alarme"}
+{"question": "Procédure de changement : les joints de plaques, EP-120", "pertinents": ["EP-120#remplacement"], "theme": "remplacement"}
+{"question": "Démontage : le presse-étoupe sur la vanne VM-140", "pertinents": ["VM-140#remplacement"], "theme": "remplacement"}
+{"question": "Que signifie l'alarme E54 sur VM-140 ?", "pertinents": ["VM-140#alarme_E54"], "theme": "alarme"}
+{"question": "Valeur de serrage des vis de EP-120", "pertinents": ["EP-120#couple"], "theme": "couple"}
+{"question": "Que signifie l'alarme E44 sur VI-710 ?", "pertinents": ["VI-710#alarme_E44"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de VI-710 ?", "pertinents": ["VI-710#vibration"], "theme": "vibration"}
+{"question": "Comment consigner le groupe GE-270 avant intervention ?", "pertinents": ["GE-270#consignation"], "theme": "consignation"}
+{"question": "Vibrations admissibles VI-270", "pertinents": ["VI-270#vibration"], "theme": "vibration"}
+{"question": "Quel est le plan de maintenance préventive de VI-840 ?", "pertinents": ["VI-840#preventif"], "theme": "preventif"}
+{"question": "Comment démarrer la pompe PC-920 ?", "pertinents": ["PC-920#demarrage"], "theme": "demarrage"}
+{"question": "Que contrôler avant de lancer la presse PH-600 ?", "pertinents": ["PH-600#demarrage"], "theme": "demarrage"}
+{"question": "Quelles étapes de verrouillage pour le ventilateur VI-710 ?", "pertinents": ["VI-710#consignation"], "theme": "consignation"}
+{"question": "Fréquence de graissage RE-270", "pertinents": ["RE-270#lubrification"], "theme": "lubrification"}
+{"question": "Quel est le seuil de vibration de GE-270 ?", "pertinents": ["GE-270#vibration"], "theme": "vibration"}
+{"question": "Température normale des paliers de PC-920", "pertinents": ["PC-920#temperature"], "theme": "temperature"}
+{"question": "Que signifie l'alarme E13 sur GE-640 ?", "pertinents": ["GE-640#alarme_E13"], "theme": "alarme"}
+{"question": "Couple des boulons de fixation RE-270", "pertinents": ["RE-270#couple"], "theme": "couple"}
+{"question": "Température normale des paliers de GE-270", "pertinents": ["GE-270#temperature"], "theme": "temperature"}
+{"question": "Quantité de graisse pour le ventilateur VI-710", "pertinents": ["VI-710#lubrification"], "theme": "lubrification"}
+{"question": "le ventilateur VI-710 affiche E44, que faire ?", "pertinents": ["VI-710#alarme_E44"], "theme": "alarme"}
+{"question": "Seuil d'alarme température MA-850", "pertinents": ["MA-850#temperature"], "theme": "temperature"}
+{"question": "Quel est le seuil de vibration de CV-840 ?", "pertinents": ["CV-840#vibration"], "theme": "vibration"}
+{"question": "Cause du défaut « courroie rompue » sur VI-710", "pertinents": ["VI-710#alarme_E42"], "theme": "alarme"}
+{"question": "Que signifie l'alarme E14 sur PH-110 ?", "pertinents": ["PH-110#alarme_E14"], "theme": "alarme"}
+{"question": "Quelles pièces de rechange pour l'échangeur EP-120 ?", "pertinents": ["EP-120#pieces"], "theme": "pieces"}
+{"question": "vitesse de rotation VI-840", "pertinents": ["VI-840#specs"], "theme": "specs"}
+{"question": "Dans quelles conditions installer le ventilateur VI-710 ?", "pertinents": ["VI-710#environnement"], "theme": "environnement"}
+{"question": "le ventilateur VI-710 affiche E42, que faire ?", "pertinents": ["VI-710#alarme_E42"], "theme": "alarme"}
+{"question": "Vibrations admissibles CV-840", "pertinents": ["CV-840#vibration"], "theme": "vibration"}
+{"question": "Quelles pièces de rechange pour le moteur MA-850 ?", "pertinents": ["MA-850#pieces"], "theme": "pieces"}
+{"question": "Comment consigner la vanne VM-140 avant intervention ?", "pertinents": ["VM-140#consignation"], "theme": "consignation"}
+{"question": "Quel lubrifiant utiliser pour le moteur MA-650 ?", "pertinents": ["MA-650#lubrification"], "theme": "lubrification"}
+{"question": "Cause du défaut « course incomplète » sur VM-390", "pertinents": ["VM-390#alarme_E11"], "theme": "alarme"}
+{"question": "Que contrôler avant de lancer le ventilateur VI-710 ?", "pertinents": ["VI-710#demarrage"], "theme": "demarrage"}
+{"question": "Cause du défaut « échauffement stator » sur MA-850", "pertinents": ["MA-850#alarme_E33"], "theme": "alarme"}
+{"question": "Procédure d'arrêt normal MA-650", "pertinents": ["MA-650#arret"], "theme": "arret"}
+{"question": "Que signifie l'alarme E14 sur CV-350 ?", "pertinents": ["CV-350#alarme_E14"], "theme": "alarme"}
+{"question": "Température ambiante admissible CV-840", "pertinents": ["CV-840#environnement"], "theme": "environnement"}
+{"question": "Opérations mensuelles sur l'échangeur EP-120", "pertinents": ["EP-120#preventif"], "theme": "preventif"}
+{"question": "Que signifie l'alarme E12 sur VI-270 ?", "pertinents": ["VI-270#alarme_E12"], "theme": "alarme"}
+{"question": "Procédure de mise en service de VI-840", "pertinents": ["VI-840#demarrage"], "theme": "demarrage"}
+{"question": "Cause du défaut « déport de bande » sur CB-250", "pertinents": ["CB-250#alarme_E51"], "theme": "alarme"}
+{"question": "Quelle est la puissance nominale de CB-250 ?", "pertinents": ["CB-250#specs"], "theme": "specs"}
+{"question": "Procédure de consignation VI-270", "pertinents": ["VI-270#consignation"], "theme": "consignation"}
+{"question": "Procédure d'arrêt normal VM-140", "pertinents": ["VM-140#arret"], "theme": "arret"}
+{"question": "Procédure de changement : le filtre séparateur, CV-840", "pertinents": ["CV-840#remplacement"], "theme": "remplacement"}
+{"question": "Quelle température maximale pour la presse PH-110 ?", "pertinents": ["PH-110#temperature"], "theme": "temperature"}
+{"question": "Cause du défaut « patinage » sur CB-250", "pertinents": ["CB-250#alarme_E52"], "theme": "alarme"}
+{"question": "Procédure de consignation CB-250", "pertinents": ["CB-250#consignation"], "theme": "consignation"}
+{"question": "Vibrations admissibles RE-920", "pertinents": ["RE-920#vibration"], "theme": "vibration"}
+{"question": "Limite d'alarme vibratoire pour la presse PH-600", "pertinents": ["PH-600#vibration"], "theme": "vibration"}
+{"question": "Quelles étapes de verrouillage pour l'échangeur EP-120 ?", "pertinents": ["EP-120#consignation"], "theme": "consignation"}
+{"question": "Référence des roulements de GE-270", "pertinents": ["GE-270#pieces"], "theme": "pieces"}
+{"question": "Limite d'alarme vibratoire pour le groupe GE-270", "pertinents": ["GE-270#vibration"], "theme": "vibration"}
+{"question": "le convoyeur CB-250 affiche E53, que faire ?", "pertinents": ["CB-250#alarme_E53"], "theme": "alarme"}
+{"question": "Référence des roulements de RE-920", "pertinents": ["RE-920#pieces"], "theme": "pieces"}
+{"question": "Fréquence de graissage CB-250", "pertinents": ["CB-250#lubrification"], "theme": "lubrification"}
+{"question": "Donne les caractéristiques techniques du groupe GE-270", "pertinents": ["GE-270#specs"], "theme": "specs"}
+{"question": "Opérations mensuelles sur le convoyeur CB-250", "pertinents": ["CB-250#preventif"], "theme": "preventif"}
+{"question": "Référence des roulements de PH-110", "pertinents": ["PH-110#pieces"], "theme": "pieces"}
+{"question": "Comment démarrer la presse PH-600 ?", "pertinents": ["PH-600#demarrage"], "theme": "demarrage"}
+{"question": "Cause du défaut « couple excessif » sur VM-140", "pertinents": ["VM-140#alarme_E52"], "theme": "alarme"}
+{"question": "Quelle température maximale pour le moteur MA-650 ?", "pertinents": ["MA-650#temperature"], "theme": "temperature"}
+{"question": "Quel est le plan de maintenance préventive de PH-110 ?", "pertinents": ["PH-110#preventif"], "theme": "preventif"}
+{"question": "Dans quelles conditions installer l'échangeur EP-120 ?", "pertinents": ["EP-120#environnement"], "theme": "environnement"}
+{"question": "Procédure de consignation PH-110", "pertinents": ["PH-110#consignation"], "theme": "consignation"}
+{"question": "Que signifie l'alarme E51 sur PH-600 ?", "pertinents": ["PH-600#alarme_E51"], "theme": "alarme"}
+{"question": "Limite d'alarme vibratoire pour la vanne VM-140", "pertinents": ["VM-140#vibration"], "theme": "vibration"}
+{"question": "Quelle température maximale pour le groupe GE-640 ?", "pertinents": ["GE-640#temperature"], "theme": "temperature"}
+{"question": "Comment consigner le réducteur RE-920 avant intervention ?", "pertinents": ["RE-920#consignation"], "theme": "consignation"}
+{"question": "Quel couple de serrage pour la presse PH-110 ?", "pertinents": ["PH-110#couple"], "theme": "couple"}
+{"question": "Quelles étapes de verrouillage pour le groupe GE-270 ?", "pertinents": ["GE-270#consignation"], "theme": "consignation"}
+{"question": "Que signifie l'alarme E11 sur VI-270 ?", "pertinents": ["VI-270#alarme_E11"], "theme": "alarme"}
+{"question": "Dans quelles conditions installer le réducteur RE-270 ?", "pertinents": ["RE-270#environnement"], "theme": "environnement"}
+{"question": "Cause du défaut « fuite externe » sur EP-120", "pertinents": ["EP-120#alarme_E53"], "theme": "alarme"}
+{"question": "Quel est le seuil de vibration de EP-120 ?", "pertinents": ["EP-120#vibration"], "theme": "vibration"}
+{"question": "Que faire à l'arrêt prolongé de la vanne VM-390 ?", "pertinents": ["VM-390#arret"], "theme": "arret"}
+{"question": "le groupe GE-640 affiche E12, que faire ?", "pertinents": ["GE-640#alarme_E12"], "theme": "alarme"}
+{"question": "Procédure de consignation GE-640", "pertinents": ["GE-640#consignation"], "theme": "consignation"}
+{"question": "le compresseur CV-350 affiche E12, que faire ?", "pertinents": ["CV-350#alarme_E12"], "theme": "alarme"}
+{"question": "Indice de protection de PH-110", "pertinents": ["PH-110#environnement"], "theme": "environnement"}
+{"question": "Référence des roulements de CV-350", "pertinents": ["CV-350#pieces"], "theme": "pieces"}
+{"question": "Quel est le seuil de vibration de CB-250 ?", "pertinents": ["CB-250#vibration"], "theme": "vibration"}
+{"question": "Que signifie l'alarme E53 sur EP-120 ?", "pertinents": ["EP-120#alarme_E53"], "theme": "alarme"}
+{"question": "Comment consigner le compresseur CV-840 avant intervention ?", "pertinents": ["CV-840#consignation"], "theme": "consignation"}
+{"question": "la presse PH-110 affiche E13, que faire ?", "pertinents": ["PH-110#alarme_E13"], "theme": "alarme"}
+{"question": "vitesse de rotation EP-120", "pertinents": ["EP-120#specs"], "theme": "specs"}
+{"question": "la vanne VM-390 affiche E12, que faire ?", "pertinents": ["VM-390#alarme_E12"], "theme": "alarme"}
+{"question": "Procédure de mise en service de GE-640", "pertinents": ["GE-640#demarrage"], "theme": "demarrage"}
+{"question": "Que signifie l'alarme E51 sur MA-650 ?", "pertinents": ["MA-650#alarme_E51"], "theme": "alarme"}
+{"question": "Démontage : les roulements sur le moteur MA-850", "pertinents": ["MA-850#remplacement"], "theme": "remplacement"}
+{"question": "Comment consigner la presse PH-110 avant intervention ?", "pertinents": ["PH-110#consignation"], "theme": "consignation"}
+{"question": "Liste des pièces d'usure GE-270", "pertinents": ["GE-270#pieces"], "theme": "pieces"}

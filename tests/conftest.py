@@ -7,6 +7,7 @@ from pathlib import Path
 # Tables dédiées aux tests (ne touche pas l'index réel)
 os.environ.setdefault("TEXT_TABLE", "test_text_chunks")
 os.environ.setdefault("IMAGE_TABLE", "test_image_clip")
+os.environ.setdefault("RERANKER_ENABLED", "false")
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 import hashlib  # noqa: E402
