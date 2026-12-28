@@ -59,7 +59,7 @@ jupyter notebook finetuning_multimodal_factures.ipynb
 
 GPU nécessaire (Colab possible). Mettre `RAPIDE = True` pour un essai de bout en bout sur quelques factures. Les scores et graphiques sont écrits dans `resultats/`.
 
-Après l'entraînement, extraire une facture en ligne de commande :
+L'adaptateur entraîné (3,7 Mo, demi-précision) est fourni dans `adaptateur/`. Extraire une facture en ligne de commande :
 
 ```bash
 python inference.py ma_facture.jpg
@@ -72,6 +72,7 @@ Pour utiliser un autre jeu de données, placer dans `factures/` un dossier `imag
 ```
 ├── finetuning_multimodal_factures.ipynb   # notebook complet
 ├── generer_factures.py                    # génération du jeu de données
+├── adaptateur/                            # adaptateur LoRA entraîné
 ├── inference.py                           # inférence avec l'adaptateur
 ├── src/
 │   ├── donnees.py                         # prompts, format SFT multimodal
@@ -82,7 +83,7 @@ Pour utiliser un autre jeu de données, placer dans `factures/` un dossier `imag
 └── LICENSE
 ```
 
-> Les données générées et les poids ne sont pas versionnés.
+> Les données générées et les checkpoints ne sont pas versionnés. Un nouvel entraînement écrit son adaptateur dans `resultats/adaptateur` (option `--adaptateur`).
 
 ## Licence
 

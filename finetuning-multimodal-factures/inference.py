@@ -16,7 +16,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("images", nargs="+", help="image(s) de facture")
     ap.add_argument("--base", default=BASE, help="modèle de base")
-    ap.add_argument("--adaptateur", default="resultats/adaptateur", help="dossier de l'adaptateur LoRA")
+    ap.add_argument("--adaptateur", default="adaptateur", help="dossier de l'adaptateur LoRA")
     args = ap.parse_args()
 
     model, processor = charger_base(args.base)
