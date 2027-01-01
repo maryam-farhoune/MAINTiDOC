@@ -51,7 +51,7 @@ export function EquipmentView({ onToast, onOpenTickets }: { onToast: (m: string)
     <div className="main">
       <header className="view-head">
         <div>
-          <h2>Équipements</h2>
+          <h2>Machines</h2>
           <p>Parc de démonstration (données fictives) : interventions passées et tickets de chaque équipement.</p>
         </div>
       </header>

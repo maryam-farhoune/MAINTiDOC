@@ -164,7 +164,7 @@ export function Assistant({ turns, setTurns, docs, active, onCite, onOpenTickets
               {docs.map((d) => <option key={d.doc_id} value={d.doc_id}>{d.doc_name}</option>)}
             </select>
             <button type="submit" className="send" disabled={!!busy || (!text.trim() && !photo)} aria-label="Envoyer">
-              <SendHorizontal size={17} />
+              <SendHorizontal size={18} color="#fff" />
             </button>
           </div>
         </form>

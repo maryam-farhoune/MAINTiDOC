@@ -1,4 +1,4 @@
-import { CheckCircle2, ClipboardCheck, KeyRound, Library, LogOut, MessageSquareText, Wrench } from "lucide-react";
+import { CheckCircle2, KeyRound, LogOut } from "lucide-react";
 import { type FormEvent, useCallback, useEffect, useState } from "react";
 import { api, getKey, setKey } from "./api";
 import { Assistant } from "./components/Assistant";
@@ -10,11 +10,11 @@ import type { AnswerView, DocInfo, Me, Turn } from "./types";
 
 type View = "assistant" | "tickets" | "equipment" | "documents";
 
-const NAV: { id: View; label: string; icon: typeof Wrench }[] = [
-  { id: "assistant", label: "Assistant", icon: MessageSquareText },
-  { id: "tickets", label: "Tickets", icon: ClipboardCheck },
-  { id: "equipment", label: "Équipements", icon: Wrench },
-  { id: "documents", label: "Documents", icon: Library },
+const NAV: { id: View; label: string; emoji: string }[] = [
+  { id: "assistant", label: "Assistant", emoji: "💬" },
+  { id: "tickets", label: "Tickets", emoji: "🎫" },
+  { id: "equipment", label: "Machines", emoji: "⚙️" },
+  { id: "documents", label: "Manuels", emoji: "📚" },
 ];
 
 const ROLE_NOTE: Record<Me["role"], string> = {
@@ -38,8 +38,8 @@ function Login({ onLogin }: { onLogin: (me: Me) => void }) {
     <main className="login">
       <form className="login-card" onSubmit={submit}>
         <div className="brand">
-          <div className="brand-mark" aria-hidden><span /></div>
-          <div><h1>MaintiDoc</h1><p>Assistant de maintenance</p></div>
+          <div className="login-mascot" aria-hidden />
+          <div><h1>maintidoc</h1><p>Assistant de maintenance</p></div>
         </div>
         <label className="field"><span>Clé d'API</span>
           <input type="password" autoComplete="off" value={key} onChange={(e) => setValue(e.target.value)}
@@ -95,13 +95,13 @@ export default function App() {
       <nav className="panel" aria-label="Navigation principale">
         <div className="brand">
           <div className="brand-mark" aria-hidden><span /></div>
-          <div><h1>MaintiDoc</h1><p>Assistant de maintenance</p></div>
+          <div><h1>maintidoc</h1><p>Assistant de maintenance</p></div>
         </div>
 
         <div className="nav">
-          {NAV.map(({ id, label, icon: Icon }) => (
+          {NAV.map(({ id, label, emoji }) => (
             <button key={id} type="button" aria-current={view === id ? "page" : undefined} onClick={() => setView(id)}>
-              <Icon size={19} /><span>{label}</span>
+              <span className="emoji" aria-hidden>{emoji}</span><span>{label}</span>
             </button>
           ))}
         </div>
@@ -119,6 +119,11 @@ export default function App() {
             <li><span className={`lamp ${lamp(apiUp)}`} />API<small>FastAPI</small></li>
             <li><span className={`lamp ${docs.length ? "on" : ""}`} />Index<small>{docs.length} manuel{docs.length > 1 ? "s" : ""}</small></li>
           </ul>
+        </div>
+
+        <div className="streak">
+          <b>{turns.filter((t) => t.role === "assistant").length}</b>
+          réponse{turns.filter((t) => t.role === "assistant").length > 1 ? "s" : ""} sourcée{turns.filter((t) => t.role === "assistant").length > 1 ? "s" : ""} cette session 🔥
         </div>
 
         <p className="panel-foot">Projet intégrateur EMSI, 2026-2027<br />Aide documentaire : ne pilote aucun équipement.</p>
