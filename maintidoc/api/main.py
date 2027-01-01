@@ -13,7 +13,8 @@ from pathlib import Path
 from typing import Annotated, Literal
 
 from fastapi import Depends, FastAPI, File, Form, HTTPException, Request, UploadFile
-from fastapi.responses import JSONResponse
+from fastapi.responses import JSONResponse, Response
+from fastapi.staticfiles import StaticFiles
 from fastapi.security import APIKeyHeader
 from pydantic import BaseModel, Field
 
@@ -226,5 +227,54 @@ def ajouter_document(u: Resp, fichier: Annotated[UploadFile, File()]) -> dict:
         chemin = Path(d) / nom
         chemin.write_bytes(contenu)
         stats = _modele(ingest_pdf, chemin)
+    # le PDF est conservé pour afficher les pages citées dans l'interface web
+    settings.pdf_dir.mkdir(parents=True, exist_ok=True)
+    (settings.pdf_dir / nom).write_bytes(contenu)
     get_repository().tracer(u.nom, "document_indexe", f"{nom} ({stats['doc_id']})")
     return stats
+
+
+def _pdf_par_id(doc_id: str) -> Path | None:
+    from ..ingestion.pdf_extractor import compute_doc_id
+
+    for p in sorted(settings.pdf_dir.glob("*.pdf")):
+        try:
+            if compute_doc_id(p) == doc_id:
+                return p
+        except OSError:
+            continue
+    return None
+
+
+@app.get("/documents/{doc_id}/pages/{page}", responses={200: {"content": {"image/png": {}}}})
+def page_document(doc_id: str, page: int, _: Tous, element: str | None = None, zoom: float = 1.6):
+    """Page d'un manuel en PNG ; `element` surligne l'élément cité (tableau, figure, passage).
+    Le surlignage est dessiné en mémoire : le PDF n'est jamais modifié."""
+    import pymupdf
+
+    from ..indexing.store import get_element
+    from ..ingestion.pdf_extractor import locate_element
+
+    if not re.fullmatch(r"[0-9a-f]{12}", doc_id):
+        raise HTTPException(404, "Document introuvable")
+    chemin = _pdf_par_id(doc_id)
+    if chemin is None:
+        raise HTTPException(404, "Document introuvable")
+    with pymupdf.open(chemin) as pdf:
+        if not 1 <= page <= pdf.page_count:
+            raise HTTPException(404, "Page hors limites")
+        pg = pdf[page - 1]
+        trouve = get_element(doc_id, element) if element else None
+        if trouve and int(trouve[1].get("page", 0)) == page:
+            for r in locate_element(pg, element, trouve[0]):
+                pg.draw_rect(r + (-2, -1, 2, 1), color=None, fill=(0.91, 0.64, 0.09), fill_opacity=0.28,
+                             overlay=True)
+        z = min(max(zoom, 0.5), 3.0)
+        png = pg.get_pixmap(matrix=pymupdf.Matrix(z, z)).tobytes("png")
+    return Response(png, media_type="image/png")
+
+
+# --- interface web (frontend/dist, construit par `npm run build`) ---
+_WEB = Path(__file__).resolve().parents[2] / "frontend" / "dist"
+if _WEB.exists():
+    app.mount("/app", StaticFiles(directory=_WEB, html=True), name="web")
