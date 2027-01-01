@@ -30,7 +30,7 @@ export function DocumentsView({ docs, user, reload, onToast }: {
     <div className="main">
       <header className="view-head">
         <div>
-          <h2>Documents</h2>
+          <h2>Manuels</h2>
           <p>Manuels et procédures indexés : texte, tableaux et figures sont découpés, vectorisés et conservés avec leur page d'origine.</p>
         </div>
       </header>

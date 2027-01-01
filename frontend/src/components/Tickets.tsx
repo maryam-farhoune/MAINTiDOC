@@ -98,7 +98,7 @@ export function TicketsView({ me, onToast }: { me: Me; onToast: (m: string) => v
                     </td>
                   </tr>
                   {open === t.id && (
-                    <tr><td colSpan={6} style={{ padding: "4px 0 18px" }}>
+                    <tr className="decision-row"><td colSpan={6} style={{ padding: "4px 0 18px" }}>
                       <Decision ticket={t} onDone={(r) => {
                         onToast(`Ticket #${r.id} ${r.statut === "ouvert" ? "approuvé" : "rejeté"}`);
                         setOpen(null); load();
