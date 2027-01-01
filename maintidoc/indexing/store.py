@@ -66,3 +66,15 @@ def get_page_chunks(page: int, doc_id: str | None = None) -> list[str]:
     sql += " ORDER BY id"
     with _engine().connect() as conn:
         return [r[0] for r in conn.execute(text(sql), params).fetchall()]
+
+
+def get_element(doc_id: str, element_id: str) -> tuple[str, dict] | None:
+    """(texte, métadonnées) d'un élément indexé, pour surligner la source citée."""
+    sql = text(f"""SELECT text, metadata_ FROM data_{settings.text_table}
+                   WHERE metadata_->>'doc_id' = :d AND metadata_->>'element_id' = :e LIMIT 1""")
+    try:
+        with _engine().connect() as conn:
+            row = conn.execute(sql, {"d": doc_id, "e": element_id}).fetchone()
+    except Exception:
+        return None
+    return (row[0], dict(row[1])) if row else None

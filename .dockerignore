@@ -9,3 +9,5 @@ tests
 finetuning-multimodal-factures
 data/extracted_images
 data/photos
+frontend/node_modules
+frontend/dist

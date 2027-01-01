@@ -34,6 +34,21 @@ flowchart LR
   S --> R
 ```
 
+## Interface web
+
+Interface React (Vite, TypeScript) : connexion par clé d'API, assistant avec la **page citée du manuel
+surlignée** à côté de la réponse, analyse de photo, historique en frise, file d'approbation des tickets
+pour les responsables (**appui maintenu** pour approuver : un clic accidentel n'ouvre rien), documents.
+
+```bash
+cd frontend && npm install
+npm run dev      # http://localhost:5173 (l'API doit tourner sur :8000)
+npm run build    # puis http://localhost:8000/app, servie par l'API
+```
+
+![Réponse avec la page citée surlignée](docs/captures/assistant.jpg)
+![File d'approbation d'un responsable](docs/captures/tickets.jpg)
+
 ## Résultats du reranker
 
 256 questions de test, équipements jamais vus à l'entraînement, 20 candidats par question (Colab T4) :
