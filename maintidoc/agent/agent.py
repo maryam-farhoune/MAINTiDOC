@@ -6,7 +6,7 @@ from langchain.agents import create_agent
 from langchain_core.messages import AIMessage, HumanMessage, ToolMessage
 
 from ..models import get_chat_llm
-from ..rag.pipeline import RAGAnswer, cited_indices, load_prompt
+from ..rag.pipeline import RAGAnswer, RAGPipeline, cited_indices, load_prompt
 from ..rag.retriever import MultimodalRetriever
 from .tools import SourceCollector, build_tools
 
@@ -44,6 +44,13 @@ class MaintiDocAgent:
             elif isinstance(m, ToolMessage) and m.tool_call_id in trace:
                 trace[m.tool_call_id]["preview"] = str(m.content)[:200]
 
-        return RAGAnswer(answer=answer, sources=collector.hits,
-                         cited=cited_indices(answer, len(collector.hits)),
+        cited = cited_indices(answer, len(collector.hits))
+        if not cited:
+            # Petit modèle (ex. qwen2.5:3b) : il saute parfois les outils. On repasse par
+            # le RAG classique, qui interroge toujours l'index avant de répondre.
+            repli = RAGPipeline(retriever=self.retriever, llm=self.llm).answer(question, doc_id=doc_id)
+            if repli.cited:
+                repli.trace = list(trace.values()) + [{"tool": "repli_rag_classique", "args": {"query": question}}]
+                return repli
+        return RAGAnswer(answer=answer, sources=collector.hits, cited=cited,
                          prompt_version=self.prompt["version"], trace=list(trace.values()))

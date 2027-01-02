@@ -179,3 +179,25 @@ def test_serveur_mcp_reel(repo):
     ticket = json.loads(t.content[0].text)
     assert ticket["statut"] == "en_attente" and ticket["demandeur"] == "mcp:test"
     assert ko.is_error
+
+
+def test_repli_rag_si_agent_sans_source():
+    """Si l'agent ne cite rien (petit LLM sans appel d'outil), on repasse par le RAG classique."""
+    from langchain_core.language_models.fake_chat_models import FakeMessagesListChatModel
+    from langchain_core.messages import AIMessage
+    from maintidoc.agent.agent import MaintiDocAgent
+    from maintidoc.rag.retriever import Hit
+
+    class R:
+        def search(self, q, k=None, doc_id=None, use_images=True):
+            return [Hit(content="E52 : débit insuffisant", score=1.0, page=3, element_type="text", element_id="t1", doc_name="manuel.pdf", doc_id="d1")]
+
+    class LLM(FakeMessagesListChatModel):
+        def bind_tools(self, tools, **kw):
+            return self
+
+    llm = LLM(responses=[AIMessage("Je ne trouve pas cette information dans les documents indexés."),
+                         AIMessage("E52 signifie débit insuffisant [S1].")])
+    r = MaintiDocAgent(retriever=R(), llm=llm).run("Que signifie E52 ?")
+    assert r.cited == [1] and r.sources[0].page == 3
+    assert r.trace[-1]["tool"] == "repli_rag_classique"
